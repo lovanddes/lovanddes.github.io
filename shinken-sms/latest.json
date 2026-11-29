@@ -2,11 +2,11 @@
   "format": "shinken-sms-update",
   "version": 1,
   "android": {
-    "versionCode": 11,
-    "versionName": "0.1.10",
-    "url": "https://lovanddes.github.io/shinken-sms/update/shinken-sms-0.1.10.apk",
-    "sha256": "4891e30bd2a2c4ece4f980e40cc5423c1f5a55c14cfbea3736102b10ba3cb770",
-    "notes": "新增「只看未讀」按鈕:搜尋框下面按一下,只顯示還沒讀的對話,旁邊會寫有幾段未讀。\n再按「全部」就回到原本的列表。",
-    "date": "2026-11-27"
+    "versionCode": 12,
+    "versionName": "0.1.11",
+    "url": "https://lovanddes.github.io/shinken-sms/update/shinken-sms-0.1.11.apk",
+    "sha256": "5a9f2770cddbf2ccf628fb84b6141da163dcda256a2141146eaaf2b68c9e12c5",
+    "notes": "在對話裡按「標成未讀」後,不會再一下子變回已讀\n(從列表長按標未讀本來就正常)",
+    "date": "2026-11-29"
   }
 }
