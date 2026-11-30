@@ -1,88 +1,89 @@
 {
- "date": "2026-11-30",
- "one_line": "AI自我進化加速，瑞士鬆綁軍售與西班牙右轉重塑歐洲局勢。",
+ "date": "2026-12-01",
+ "one_line": "輝達推晶片追蹤防走私，九國簽憲章組首家跨國國防銀行",
  "sections": [
   {
    "name": "科技新知",
    "items": [
     {
-     "title": "Google揭密AI靠自我升級加速",
+     "title": "輝達強制海外雲端裝晶片追蹤軟體",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "Google旗下AI實驗室DeepMind負責人受訪時表示，近期模型能力快速躍進，關鍵在於「遞迴自我改進」，也就是讓AI系統自己幫忙找出問題並升級下一代模型。他強調Google仍把打造通用人工智慧（AGI，指像人類一樣能跨領域學習與思考的AI）視為最高目標，但會堅持保留人類監督，不會讓系統完全失控。"
+       "text": "輝達（Nvidia）11 月 30 日宣布收緊晶片出口管控，要求所有美國以外的「新興雲端」（neocloud，專門出租高階 GPU 算力的雲端業者）客戶，必須安裝開源監控軟體「Fleet Intelligence」。這套系統會即時記錄每顆 AI 晶片的身分、運作狀態與所在位置，讓美國商務部等監管機構能隨時稽核，防止受管制的晶片被走私或轉賣。輝達同時也新設了法遵長與資安長等高階職位來強化內控。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "AI開發從「工程師慢慢調教」進入「AI加速改造AI」的新階段，代表未來軟體與各行各業的AI工具更新會越來越快，上班族也得更頻繁適應新功能。"
+       "text": "輝達強調軟體不會直接回傳資料給總部或遠端鎖機，而是提供給政府查核的憑證，顯示美國對 AI 晶片流向的監管正從「賣出前審查」走向「賣出後持續追蹤」。台灣是全球 AI 伺服器與晶片製造重鎮，未來海外客戶採購與機房部署的合規門檻只會更高。"
       }
      ],
      "sources": [
-      "https://www.ft.com/content/ab1b019d-3fd2-4e06-a62d-b6dd5959c8ae"
+      "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
      ]
     },
     {
-     "title": "Uber無人計程車進軍矽谷啟動路測",
+     "title": "蘋果結盟美聯社等外媒強化Siri",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "叫車平台Uber與自駕新創Nuro近日在美國舊金山灣區展開「全無人駕駛」公路測試，車內不再配置人類安全員。這次上路的是搭載Nuro第四級自駕系統（指在特定區域內可完全不需人類介入的自動駕駛技術）的Lucid Gravity電動休旅車，接下來將先開放員工試乘，目標在2027年第一季透過Uber App正式對外營運。"
+       "text": "蘋果（Apple）於 11 月底宣布與美聯社（AP）、BBC、CNN、衛報、華盛頓郵報等多家大型新聞機構簽署商業授權協議，將即時新聞與歷史報導資料庫整合進新版對話式語音助理 Siri AI 中。當用戶向 Siri AI 詢問時事或全球新聞時，系統會直接引用這些媒體的查證內容，並在回答中附上原文連結。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "過去灣區無人計程車幾乎由Waymo獨大，Uber整合電動車廠與自駕技術加入戰局後，不只加速自駕車普及，未來台灣若引進類似服務，通勤與叫車選擇也可能改變。"
+       "text": "這項合作讓 AI 助理減少「一本正經胡說八道」的幻覺問題，同時為新聞業建立合理的版權分潤模式。對一般 iPhone 用戶來說，未來用 Siri 問時事將更可靠，也更容易一鍵點進原始新聞網站看完整報導。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/"
+      "https://www.apple.com/ne/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+      "https://www.ap.org/media-center/press-releases/2026/ap-news-is-now-available-through-siri-ai/"
      ]
     },
     {
-     "title": "傳伊朗軍用星鏈，SpaceX強烈否認",
+     "title": "Google擴大簡訊驗證救誤鎖帳號",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "據《華盛頓郵報》引述機密報告與匿名消息報導，伊朗軍方在近期衝突中曾把SpaceX的「星鏈」（Starlink，由數千顆低軌衛星組成的網路服務，可在沒有基地台的地區上網）當作備援通訊，用來操控攻擊美軍的無人機。不過SpaceX與執行長馬斯克隨即強烈否認，痛批報導完全不實，美國國防部發言人也表示目前沒有這份機密報告的紀錄。"
+       "text": "Google 宣布從 12 月 1 日起擴大「簡訊驗證」機制，讓被系統自動判定異常而停權的用戶，能直接透過手機簡訊驗證身分並快速解鎖，不用再苦等繁瑣的人工申訴。這項調整源於日前一名工程師在網路上抱怨，自己使用 Google 的 AI 寫程式工具 Antigravity 後整個 Google 帳號竟遭無預警封鎖，引發社群恐慌。Google 執行長皮查伊（Sundar Pichai）隨即澄清，該案是資安系統誤判異常活動，並非使用 AI 工具所致。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這件事還沒被證實，但已凸顯低軌衛星網路在戰場上的敏感性；對高度關注通訊韌性的台灣來說，衛星網路如何管制與防範敵對勢力濫用，也是重要課題。"
+       "text": "Google 也重申就算真的違反單一工具的使用條款，只會限制該項服務，不會連帶封鎖整個 Gmail 或雲端硬碟帳號。對把工作資料與日常信箱都綁在 Google 上的台灣上班族而言，這項自助解鎖機制能大幅降低「一夕被鎖帳」的數位風險。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+      "https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/"
      ]
     },
     {
-     "title": "獵鷹九號送新版貨運飛船補給太空站",
+     "title": "印度新創募資打造可回收火箭",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "SpaceX獵鷹九號火箭於美東時間29日上午成功升空，將航太巨頭諾斯洛普·格魯曼打造的加大版貨運太空船「Cygnus XL」送往軌道，並順利回收第一節火箭。這艘太空船載有約4,990公斤的科學實驗設備與太空人補給物資，預計在12月1日抵達國際太空站進行對接。"
+       "text": "位於印度班加羅爾的太空新創公司 Astrobase 近日完成 7500 萬美元（約新台幣 24 億元）的 A 輪募資，由知名創投 Peak XV Partners 與阿布達比投資局（ADIA）等機構領投，據傳公司估值已逼近 5 億美元。該公司由前印度太空研究組織（ISRO）火箭推進科學家與創業家共同創立，正在研發不鏽鋼打造的 SpaceX 風格可重複使用中型火箭，目標在 2029 年初進行首次軌道發射。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "隨著國際太空站進入營運後期，私營太空貨運能否穩定、低成本地載運更多實驗器材，直接影響太空生醫、新材料研發等商業應用的推進速度。"
+       "text": "其核心引擎採用與 SpaceX 星艦同級的「全流量分級燃燒」（一種能讓燃料燃燒更充分、推力更高的先進引擎設計）架構，且約八成零件都在廠內透過 3D 列印製造。全球商業太空競爭正從美國擴散到亞洲新創圈，低成本發射服務也將牽動未來低軌衛星與通訊產業的發展。"
       }
      ],
      "sources": [
-      "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25"
+      "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
      ]
     },
     {
-     "title": "智慧隱形眼鏡與繃帶讓身體變介面",
+     "title": "AI寫程式新創Rocket年底熄燈",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "在杜拜未來週活動上，兩家深科技新創展示了跳脫手錶與眼鏡的新型穿戴裝置。杜拜新創Xpanceo預告明年初將實機展示整合擴增實境顯示、無線供電與淚液健康監測的智慧隱形眼鏡；法國新創Grapheal則推出內建「石墨烯」（一種極薄、導電性極佳的奈米碳材料）感測器的智慧繃帶，不拆紗布就能用手機感應追蹤傷口酸鹼值與感染跡象。"
+       "text": "主打「vibe-coding」（用自然語言下指令就能讓 AI 自動生成軟體的開發方式）的印度新創公司 Rocket，11 月 28 日通知用戶將於今年 12 月 31 日正式關閉平台，並立即停止新用戶註冊與續約。Rocket 原本正在洽談一筆 4000 萬至 5000 萬美元的新一輪融資，但執行長九月突發心臟病住院，加上會計師事務所進行財務查核時，發現公司實際營收與對外宣稱的數字落差過大，導致投資人抽腿取消投資。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "穿戴科技正從「戴在身上的配件」走向直接貼合人體的醫療感測，未來慢性病追蹤或術後照護有機會更省時、少跑幾趟醫院。"
+       "text": "Rocket 去年底才風光募得 1500 萬美元種子輪資金，如今卻因治理與財務爭議在一年內火速退場。這也反映出 AI 生成程式碼市場競爭極度激烈，投資人對這類新創的檢視已從「追逐話題」轉向嚴格檢驗真實獲利與公司治理。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+      "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
      ]
     }
    ]
@@ -91,36 +92,52 @@
    "name": "國際趨勢",
    "items": [
     {
-     "title": "瑞士公投鬆綁軍售，打破百年嚴格中立",
+     "title": "九國簽署憲章成立全球首家國防銀行",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "瑞士選民在29日公投中以約54.3%的贊成票，通過放寬《戰爭物資法》對武器出口的嚴格限制。新規定允許瑞士向歐盟、美國、英國與日本等36個夥伴國出售武器，即使對方正處於武裝衝突中也不受限，買方轉賣給第三國也大幅鬆綁；不過礙於政治妥協與中立原則，直接或間接提供武器給烏克蘭仍被禁止。"
+       "text": "加拿大、盧森堡、比利時、烏克蘭、土耳其等九個國家 11 月 30 日在盧森堡正式簽署協定，成立全球首家跨國「國防、安全與韌性銀行」（DSRB），總部設於加拿大、歐洲中心設在盧森堡，預計 2027 年正式營運。這家銀行授權資本額達 1000 億歐元（約新台幣 3.5 兆元），立陶宛也表態將跟進加入，目標是以政府信用結合民間資本，為國防軍工供應鏈與韌性建設提供長期低利融資。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "過去瑞士因堅持中立而禁止軍火轉口，曾讓歐洲盟友大為不滿；這次鬆綁代表歐洲國防供應鏈將更順暢，也顯示地緣風險讓傳統中立國不得不調整立場。"
+       "text": "過去許多國防相關的中小企業常因銀行政策限制而難以取得貸款，DSRB 象徵西方盟國正試圖用專屬金融工具來「以金融支撐嚇阻」，加速擴充軍工產能。未來幾年歐洲與北約盟國的國防採購與供應鏈重組，也將牽動全球航太、資安與精密製造業的訂單流向。"
       }
      ],
      "sources": [
-      "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports"
+      "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank"
      ]
     },
     {
-     "title": "西班牙大選變天，極右翼半世紀首入閣",
+     "title": "OPEC+產量談判卡關延明年再議",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "西班牙29日舉行提前國會大選，執政八年的左派總理桑切斯在住房危機抗議與法案遭否決的壓力下宣布敗選。初步計票顯示，中間偏右的人民黨奪下最多席次，並有望與極右翼反移民政黨「呼聲黨」（Vox）組成執政聯盟，這將是1975年佛朗哥獨裁政權結束以來，極右翼首度進入西班牙中央政府。"
+       "text": "石油輸出國組織與盟國（OPEC+）在 11 月 29 日至 30 日召開第 42 屆部長級會議，原定要依據第三方獨立機構的產能評估來敲定 2027 年各國產油配額，但因伊拉克與哈薩克強烈反對評估結果，會議最終決定把 2027 年配額與基準線決議延後至 2027 年 6 月 6 日再談。現有產量目標將維持不變至少到明年第一季，伊拉克石油部 30 日也出面否認將暫停 OPEC 會籍的傳聞，強調爭議純屬技術計算問題。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "歐洲第四大經濟體政權右轉，未來在移民管制、財政支出與歐盟政策上預料將轉趨保守，也會進一步牽動歐洲政壇向右擺盪的整體氣氛。"
+       "text": "產油國之間對增產空間各有盤算，短期內油市供應將維持現狀，但也為明年下半年的國際油價增添變數。台灣能源高度仰賴進口，未來幾個月國際油價與中東產油國協商動向，仍會直接影響國內油電價格與輸入性通膨壓力。"
       }
      ],
      "sources": [
-      "https://www.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl",
-      "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory"
+      "https://www.ogj.com/general-interest/economics-markets/news/55421942/opec-defers-2027-output-decision-amid-production-capacity-disputes",
+      "https://www.thenationalnews.com/business/energy/2026/11/30/iraq-considers-suspending-opec-membership/"
+     ]
+    },
+    {
+     "title": "中國製造業連兩月萎縮，內需仍疲弱",
+     "body": [
+      {
+       "label": "發生什麼:",
+       "text": "中國官方 11 月 30 日公布 11 月製造業採購經理人指數（PMI，50 為榮枯線，低於 50 代表景氣收縮）為 49.4，僅比上月微升 0.1，連續第二個月處於萎縮區間，非製造業 PMI 也停留在 49.7。雖然生產指數回升至 50.5，但反映市場需求的新訂單指數維持在 49.4 的疲弱水準，出口訂單也持續承壓；不過高科技製造業 PMI 達 50.9，已連續 22 個月維持擴張。"
+      },
+      {
+       "label": "為什麼值得知道:",
+       "text": "數據顯示中國整體內需與民間消費動能依然不足，製造業呈現「傳統產業偏冷、高科技與設備製造獨撐」的分化格局。接下來幾個月中國是否會再加碼財政與消費刺激政策，將直接牽動亞洲原物料需求與台灣對中出口表現。"
+      }
+     ],
+     "sources": [
+      "https://think.ing.com/snaps/chinas-november-pmi-data-shows-sluggish-momentum/"
      ]
     }
    ]
