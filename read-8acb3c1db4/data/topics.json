@@ -1,20 +1,20 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "one_line": "",
  "sections": [
   {
    "name": "今天的看點",
    "items": [
     {
-     "title": "LINE免費貼圖封鎖即失效",
+     "title": "近七成勞工薪資低於平均",
      "body": [
       {
        "label": "為什麼熱:",
-       "text": "LINE 官方宣布自 2026 年 11 月 30 日起調整台灣免費貼圖機制，用戶領取免費貼圖或表情貼後，若封鎖該官方帳號，貼圖將同步失效無法使用。消息在 11 月底於各大媒體與社群引發討論，許多習慣「領完就封鎖」的用戶紛紛改學用「關閉提醒」取代封鎖來避開推播廣告。"
+       "text": "主計總處於 11 月 30 日公布 114 年受僱員工全年總薪資統計，受 AI 與半導體產業紅利帶動，本國籍全時員工總薪資平均數達 80.6 萬元、中位數 60.2 萬元，雙雙創下歷年新高。不過統計同時顯示，高達 68.11% 的勞工全年總薪資低於平均數，產業與薪資落差再次引發上班族熱議。"
       },
       {
        "label": "新跪的角度:",
-       "text": "我也是那個領完免費貼圖就順手封鎖官方帳號，現在只好乖乖改成關閉提醒、默默看著未讀數字一直往上疊的人。"
+       "text": "我也是那個每次看到平均薪資又創新高，都默默在心裡跟大家道歉「不好意思又是我拉低平均」的人"
       },
       {
        "label": "建議欄目:",
@@ -22,41 +22,21 @@
       }
      ],
      "sources": [
-      "https://www.nownews.com/news/6896627",
-      "https://tech.udn.com/tech/story/123154/9905050"
+      "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236912",
+      "https://money.udn.com/money/story/10869/9911776",
+      "https://www.nownews.com/news/6896972"
      ]
     },
     {
-     "title": "ChatGPT聊天工作共額度",
+     "title": "5G首推場館VIP快車道",
      "body": [
       {
        "label": "為什麼熱:",
-       "text": "OpenAI 宣布自 12 月起將 Plus、Pro 與 Business 用戶的 Chat（日常聊天）與 Work（工作與代理功能）/ Codex 整合，改以 Token 統一計算並共用同一套使用額度，僅 Instant 即時聊天模式維持不限量。官方也證實重度用戶可能會比以往更快觸及使用上限，引發訂閱族關注與討論。"
+       "text": "遠傳電信於 11 月 30 日宣布啟動全台首個 5G SA 獨立組網差異化服務，主打演唱會與大型賽事等高密度人潮場域的動態網路切片。12 月起率先於台北大巨蛋、台北小巨蛋與高雄世運主場館提供「網路快車道」，原價每日 129 元，2027 年 1 月底前開放用戶限量免費預約。"
       },
       {
        "label": "新跪的角度:",
-       "text": "我也是那個白天叫 AI 幫忙趕報告、半夜又想找水母吐兩句苦水，結果發現聊天跟上班居然要搶同一個額度的人。"
-      },
-      {
-       "label": "建議欄目:",
-       "text": "【水母半夜跟我說的話】"
-      }
-     ],
-     "sources": [
-      "https://www.inside.com.tw/article/43037-openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work",
-      "https://help.openai.com/zh-hans-cn/articles/20001625-understanding-chatgpt-and-codex-usage-limits"
-     ]
-    },
-    {
-     "title": "iPhone摺疊機裂屏改維修",
-     "body": [
-      {
-       "label": "為什麼熱:",
-       "text": "蘋果首款摺疊手機 iPhone Duo 自 10 月上市後陸續傳出內螢幕沿轉軸處開裂或出現亮線等災情，11 月底更有韓國主播直播展開手機時當場爆屏漏液的畫面在網路瘋傳。隨著備品陸續到位，蘋果在 11 月底調整售後政策，不再一律直接更換整機，而是改為優先更換內螢幕與轉軸等零組件維修。"
-      },
-      {
-       "label": "新跪的角度:",
-       "text": "我也是那個看著最新摺疊旗艦機一打開就螢幕裂掉的新聞，低頭摸摸自己這支保護貼裂了半年還捨不得換的舊手機，突然覺得它很耐用的人。"
+       "text": "我也是那個以為搶到票進場就結束了，沒想到連手機訊號都要開始預約快車道才不會轉圈圈的人"
       },
       {
        "label": "建議欄目:",
@@ -64,8 +44,30 @@
       }
      ],
      "sources": [
-      "https://www.newmobilelife.com/2026/11/30/iphone-duo-screen-crack-20261129/",
-      "https://news.nextapple.com/aitech/20261129/21A8A1E8D2A77B8FEF424B008396F95D"
+      "https://www.cna.com.tw/business/chinese/451560",
+      "https://money.udn.com/money/story/5612/9911639",
+      "https://www.storm.mg/article/11186526"
+     ]
+    },
+    {
+     "title": "車廠五人帶十二個AI寫系統",
+     "body": [
+      {
+       "label": "為什麼熱:",
+       "text": "中華汽車於 11 月 30 日獲頒「2026 台灣 AI 影響力大獎」標竿 AI 組織獎，除了在 24 個部門設立專屬 AI 顧問、推動 159 項 AI 專案，IT 團隊更由 5 名員工與 12 個 AI 代理協作，將原本預估 18 個月的 CRM 替代系統縮短至 2.5 個月完成，年省約新台幣 1,000 萬元。"
+      },
+      {
+       "label": "新跪的角度:",
+       "text": "我也是那個連自己一個人開會都常常沒頭緒，卻聽說人家五個人已經帶著十二個 AI 代理把一年半的系統寫完的人"
+      },
+      {
+       "label": "建議欄目:",
+       "text": "【水母半夜跟我說的話】"
+      }
+     ],
+     "sources": [
+      "https://www.ctee.com.tw/news/20261130701933-431207",
+      "https://sicar.com.tw/article/mitsubishi-2026-taiwan-ai-impact-award-benchmark-ai-organization"
      ]
     }
    ]
