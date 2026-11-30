@@ -2,11 +2,11 @@
   "format": "shinken-phone-update",
   "version": 1,
   "android": {
-    "versionCode": 67,
-    "versionName": "1.1.64",
-    "url": "https://lovanddes.github.io/shinken-phone/update/shinken-phone-1.1.64.apk",
-    "sha256": "a62c5305b5ab4ab91669db149ba7c9baeaa94af7d043b8ec3d9947a62d5ccb89",
-    "notes": "開 App 時,通話記錄不再被撥號鍵盤蓋住:一進去先看到通話記錄,從別的分頁切回來也一樣。\n撥號欄空白時按下面的撥號鈕,會打開撥號鍵盤,並記住你按的是哪一張卡(該鈕加粗框、另一個變淡);打好號碼再按撥出,就用那張卡。原本「帶入最近一筆通話」的做法取消。",
-    "date": "2026-11-25"
+    "versionCode": 68,
+    "versionName": "1.1.65",
+    "url": "https://lovanddes.github.io/shinken-phone/update/shinken-phone-1.1.65.apk",
+    "sha256": "aa6b5c6240f9621fbfe6e1d3a535e44e731b99089b5abf1ed631c5ad31dffae4",
+    "notes": "聯絡人詳情:SIM 撥出鈕改成跟撥號畫面一樣的藍 1/綠 2(卡名+末三碼),號碼不再被擠到折行\n拿掉聯絡人詳情底部的大「編輯聯絡人」鈕(右上角鉛筆就能編輯)\n字體開最大時,標題和「封鎖號碼」不再被切字\n通話中按鍵盤:按過的數字只佔一行、多了「清除」鈕,鍵盤不會再被擠出畫面(已送出的按鍵音收不回)",
+    "date": "2026-11-30"
   }
 }
