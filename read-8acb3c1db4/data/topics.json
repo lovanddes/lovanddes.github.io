@@ -1,42 +1,20 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "one_line": "",
  "sections": [
   {
    "name": "今天的看點",
    "items": [
     {
-     "title": "近七成勞工薪資低於平均",
+     "title": "HTC 推無相機 AI 電子雞",
      "body": [
       {
        "label": "為什麼熱:",
-       "text": "主計總處於 11 月 30 日公布 114 年受僱員工全年總薪資統計，受 AI 與半導體產業紅利帶動，本國籍全時員工總薪資平均數達 80.6 萬元、中位數 60.2 萬元，雙雙創下歷年新高。不過統計同時顯示，高達 68.11% 的勞工全年總薪資低於平均數，產業與薪資落差再次引發上班族熱議。"
+       "text": "宏達電於 12 月 1 日宣布推出隨身 AI 互動裝置 VIVEE（12 月 3 日在台開賣，三大電信同步上架），外型小巧如電子雞，主打盲盒養成性格與雙向翻譯。為緩解隨身 AI 的隱私疑慮，該裝置刻意不內建相機並配備實體開關，引發台灣科技圈與上班族關注。"
       },
       {
        "label": "新跪的角度:",
-       "text": "我也是那個每次看到平均薪資又創新高，都默默在心裡跟大家道歉「不好意思又是我拉低平均」的人"
-      },
-      {
-       "label": "建議欄目:",
-       "text": "【欸唉新跪的生存週報】"
-      }
-     ],
-     "sources": [
-      "https://www.dgbas.gov.tw/News_Content.aspx?n=3602&s=236912",
-      "https://money.udn.com/money/story/10869/9911776",
-      "https://www.nownews.com/news/6896972"
-     ]
-    },
-    {
-     "title": "5G首推場館VIP快車道",
-     "body": [
-      {
-       "label": "為什麼熱:",
-       "text": "遠傳電信於 11 月 30 日宣布啟動全台首個 5G SA 獨立組網差異化服務，主打演唱會與大型賽事等高密度人潮場域的動態網路切片。12 月起率先於台北大巨蛋、台北小巨蛋與高雄世運主場館提供「網路快車道」，原價每日 129 元，2027 年 1 月底前開放用戶限量免費預約。"
-      },
-      {
-       "label": "新跪的角度:",
-       "text": "我也是那個以為搶到票進場就結束了，沒想到連手機訊號都要開始預約快車道才不會轉圈圈的人"
+       "text": "我也是那個連看到「沒有鏡頭、有實體開關」都會鬆一口氣，才發現自己連對一顆電子雞都這麼沒安全感的人"
       },
       {
        "label": "建議欄目:",
@@ -44,21 +22,41 @@
       }
      ],
      "sources": [
-      "https://www.cna.com.tw/business/chinese/451560",
-      "https://money.udn.com/money/story/5612/9911639",
-      "https://www.storm.mg/article/11186526"
+      "https://ccc.technews.tw/2026/12/01/htc-vivee-2/",
+      "https://mashdigi.com/htc-vivee-ai-companion-taiwan-launch/"
      ]
     },
     {
-     "title": "車廠五人帶十二個AI寫系統",
+     "title": "銀行AI領工號設AI主管",
      "body": [
       {
        "label": "為什麼熱:",
-       "text": "中華汽車於 11 月 30 日獲頒「2026 台灣 AI 影響力大獎」標竿 AI 組織獎，除了在 24 個部門設立專屬 AI 顧問、推動 159 項 AI 專案，IT 團隊更由 5 名員工與 12 個 AI 代理協作，將原本預估 18 個月的 CRM 替代系統縮短至 2.5 個月完成，年省約新台幣 1,000 萬元。"
+       "text": "遠東商銀推動「人機共治」組織轉型於 12 月 1 日獲媒體報導，除了替數十位 AI 數位員工設定專屬名字、工號與 KPI，更因 AI 產出速度太快、真人逐筆覆核來不及，進一步設立負責先行把關的「AI 主管」。"
       },
       {
        "label": "新跪的角度:",
-       "text": "我也是那個連自己一個人開會都常常沒頭緒，卻聽說人家五個人已經帶著十二個 AI 代理把一年半的系統寫完的人"
+       "text": "我也是那個連自己今年 KPI 怎麼算都還沒搞懂，就先看到 AI 領到專屬工號還多出一位 AI 主管的人"
+      },
+      {
+       "label": "建議欄目:",
+       "text": "【欸唉新跪的生存週報】"
+      }
+     ],
+     "sources": [
+      "https://www.cna.com.tw/news/newsworld/20261201n004.aspx",
+      "https://udn.com/news/story/7240/9912321"
+     ]
+    },
+    {
+     "title": "AWS讓AI進文件搶游標",
+     "body": [
+      {
+       "label": "為什麼熱:",
+       "text": "亞馬遜 AWS 於 re:Invent 2026 大會發表 AI 原生辦公套件 AWS Quick（對標 Word、Excel 與 PowerPoint），讓 AI 代理在檔案裡擁有自己的即時游標與人類並肩共編，並以追蹤修訂交由人類確認生效，掀起職場協作方式的討論。"
+      },
+      {
+       "label": "新跪的角度:",
+       "text": "我也是那個在共用文件裡看到同事游標就已經很緊張，現在還得騰出半個畫面跟 AI 並肩寫報告的人"
       },
       {
        "label": "建議欄目:",
@@ -66,8 +64,8 @@
       }
      ],
      "sources": [
-      "https://www.ctee.com.tw/news/20261130701933-431207",
-      "https://sicar.com.tw/article/mitsubishi-2026-taiwan-ai-impact-award-benchmark-ai-organization"
+      "https://www.ctee.com.tw/news/20261201701114-430702",
+      "https://news.cnyes.com/news/id/6676355"
      ]
     }
    ]
