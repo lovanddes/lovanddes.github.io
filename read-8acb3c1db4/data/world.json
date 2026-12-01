@@ -1,89 +1,91 @@
 {
- "date": "2026-12-01",
- "one_line": "輝達推晶片追蹤防走私，九國簽憲章組首家跨國國防銀行",
+ "date": "2026-12-02",
+ "one_line": "中東油輪觸雷推升油價，亞馬遜強攻AI晶片與開源模型",
  "sections": [
   {
    "name": "科技新知",
    "items": [
     {
-     "title": "輝達強制海外雲端裝晶片追蹤軟體",
+     "title": "亞馬遜推開源模型與高階推理晶片",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "輝達（Nvidia）11 月 30 日宣布收緊晶片出口管控，要求所有美國以外的「新興雲端」（neocloud，專門出租高階 GPU 算力的雲端業者）客戶，必須安裝開源監控軟體「Fleet Intelligence」。這套系統會即時記錄每顆 AI 晶片的身分、運作狀態與所在位置，讓美國商務部等監管機構能隨時稽核，防止受管制的晶片被走私或轉賣。輝達同時也新設了法遵長與資安長等高階職位來強化內控。"
+       "text": "亞馬遜雲端服務（AWS）在年度大會發表首款自研「開放權重」AI 模型 Ergo（公開模型參數供下載微調），主打寫程式與企業自動化任務。為了讓它跑得更快更省錢，亞馬遜同步推出特製推論晶片 Trainium3SR，透過內建高速靜態記憶體讓文字生成速度衝上每秒 2,200 個詞元（token，AI 處理文字的基本單位）。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "輝達強調軟體不會直接回傳資料給總部或遠端鎖機，而是提供給政府查核的憑證，顯示美國對 AI 晶片流向的監管正從「賣出前審查」走向「賣出後持續追蹤」。台灣是全球 AI 伺服器與晶片製造重鎮，未來海外客戶採購與機房部署的合規門檻只會更高。"
+       "text": "這代表雲端巨頭正用自研晶片加開源模型的組合正面挑戰輝達與 OpenAI；台灣企業與開發者未來導入 AI 寫程式或客服工具時，可望有更便宜、反應更快的替代方案。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+      "https://www.aboutamazon.com/amazon-ergo",
+      "https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips"
      ]
     },
     {
-     "title": "蘋果結盟美聯社等外媒強化Siri",
+     "title": "AI遊戲塞爆，Steam停辦新品節",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "蘋果（Apple）於 11 月底宣布與美聯社（AP）、BBC、CNN、衛報、華盛頓郵報等多家大型新聞機構簽署商業授權協議，將即時新聞與歷史報導資料庫整合進新版對話式語音助理 Siri AI 中。當用戶向 Siri AI 詢問時事或全球新聞時，系統會直接引用這些媒體的查證內容，並在回答中附上原文連結。"
+       "text": "全球最大電腦遊戲平台 Steam 的母公司維爾福（Valve）宣布取消原訂 2027 年 2 月的新品節試玩活動，主因是遊戲與試玩版送審數量暴增，徹底塞爆人工審核團隊。據外媒分析，近期平台上有四到五成的新作與逾三成試玩版都標註使用了生成式 AI，大量低門檻 AI 作品湧入導致審核大塞車，活動預計最快 2027 年 6 月才會重啟。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這項合作讓 AI 助理減少「一本正經胡說八道」的幻覺問題，同時為新聞業建立合理的版權分潤模式。對一般 iPhone 用戶來說，未來用 Siri 問時事將更可靠，也更容易一鍵點進原始新聞網站看完整報導。"
+       "text": "AI 降低了創作門檻，卻也把「垃圾內容過濾」的成本轉嫁給平台與玩家；這不只影響台灣獨立遊戲開發者曝光新作的機會，也反映各類數位內容平台正共同面臨的審核危機。"
       }
      ],
      "sources": [
-      "https://www.apple.com/ne/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
-      "https://www.ap.org/media-center/press-releases/2026/ap-news-is-now-available-through-siri-ai/"
+      "https://www.cnet.com/tech/gaming/valve-cancels-steam-next-fest-ai-games/"
      ]
     },
     {
-     "title": "Google擴大簡訊驗證救誤鎖帳號",
+     "title": "Google驗證器iOS閃退急推修補",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "Google 宣布從 12 月 1 日起擴大「簡訊驗證」機制，讓被系統自動判定異常而停權的用戶，能直接透過手機簡訊驗證身分並快速解鎖，不用再苦等繁瑣的人工申訴。這項調整源於日前一名工程師在網路上抱怨，自己使用 Google 的 AI 寫程式工具 Antigravity 後整個 Google 帳號竟遭無預警封鎖，引發社群恐慌。Google 執行長皮查伊（Sundar Pichai）隨即澄清，該案是資安系統誤判異常活動，並非使用 AI 工具所致。"
+       "text": "Google 近日釋出 iPhone 版 Google Authenticator（用於產生登入一次性密碼的雙重驗證 App）5.2.2 版更新後，導致升級至 iOS 27 的用戶一點開就閃退，無法取得驗證碼登入公司或金融帳號。Google 隨即下架問題版本並緊急推出 5.2.3 版修補，同時確認用戶原有的驗證金鑰並未遺失。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "Google 也重申就算真的違反單一工具的使用條款，只會限制該項服務，不會連帶封鎖整個 Gmail 或雲端硬碟帳號。對把工作資料與日常信箱都綁在 Google 上的台灣上班族而言，這項自助解鎖機制能大幅降低「一夕被鎖帳」的數位風險。"
+       "text": "許多台灣上班族日常登入網銀、公司系統或交易所都仰賴這類驗證工具，建議近期先到 App Store 確認已更新至最新版，且切勿在閃退時直接刪除 App，以免未雲端同步的本機金鑰一併消失。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/"
+      "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
+      "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/"
      ]
     },
     {
-     "title": "印度新創募資打造可回收火箭",
+     "title": "希臘兩大部會遭駭，疑中國駭客所為",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "位於印度班加羅爾的太空新創公司 Astrobase 近日完成 7500 萬美元（約新台幣 24 億元）的 A 輪募資，由知名創投 Peak XV Partners 與阿布達比投資局（ADIA）等機構領投，據傳公司估值已逼近 5 億美元。該公司由前印度太空研究組織（ISRO）火箭推進科學家與創業家共同創立，正在研發不鏽鋼打造的 SpaceX 風格可重複使用中型火箭，目標在 2029 年初進行首次軌道發射。"
+       "text": "希臘政府證實外交部與司法部遭到嚴重網路攻擊，外交部非機密的電子郵件與文件系統一度被入侵，所幸機密外交網路未受波及，總理隨即召開國安緊急會議。希臘國家網路安全局局長指出，從攻擊手法與數位痕跡來看，疑似是西方資安界熟知的中國駭客組織所為，但因官方常透過第三方承包商操作，目前還沒證實確切的國家歸屬。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "其核心引擎採用與 SpaceX 星艦同級的「全流量分級燃燒」（一種能讓燃料燃燒更充分、推力更高的先進引擎設計）架構，且約八成零件都在廠內透過 3D 列印製造。全球商業太空競爭正從美國擴散到亞洲新創圈，低成本發射服務也將牽動未來低軌衛星與通訊產業的發展。"
+       "text": "今年以來歐洲多國政府相繼傳出疑似遭外國勢力網攻的事件，顯示地緣政治衝突已常態化延伸至數位基礎設施，也提醒台灣公部門與企業必須持續強化郵件與內網的隔離防護。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
+      "https://www.keeptalkinggreece.com/2026/12/01/chinese-hackers-behind-cyberattacks-at-greeces-foreign-and-justice-ministries/"
      ]
     },
     {
-     "title": "AI寫程式新創Rocket年底熄燈",
+     "title": "Android十二月更新擴大跨牌傳檔",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "主打「vibe-coding」（用自然語言下指令就能讓 AI 自動生成軟體的開發方式）的印度新創公司 Rocket，11 月 28 日通知用戶將於今年 12 月 31 日正式關閉平台，並立即停止新用戶註冊與續約。Rocket 原本正在洽談一筆 4000 萬至 5000 萬美元的新一輪融資，但執行長九月突發心臟病住院，加上會計師事務所進行財務查核時，發現公司實際營收與對外宣稱的數字落差過大，導致投資人抽腿取消投資。"
+       "text": "Google 推出 12 月 Android 系統與功能更新，將原本僅限自家 Pixel 手機的「碰觸傳檔」（兩支手機輕碰即可互傳照片、影片與聯絡資訊）擴大開放給小米、Oppo 與 Motorola 指定機型，三星機型也預告即將支援。此外，Gboard 輸入法也將「美國手語轉文字」AI 功能下放給更多品牌手機，並強化車載系統 Android Auto 用語音摘要 Gmail 信件的能力。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "Rocket 去年底才風光募得 1500 萬美元種子輪資金，如今卻因治理與財務爭議在一年內火速退場。這也反映出 AI 生成程式碼市場競爭極度激烈，投資人對這類新創的檢視已從「追逐話題」轉向嚴格檢驗真實獲利與公司治理。"
+       "text": "跨品牌近距離傳檔功能普及後，使用不同廠牌 Android 手機的台灣民眾互傳照片將更直覺，不用再依賴通訊軟體壓縮畫質，通勤族開車時也能更安全地用語音處理信件。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+      "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/",
+      "https://www.engadget.com/2332661/decembers-android-drop-brings-tap-to-share-and-asl-transcription-to-more-devices/"
      ]
     }
    ]
@@ -92,52 +94,52 @@
    "name": "國際趨勢",
    "items": [
     {
-     "title": "九國簽署憲章成立全球首家國防銀行",
+     "title": "荷姆茲海峽油輪觸雷，國際油價急漲",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "加拿大、盧森堡、比利時、烏克蘭、土耳其等九個國家 11 月 30 日在盧森堡正式簽署協定，成立全球首家跨國「國防、安全與韌性銀行」（DSRB），總部設於加拿大、歐洲中心設在盧森堡，預計 2027 年正式營運。這家銀行授權資本額達 1000 億歐元（約新台幣 3.5 兆元），立陶宛也表態將跟進加入，目標是以政府信用結合民間資本，為國防軍工供應鏈與韌性建設提供長期低利融資。"
+       "text": "伊朗革命衛隊海軍宣布，有三艘油輪在行經荷姆茲海峽所謂「未經授權」航道時觸及水雷並起火；加上葉門叛軍近期對沙烏地阿拉伯能源設施發動無人機與飛彈攻擊，中東航運風險再度升溫。消息一出，國際基準布蘭特原油期貨單日急漲約 4.8%，收在每桶 94.79 美元，扭轉了 11 月原本偏弱的油價走勢。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "過去許多國防相關的中小企業常因銀行政策限制而難以取得貸款，DSRB 象徵西方盟國正試圖用專屬金融工具來「以金融支撐嚇阻」，加速擴充軍工產能。未來幾年歐洲與北約盟國的國防採購與供應鏈重組，也將牽動全球航太、資安與精密製造業的訂單流向。"
+       "text": "荷姆茲海峽掌握全球約五分之一的石油海運通道，一旦航運受阻與保費飆升延續到未來幾個月，高度依賴能源進口的台灣不僅面臨國內油價與電價上漲壓力，全球通膨也可能再度抬頭。"
       }
      ],
      "sources": [
-      "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank"
+      "https://live.euronext.com/en/financial-news/oil-rises-nearly-5-demand-rebounds-middle-east-supply-disrupted"
      ]
     },
     {
-     "title": "OPEC+產量談判卡關延明年再議",
+     "title": "金正恩首以國是訪問赴北京會習近平",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "石油輸出國組織與盟國（OPEC+）在 11 月 29 日至 30 日召開第 42 屆部長級會議，原定要依據第三方獨立機構的產能評估來敲定 2027 年各國產油配額，但因伊拉克與哈薩克強烈反對評估結果，會議最終決定把 2027 年配額與基準線決議延後至 2027 年 6 月 6 日再談。現有產量目標將維持不變至少到明年第一季，伊拉克石油部 30 日也出面否認將暫停 OPEC 會籍的傳聞，強調爭議純屬技術計算問題。"
+       "text": "北韓領導人金正恩搭乘專屬裝甲列車抵達北京，展開任內首度對中國的正式「國是訪問」，這也是自 1982 年金日成以來北韓領導人首次獲得北京最高規格國是禮遇。中國國家主席習近平在人民大會堂舉行盛大歡迎儀式，雙方並就擴大經貿合作、跨境基礎建設與區域穩定展開會談。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "產油國之間對增產空間各有盤算，短期內油市供應將維持現狀，但也為明年下半年的國際油價增添變數。台灣能源高度仰賴進口，未來幾個月國際油價與中東產油國協商動向，仍會直接影響國內油電價格與輸入性通膨壓力。"
+       "text": "這場峰會正值美中俄互動頻繁且北韓近年與俄羅斯深化軍事合作之際，北京藉此重新鞏固對平壤的影響力，牽動未來幾個月東北亞安全局勢與美中韓外交談判籌碼。"
       }
      ],
      "sources": [
-      "https://www.ogj.com/general-interest/economics-markets/news/55421942/opec-defers-2027-output-decision-amid-production-capacity-disputes",
-      "https://www.thenationalnews.com/business/energy/2026/11/30/iraq-considers-suspending-opec-membership/"
+      "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china"
      ]
     },
     {
-     "title": "中國製造業連兩月萎縮，內需仍疲弱",
+     "title": "歐央行總裁拉加德傳將接掌達沃斯論壇",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "中國官方 11 月 30 日公布 11 月製造業採購經理人指數（PMI，50 為榮枯線，低於 50 代表景氣收縮）為 49.4，僅比上月微升 0.1，連續第二個月處於萎縮區間，非製造業 PMI 也停留在 49.7。雖然生產指數回升至 50.5，但反映市場需求的新訂單指數維持在 49.4 的疲弱水準，出口訂單也持續承壓；不過高科技製造業 PMI 達 50.9，已連續 22 個月維持擴張。"
+       "text": "據《彭博》報導，世界經濟論壇（WEF，每年在瑞士達沃斯舉辦全球政商領袖年會的組織）董事會計畫修改任期上限規定，為歐洲央行總裁拉加德鋪路，並預計本週五表決她作為唯一候選人的主席任命案。已宣布將於明年 2 月提早卸任歐洲央行職務的拉加德，可望接替創辦人施瓦布，成為該組織 55 年來第二位常任主席。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "數據顯示中國整體內需與民間消費動能依然不足，製造業呈現「傳統產業偏冷、高科技與設備製造獨撐」的分化格局。接下來幾個月中國是否會再加碼財政與消費刺激政策，將直接牽動亞洲原物料需求與台灣對中出口表現。"
+       "text": "這項人事異動還沒經正式表決證實，但一旦拍板，不僅代表全球最重要的政商對話平台將由資深歐洲財金領袖接手定調，歐洲央行接下來由誰接班掌舵歐元利率政策，也將直接影響明年全球資金流向。"
       }
      ],
      "sources": [
-      "https://think.ing.com/snaps/chinas-november-pmi-data-shows-sluggish-momentum/"
+      "https://www.investing.com/news/economy-news/ecbs-lagarde-set-to-be-named-world-economic-forum-chair--bloomberg-5057897",
+      "https://www.centralbanking.com/central-banks/governance/people/7978112/lagarde-to-head-world-economic-forum-report"
      ]
     }
    ]
