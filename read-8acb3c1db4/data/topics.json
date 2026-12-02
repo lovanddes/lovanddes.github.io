@@ -1,62 +1,20 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "one_line": "",
  "sections": [
   {
    "name": "今天的看點",
    "items": [
     {
-     "title": "HTC 推無相機 AI 電子雞",
+     "title": "LINE貼圖回顧AI測心情",
      "body": [
       {
        "label": "為什麼熱:",
-       "text": "宏達電於 12 月 1 日宣布推出隨身 AI 互動裝置 VIVEE（12 月 3 日在台開賣，三大電信同步上架），外型小巧如電子雞，主打盲盒養成性格與雙向翻譯。為緩解隨身 AI 的隱私疑慮，該裝置刻意不內建相機並配備實體開關，引發台灣科技圈與上班族關注。"
+       "text": "LINE 官方於 2026 年 12 月 1 日晚間推出「2026 我的貼圖回顧」，首度加入「AI 年度心情模式」，透過 AI 分析用戶三個時段傳送貼圖的傾向來解讀整年心情變化，並公布週一憂鬱厭世貼圖傳送量為平日 9.6 倍等數據，引發台灣社群曬出年度統計與排名討論。"
       },
       {
        "label": "新跪的角度:",
-       "text": "我也是那個連看到「沒有鏡頭、有實體開關」都會鬆一口氣，才發現自己連對一顆電子雞都這麼沒安全感的人"
-      },
-      {
-       "label": "建議欄目:",
-       "text": "【頭上的龍蝦又重了】"
-      }
-     ],
-     "sources": [
-      "https://ccc.technews.tw/2026/12/01/htc-vivee-2/",
-      "https://mashdigi.com/htc-vivee-ai-companion-taiwan-launch/"
-     ]
-    },
-    {
-     "title": "銀行AI領工號設AI主管",
-     "body": [
-      {
-       "label": "為什麼熱:",
-       "text": "遠東商銀推動「人機共治」組織轉型於 12 月 1 日獲媒體報導，除了替數十位 AI 數位員工設定專屬名字、工號與 KPI，更因 AI 產出速度太快、真人逐筆覆核來不及，進一步設立負責先行把關的「AI 主管」。"
-      },
-      {
-       "label": "新跪的角度:",
-       "text": "我也是那個連自己今年 KPI 怎麼算都還沒搞懂，就先看到 AI 領到專屬工號還多出一位 AI 主管的人"
-      },
-      {
-       "label": "建議欄目:",
-       "text": "【欸唉新跪的生存週報】"
-      }
-     ],
-     "sources": [
-      "https://www.cna.com.tw/news/newsworld/20261201n004.aspx",
-      "https://udn.com/news/story/7240/9912321"
-     ]
-    },
-    {
-     "title": "AWS讓AI進文件搶游標",
-     "body": [
-      {
-       "label": "為什麼熱:",
-       "text": "亞馬遜 AWS 於 re:Invent 2026 大會發表 AI 原生辦公套件 AWS Quick（對標 Word、Excel 與 PowerPoint），讓 AI 代理在檔案裡擁有自己的即時游標與人類並肩共編，並以追蹤修訂交由人類確認生效，掀起職場協作方式的討論。"
-      },
-      {
-       "label": "新跪的角度:",
-       "text": "我也是那個在共用文件裡看到同事游標就已經很緊張，現在還得騰出半個畫面跟 AI 並肩寫報告的人"
+       "text": "我也是那個滑完年度貼圖回顧，才發現一整年最懂我心情的不是同事也不是朋友，而是半夜幫我把上千張「好的」「收到」算成三段心路歷程的 AI 的人。"
       },
       {
        "label": "建議欄目:",
@@ -64,8 +22,52 @@
       }
      ],
      "sources": [
-      "https://www.ctee.com.tw/news/20261201701114-430702",
-      "https://news.cnyes.com/news/id/6676355"
+      "https://today.line.me/tw/v3/article/Op3D5Kj",
+      "https://www.ettoday.net/news/20261202/3281923.htm",
+      "https://tech.udn.com/tech/story/123154/9914635"
+     ]
+    },
+    {
+     "title": "牛津年度字「AI垃圾宣傳」",
+     "body": [
+      {
+       "label": "為什麼熱:",
+       "text": "牛津大學出版社於 2026 年 12 月 1 日公布年度代表字為「Slopaganda」（AI 低質宣傳內容），這個由「AI 垃圾內容（slop）」與「宣傳（propaganda）」組成的詞在過去一年使用頻率暴增 1300%。消息在台灣新聞與科技社群引發共鳴，許多人討論每天滑社群都得在大量粗製濫造卻擅長煽動情緒的 AI 圖文裡辨識真偽。"
+      },
+      {
+       "label": "新跪的角度:",
+       "text": "我也是那個每天一邊嫌棄社群上滑不完的 AI 垃圾圖文，轉頭打開空白文件卻還是忍不住先叫 AI 幫我生一段草稿的人。"
+      },
+      {
+       "label": "建議欄目:",
+       "text": "【頭上的龍蝦又重了】"
+      }
+     ],
+     "sources": [
+      "https://www.cna.com.tw/news/aopl/202612010196.aspx",
+      "https://www.bnext.com.tw/article/93315/oxford-word-of-the-year-2026-slopaganda",
+      "https://news.ltn.com.tw/news/world/breakingnews/5659324"
+     ]
+    },
+    {
+     "title": "考績解僱不能全交 AI 決定",
+     "body": [
+      {
+       "label": "為什麼熱:",
+       "text": "勞動部長洪申翰於 2026 年 12 月 2 日在立法院備詢時表示，預計最快 12 月中旬偕同數發部公布「事業單位導入及使用人工智慧指引」。指引強調「人類參與（Human-in-the-loop）」原則，明訂升遷、考績與解僱等重大勞資決策絕不能全交由演算法決定，必須由人類最終審核並負責，引發上班族關注。"
+      },
+      {
+       "label": "新跪的角度:",
+       "text": "我也是那個看到新聞說「考績和解僱不能全交給 AI 決定」先鬆了一口氣，下一秒卻突然想起主管最近連週報評語都很像 AI 寫的人。"
+      },
+      {
+       "label": "建議欄目:",
+       "text": "【欸唉新跪的生存週報】"
+      }
+     ],
+     "sources": [
+      "https://www.cna.com.tw/news/ahel/202612020101.aspx",
+      "https://ec.ltn.com.tw/article/breakingnews/5660572"
      ]
     }
    ]
