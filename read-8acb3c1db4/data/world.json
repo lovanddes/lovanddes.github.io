@@ -1,91 +1,91 @@
 {
- "date": "2026-12-02",
- "one_line": "中東油輪觸雷推升油價，亞馬遜強攻AI晶片與開源模型",
+ "date": "2026-12-03",
+ "one_line": "AI大資金湧入研發與資安，歐美升息與人口轉折牽動全球經濟。",
  "sections": [
   {
    "name": "科技新知",
    "items": [
     {
-     "title": "亞馬遜推開源模型與高階推理晶片",
+     "title": "前Google科學家新創募12億美元",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "亞馬遜雲端服務（AWS）在年度大會發表首款自研「開放權重」AI 模型 Ergo（公開模型參數供下載微調），主打寫程式與企業自動化任務。為了讓它跑得更快更省錢，亞馬遜同步推出特製推論晶片 Trainium3SR，透過內建高速靜態記憶體讓文字生成速度衝上每秒 2,200 個詞元（token，AI 處理文字的基本單位）。"
+       "text": "前 Google 首席科學家 Jeff Dean 離開老東家後成立的新創「Discovery Loop」，在 12 月初宣布完成高達 12 億美元的種子輪（新創最早期的募資）融資，投資方包含 Alphabet 與多位 AI 界重量級學者。這家公司專注打造能自動設計、執行並評估科學與工程實驗的 AI 系統，等於讓 AI 自己跑完整套研發流程。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這代表雲端巨頭正用自研晶片加開源模型的組合正面挑戰輝達與 OpenAI；台灣企業與開發者未來導入 AI 寫程式或客服工具時，可望有更便宜、反應更快的替代方案。"
+       "text": "過去 AI 頂多幫忙查資料或寫程式，現在開始走向全自動做實驗與自我改良，未來幾年可能大幅加快新藥、新材料與下一代 AI 晶片的研發速度。"
       }
      ],
      "sources": [
-      "https://www.aboutamazon.com/amazon-ergo",
-      "https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips"
+      "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
      ]
     },
     {
-     "title": "AI遊戲塞爆，Steam停辦新品節",
+     "title": "OpenAI攜手亞馬遜推資安AI模型",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "全球最大電腦遊戲平台 Steam 的母公司維爾福（Valve）宣布取消原訂 2027 年 2 月的新品節試玩活動，主因是遊戲與試玩版送審數量暴增，徹底塞爆人工審核團隊。據外媒分析，近期平台上有四到五成的新作與逾三成試玩版都標註使用了生成式 AI，大量低門檻 AI 作品湧入導致審核大塞車，活動預計最快 2027 年 6 月才會重啟。"
+       "text": "OpenAI 與亞馬遜雲端服務 AWS 在年度大會宣布擴大合作，將專門用於資安攻防的 GPT-6 Cyber 模型系列上架到 Amazon Bedrock（AWS 的企業 AI 模型託管平台）。OpenAI 也同步提供最高 2,500 萬美元的雲端額度，協助金融、能源等關鍵基礎設施業者用 AI 找出系統漏洞並自動修補。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "AI 降低了創作門檻，卻也把「垃圾內容過濾」的成本轉嫁給平台與玩家；這不只影響台灣獨立遊戲開發者曝光新作的機會，也反映各類數位內容平台正共同面臨的審核危機。"
+       "text": "企業面對自動化駭客攻擊的壓力越來越大，台灣許多科技廠與金融業都高度依賴 AWS，未來能直接在現有雲端環境導入這套防禦工具。"
       }
      ],
      "sources": [
-      "https://www.cnet.com/tech/gaming/valve-cancels-steam-next-fest-ai-games/"
+      "https://openai.com/index/openai-aws-reinvent-2026/",
+      "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai"
      ]
     },
     {
-     "title": "Google驗證器iOS閃退急推修補",
+     "title": "輝達推開源平台讓5G訊號變雷達",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "Google 近日釋出 iPhone 版 Google Authenticator（用於產生登入一次性密碼的雙重驗證 App）5.2.2 版更新後，導致升級至 iOS 27 的用戶一點開就閃退，無法取得驗證碼登入公司或金融帳號。Google 隨即下架問題版本並緊急推出 5.2.3 版修補，同時確認用戶原有的驗證金鑰並未遺失。"
+       "text": "輝達（NVIDIA）在華盛頓 GTC 大會發表「Aerial Sense」開源軟體平台，讓電信基地台與手機的 5G 訊號能像雷達一樣運作。透過 AI 分析無線電波碰到物體後的反射變化，系統不用額外加裝攝影機或雷達硬體，就能偵測並追蹤車輛、無人機與行人動向。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "許多台灣上班族日常登入網銀、公司系統或交易所都仰賴這類驗證工具，建議近期先到 App Store 確認已更新至最新版，且切勿在閃退時直接刪除 App，以免未雲端同步的本機金鑰一併消失。"
+       "text": "這項技術讓既有的電信網路直接升級成智慧城市的感測神經網，對台灣積極發展的 5G 專網、智慧工廠無人搬運車與無人機防禦都很有應用潛力。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
-      "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/"
+      "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "https://www.telecomstechnews.com/news/nvidia-5g-sensing-aerial-sense-3gpp-privacy/"
      ]
     },
     {
-     "title": "希臘兩大部會遭駭，疑中國駭客所為",
+     "title": "Disney+與Hulu正式整併",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "希臘政府證實外交部與司法部遭到嚴重網路攻擊，外交部非機密的電子郵件與文件系統一度被入侵，所幸機密外交網路未受波及，總理隨即召開國安緊急會議。希臘國家網路安全局局長指出，從攻擊手法與數位痕跡來看，疑似是西方資安界熟知的中國駭客組織所為，但因官方常透過第三方承包商操作，目前還沒證實確切的國家歸屬。"
+       "text": "迪士尼正式完成多年來的串流整合計畫，將旗下串流平台 Hulu 的完整片庫全面併入 Disney+ 應用程式中。美國綁定方案用戶現在不必切換 App，就能在 Disney+ 內直接收看 Hulu 影集、超過百台直播電視頻道，並使用雲端錄影功能。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "今年以來歐洲多國政府相繼傳出疑似遭外國勢力網攻的事件，顯示地緣政治衝突已常態化延伸至數位基礎設施，也提醒台灣公部門與企業必須持續強化郵件與內網的隔離防護。"
+       "text": "全球串流平台正從「各自搶客」走向「整併留人」，雖然台灣目前沒有單獨營運的 Hulu，但這類單一入口整合模式很可能會成為各大影音平台接下來的標準做法。"
       }
      ],
      "sources": [
-      "https://www.keeptalkinggreece.com/2026/12/01/chinese-hackers-behind-cyberattacks-at-greeces-foreign-and-justice-ministries/"
+      "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/"
      ]
     },
     {
-     "title": "Android十二月更新擴大跨牌傳檔",
+     "title": "全球電池價格年漲5%四年來首見",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "Google 推出 12 月 Android 系統與功能更新，將原本僅限自家 Pixel 手機的「碰觸傳檔」（兩支手機輕碰即可互傳照片、影片與聯絡資訊）擴大開放給小米、Oppo 與 Motorola 指定機型，三星機型也預告即將支援。此外，Gboard 輸入法也將「美國手語轉文字」AI 功能下放給更多品牌手機，並強化車載系統 Android Auto 用語音摘要 Gmail 信件的能力。"
+       "text": "彭博新能源財經（BNEF）最新年度調查顯示，2026 年全球鋰電池組平均價格逆勢上漲 5%，來到每度電（kWh）117 美元，這是自 2010 年統計以來第二次出現年度漲價。漲價主因是大型儲能電廠需求暴增、原料成本上升，加上中國調整出口退稅與美國關稅墊高製造成本。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "跨品牌近距離傳檔功能普及後，使用不同廠牌 Android 手機的台灣民眾互傳照片將更直覺，不用再依賴通訊軟體壓縮畫質，通勤族開車時也能更安全地用語音處理信件。"
+       "text": "電池是電動車與電網儲能最貴的核心零件，價格止跌回升意味著短期內電動車降價空間受限，也可能推升各國建置綠能儲能設施的成本。"
       }
      ],
      "sources": [
-      "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/",
-      "https://www.engadget.com/2332661/decembers-android-drop-brings-tap-to-share-and-asl-transcription-to-more-devices/"
+      "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/",
+      "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/"
      ]
     }
    ]
@@ -94,52 +94,53 @@
    "name": "國際趨勢",
    "items": [
     {
-     "title": "荷姆茲海峽油輪觸雷，國際油價急漲",
+     "title": "歐洲央行首席經濟學家暗示12月升息",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "伊朗革命衛隊海軍宣布，有三艘油輪在行經荷姆茲海峽所謂「未經授權」航道時觸及水雷並起火；加上葉門叛軍近期對沙烏地阿拉伯能源設施發動無人機與飛彈攻擊，中東航運風險再度升溫。消息一出，國際基準布蘭特原油期貨單日急漲約 4.8%，收在每桶 94.79 美元，扭轉了 11 月原本偏弱的油價走勢。"
+       "text": "歐洲央行（ECB）首席經濟學家連恩（Philip Lane）在 12 月 2 日受訪時明確表示，除非出現意外變化，否則在 12 月 17 日的利率決策會議上升息會是審慎的做法。由於歐元區 11 月通膨率仍高達 3.7%，遠高於 2% 的目標，能源成本與物價連鎖反應讓央行不敢掉以輕心。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "荷姆茲海峽掌握全球約五分之一的石油海運通道，一旦航運受阻與保費飆升延續到未來幾個月，高度依賴能源進口的台灣不僅面臨國內油價與電價上漲壓力，全球通膨也可能再度抬頭。"
+       "text": "如果歐洲央行本月真的出手升息，代表全球主要央行的緊縮壓力還沒結束，不僅會推高歐洲企業與房貸族的借貸成本，也會牽動歐元匯率與外資流向。"
       }
      ],
      "sources": [
-      "https://live.euronext.com/en/financial-news/oil-rises-nearly-5-demand-rebounds-middle-east-supply-disrupted"
+      "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+      "https://live.euronext.com/en/financial-news/ecb-chief-economist-tells-die-zeit-he-backs-december-rate-hike"
      ]
     },
     {
-     "title": "金正恩首以國是訪問赴北京會習近平",
+     "title": "美國人口恐現百年來第二次負成長",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "北韓領導人金正恩搭乘專屬裝甲列車抵達北京，展開任內首度對中國的正式「國是訪問」，這也是自 1982 年金日成以來北韓領導人首次獲得北京最高規格國是禮遇。中國國家主席習近平在人民大會堂舉行盛大歡迎儀式，雙方並就擴大經貿合作、跨境基礎建設與區域穩定展開會談。"
+       "text": "智庫布魯金斯學會（Brookings Institution）發布最新報告指出，受嚴格移民管制與遣返政策影響，美國 2026 年淨移入人口大幅轉負，可能導致美國總人口出現自 1918 年西班牙流感以來的首次年度萎縮。報告估算，美國自然出生減死亡的人口增長已不足以抵銷移民流出的缺口。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這場峰會正值美中俄互動頻繁且北韓近年與俄羅斯深化軍事合作之際，北京藉此重新鞏固對平壤的影響力，牽動未來幾個月東北亞安全局勢與美中韓外交談判籌碼。"
+       "text": "人口與勞動力減少會直接壓抑美國整體經濟成長與稅收，未來幾個月美國服務業、農業與製造業缺工問題可能加劇，進而影響物價與企業營運成本。"
       }
      ],
      "sources": [
-      "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china"
+      "https://www.brookings.edu/articles/macroeconomic-implications-of-immigration-flows-2025-2028-december-2026-update/",
+      "https://fortune.com/2026/12/02/trump-succeeds-president-1918-shrinking-america-population/"
      ]
     },
     {
-     "title": "歐央行總裁拉加德傳將接掌達沃斯論壇",
+     "title": "美元連五漲與日圓貶破161引警戒",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "據《彭博》報導，世界經濟論壇（WEF，每年在瑞士達沃斯舉辦全球政商領袖年會的組織）董事會計畫修改任期上限規定，為歐洲央行總裁拉加德鋪路，並預計本週五表決她作為唯一候選人的主席任命案。已宣布將於明年 2 月提早卸任歐洲央行職務的拉加德，可望接替創辦人施瓦布，成為該組織 55 年來第二位常任主席。"
+       "text": "受美國民間就業數據優於預期與大宗商品價格上漲帶動，市場強化對聯準會（Fed）升息的預期，推動美元連續五個交易日走強。與此同時，日圓兌美元匯率貶破 161 關卡，外匯市場高度警戒日本政府隨時可能在美日央行開會前出手干預匯市。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這項人事異動還沒經正式表決證實，但一旦拍板，不僅代表全球最重要的政商對話平台將由資深歐洲財金領袖接手定調，歐洲央行接下來由誰接班掌舵歐元利率政策，也將直接影響明年全球資金流向。"
+       "text": "日圓貶破 161 對計畫赴日旅遊的台灣民眾來說換匯看似更划算，但日本官方若突然進場阻貶將引發匯率劇烈震盪，同時強勢美元也會對台幣與亞幣帶來貶值壓力。"
       }
      ],
      "sources": [
-      "https://www.investing.com/news/economy-news/ecbs-lagarde-set-to-be-named-world-economic-forum-chair--bloomberg-5057897",
-      "https://www.centralbanking.com/central-banks/governance/people/7978112/lagarde-to-head-world-economic-forum-report"
+      "https://live.euronext.com/en/financial-news/dollar-gains-fed-expectations-yen-eyed-intervention"
      ]
     }
    ]
