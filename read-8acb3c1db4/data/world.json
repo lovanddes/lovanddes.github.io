@@ -1,91 +1,91 @@
 {
- "date": "2026-12-03",
- "one_line": "AI大資金湧入研發與資安，歐美升息與人口轉折牽動全球經濟。",
+ "date": "2026-12-04",
+ "one_line": "AI建設吸金又耗電，從債市、電力到歐美貿易戰全面牽動全球。",
  "sections": [
   {
    "name": "科技新知",
    "items": [
     {
-     "title": "前Google科學家新創募12億美元",
+     "title": "亞馬遜向藍源狂訂120趟火箭發射",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "前 Google 首席科學家 Jeff Dean 離開老東家後成立的新創「Discovery Loop」，在 12 月初宣布完成高達 12 億美元的種子輪（新創最早期的募資）融資，投資方包含 Alphabet 與多位 AI 界重量級學者。這家公司專注打造能自動設計、執行並評估科學與工程實驗的 AI 系統，等於讓 AI 自己跑完整套研發流程。"
+       "text": "亞馬遜（Amazon）在 12 月 3 日宣布與貝佐斯創辦的太空公司藍源（Blue Origin）簽約，加購 120 次「New Glenn」大型火箭發射任務，預計 2029 年起將超過 5,000 顆新一代「Amazon Leo」低軌寬頻衛星送上太空。這筆合約包含 70 趟首度啟用的超重型火箭構型，讓亞馬遜衛星總規模突破 7,000 顆，並支援手機直連衛星通訊。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "過去 AI 頂多幫忙查資料或寫程式，現在開始走向全自動做實驗與自我改良，未來幾年可能大幅加快新藥、新材料與下一代 AI 晶片的研發速度。"
+       "text": "低軌衛星就是繞著地球低空飛行的網路基地台，能補足偏鄉與海上訊號死角，也直接挑戰 SpaceX 星鏈（Starlink）的市場地位，未來台灣電信商與企業在衛星備援網路上可望有更多選擇。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+      "https://www.blueorigin.com/news/amazon-leo-secures-120-incremental-new-glenn-launches",
+      "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn"
      ]
     },
     {
-     "title": "OpenAI攜手亞馬遜推資安AI模型",
+     "title": "Google推AI遊戲共創工具",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "OpenAI 與亞馬遜雲端服務 AWS 在年度大會宣布擴大合作，將專門用於資安攻防的 GPT-6 Cyber 模型系列上架到 Amazon Bedrock（AWS 的企業 AI 模型託管平台）。OpenAI 也同步提供最高 2,500 萬美元的雲端額度，協助金融、能源等關鍵基礎設施業者用 AI 找出系統漏洞並自動修補。"
+       "text": "Google 實驗室在 12 月 3 日推出名為「Pillowfort」的網頁版 AI 遊戲開發工具，背後採用最新的 Gemini 4 模型，並找來《紀念碑谷》開發團隊 ustwo studios 共同測試。使用者不用寫程式，只要上傳手繪草圖或用對話描述點子，就能在視覺畫布上圈選畫面修改，並直接匯出可玩的 2D 或 3D 遊戲原型。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "企業面對自動化駭客攻擊的壓力越來越大，台灣許多科技廠與金融業都高度依賴 AWS，未來能直接在現有雲端環境導入這套防禦工具。"
+       "text": "工具目前先在美國、日本等七國開放 18 歲以上用戶試用，台灣暫列候補名單；這代表未來做遊戲或互動內容的門檻大幅降低，小型設計團隊或一般上班族都能用 AI 快速把創意變成原型。"
       }
      ],
      "sources": [
-      "https://openai.com/index/openai-aws-reinvent-2026/",
-      "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai"
+      "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort"
      ]
     },
     {
-     "title": "輝達推開源平台讓5G訊號變雷達",
+     "title": "福特平價電動皮卡標配自駕硬體",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "輝達（NVIDIA）在華盛頓 GTC 大會發表「Aerial Sense」開源軟體平台，讓電信基地台與手機的 5G 訊號能像雷達一樣運作。透過 AI 分析無線電波碰到物體後的反射變化，系統不用額外加裝攝影機或雷達硬體，就能偵測並追蹤車輛、無人機與行人動向。"
+       "text": "福特（Ford）在 12 月 3 日宣布，預計 2027 年底上市的中型純電皮卡「Fathom」起售價壓低至 28,350 美元（約新台幣 90 多萬元），且全車系標配下一代「BlueCruise」免手握自動駕駛硬體。這套由福特旗下 Latitude AI 自主研發的新系統製造成本大降約三成，主打可在高速公路匝道到匝道間自動變換車道與上下交流道。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這項技術讓既有的電信網路直接升級成智慧城市的感測神經網，對台灣積極發展的 5G 專網、智慧工廠無人搬運車與無人機防禦都很有應用潛力。"
+       "text": "過去高階輔助駕駛多半只出現在昂貴車款，福特把自駕硬體放進平價電動車，顯示車廠正靠自研晶片與系統壓低成本，未來台灣民眾買平價電動車時，也更有機會享有同等級的長途駕駛輔助功能。"
       }
      ],
      "sources": [
-      "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-      "https://www.telecomstechnews.com/news/nvidia-5g-sensing-aerial-sense-3gpp-privacy/"
+      "https://techcrunch.com/2026/12/03/ford-rethinks-hands-free-driving-from-the-chip-up-starting-with-its-fathom-electric-truck/",
+      "https://fortune.com/2026/12/03/ford-fathom-hands-free-bluecruise-sammy-omari-latitude-ai/"
      ]
     },
     {
-     "title": "Disney+與Hulu正式整併",
+     "title": "監控爭議延燒，Flock裁員近三成",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "迪士尼正式完成多年來的串流整合計畫，將旗下串流平台 Hulu 的完整片庫全面併入 Disney+ 應用程式中。美國綁定方案用戶現在不必切換 App，就能在 Disney+ 內直接收看 Hulu 影集、超過百台直播電視頻道，並使用雲端錄影功能。"
+       "text": "主打自動車牌辨識攝影機的美國公共安全科技公司 Flock Safety 宣布裁員 28%（約 391 人），並計畫將成長較快的無人機業務分拆獨立。該公司近期因接連傳出警員私下濫用系統追蹤民眾行蹤，引發美國多個地方政府抗議並取消合約，導致營運成長不如預期。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "全球串流平台正從「各自搶客」走向「整併留人」，雖然台灣目前沒有單獨營運的 Hulu，但這類單一入口整合模式很可能會成為各大影音平台接下來的標準做法。"
+       "text": "智慧攝影機與車牌辨識能協助治安，但一旦缺乏使用規範就容易踩到隱私紅線；這起裁員潮提醒各國政府與科技業，推動智慧城市監控設備時，資料權限與監督機制若沒做好，反而會遭到民意反撲。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/"
+      "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
+      "https://www.theguardian.com/technology/2026/dec/02/flock-job-cuts-surveillance-backlash"
      ]
     },
     {
-     "title": "全球電池價格年漲5%四年來首見",
+     "title": "AI機房太吵，紐澤西居民告微軟",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "彭博新能源財經（BNEF）最新年度調查顯示，2026 年全球鋰電池組平均價格逆勢上漲 5%，來到每度電（kWh）117 美元，這是自 2010 年統計以來第二次出現年度漲價。漲價主因是大型儲能電廠需求暴增、原料成本上升，加上中國調整出口退稅與美國關稅墊高製造成本。"
+       "text": "美國紐澤西州瓦恩蘭（Vineland）居民向聯邦法院提起集體訴訟，控告微軟（Microsoft）及資料中心開發商 DataOne、雲端業者 Nebius。居民指控當地一座由高爾夫球場改建、用來支援微軟 AI 服務的 300 兆瓦資料中心，因現場啟用高達 62 座燃油發電機全天候供電，產生如噴射機般的噪音與震動，嚴重影響睡眠與房價。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "電池是電動車與電網儲能最貴的核心零件，價格止跌回升意味著短期內電動車降價空間受限，也可能推升各國建置綠能儲能設施的成本。"
+       "text": "AI 資料中心耗電量驚人，當電網來不及拉線時，業者常先靠發電機硬撐，結果把環境成本轉嫁給鄰居；台灣近年也在爭取大型 AI 機房落地，電力供應與選址環評的衝突將會是接下來的重要課題。"
       }
      ],
      "sources": [
-      "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/",
-      "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/"
+      "https://whyy.org/articles/vineland-new-jersey-data-center-lawsuit/"
      ]
     }
    ]
@@ -94,53 +94,53 @@
    "name": "國際趨勢",
    "items": [
     {
-     "title": "歐洲央行首席經濟學家暗示12月升息",
+     "title": "美墨有望G20前敲定關稅協議",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "歐洲央行（ECB）首席經濟學家連恩（Philip Lane）在 12 月 2 日受訪時明確表示，除非出現意外變化，否則在 12 月 17 日的利率決策會議上升息會是審慎的做法。由於歐元區 11 月通膨率仍高達 3.7%，遠高於 2% 的目標，能源成本與物價連鎖反應讓央行不敢掉以輕心。"
+       "text": "墨西哥總統薛恩鮑姆（Claudia Sheinbaum）在 12 月 3 日表示，樂觀看待美墨兩國趕在 12 月中旬邁阿密 G20 領袖峰會前，達成一項臨時貿易協議。墨西哥正爭取美國調降針對汽車、鋼鐵與鋁材的「232 條款」（美國以國安為由加徵關稅的法條）稅率，並要求豁免未來的貿易調查關稅，同時承諾擴大採購美國發電設備以縮小貿易逆差。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "如果歐洲央行本月真的出手升息，代表全球主要央行的緊縮壓力還沒結束，不僅會推高歐洲企業與房貸族的借貸成本，也會牽動歐元匯率與外資流向。"
+       "text": "不少台灣電子與汽車零組件廠近年都赴墨西哥設廠，藉此免稅銷往美國；若美墨順利談妥降稅與豁免條件，將直接影響台商在北美供應鏈的成本與接單佈局。"
       }
      ],
      "sources": [
-      "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
-      "https://live.euronext.com/en/financial-news/ecb-chief-economist-tells-die-zeit-he-backs-december-rate-hike"
+      "https://www.investing.com/news/economy-news/mexico-wants-lower-us-autos-metals-tariffs-exemptions-from-future-duties-envoy-says-5062618"
      ]
     },
     {
-     "title": "美國人口恐現百年來第二次負成長",
+     "title": "歐盟車業補貼爆內鬨，法拒納日韓",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "智庫布魯金斯學會（Brookings Institution）發布最新報告指出，受嚴格移民管制與遣返政策影響，美國 2026 年淨移入人口大幅轉負，可能導致美國總人口出現自 1918 年西班牙流感以來的首次年度萎縮。報告估算，美國自然出生減死亡的人口增長已不足以抵銷移民流出的缺口。"
+       "text": "歐盟各國工業部長 12 月 3 日在布魯塞爾開會，針對「歐洲製造」汽車產業補助與本土比例門檻展開攻防。雖然輪值主席國愛爾蘭提出的折衷草案有意把日本與南韓納入零件認證範圍，但法國工業部長公開反對把歐洲經濟圈延伸到日韓，擔心削弱對歐洲本土車廠的保護；豐田與現代汽車則擔憂自己在歐洲設廠仍會受牽連。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "人口與勞動力減少會直接壓抑美國整體經濟成長與稅收，未來幾個月美國服務業、農業與製造業缺工問題可能加劇，進而影響物價與企業營運成本。"
+       "text": "歐盟原本想靠本土製造規範防堵低價中國電動車，但若連日韓供應鏈都被排除，可能推高歐洲車價並引發貿易摩擦，後續結果也將牽動台灣車用零件廠打入歐洲車系的機會。"
       }
      ],
      "sources": [
-      "https://www.brookings.edu/articles/macroeconomic-implications-of-immigration-flows-2025-2028-december-2026-update/",
-      "https://fortune.com/2026/12/02/trump-succeeds-president-1918-shrinking-america-population/"
+      "https://www.japantimes.co.jp/business/2026/12/03/toyota-hyundai-europe-squeeze/",
+      "https://live.euronext.com/en/financial-news/france-opposes-extending-made-europe-car-scheme-japan-south-korea-says-industry"
      ]
     },
     {
-     "title": "美元連五漲與日圓貶破161引警戒",
+     "title": "科技巨頭狂發債，歐央行示警風險",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "受美國民間就業數據優於預期與大宗商品價格上漲帶動，市場強化對聯準會（Fed）升息的預期，推動美元連續五個交易日走強。與此同時，日圓兌美元匯率貶破 161 關卡，外匯市場高度警戒日本政府隨時可能在美日央行開會前出手干預匯市。"
+       "text": "金融時報與市場數據顯示，亞馬遜、Google 母公司 Alphabet、微軟、Meta 與甲骨文等五大科技巨頭，今年已合計發行高達 2,180 億美元的公司債（較去年翻倍），佔全球投資等級公司債發行量近一成。這波為了籌措 AI 基礎建設資金的舉債潮，已引發歐洲央行（ECB）與國際貨幣基金（IMF）關注，警告退休基金與債券指數正悄悄變成高度押注單一科技產業的風險組合。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "日圓貶破 161 對計畫赴日旅遊的台灣民眾來說換匯看似更划算，但日本官方若突然進場阻貶將引發匯率劇烈震盪，同時強勢美元也會對台幣與亞幣帶來貶值壓力。"
+       "text": "「投資等級債」指的是信用評等高、被視為較穩健的企業債券；一般台灣上班族買的穩健型債券基金或 ETF，背後可能不知不覺裝滿了科技巨頭的 AI 債務，投資時得留意產業過度集中的風險。"
       }
      ],
      "sources": [
-      "https://live.euronext.com/en/financial-news/dollar-gains-fed-expectations-yen-eyed-intervention"
+      "https://dealroom.co/news/178433-bond-funds-are-quietly-turning-into-ai-bets-as-big-tech-s-218b-borrowing/",
+      "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/focus/2026/html/ecb.fsrbox202611_04~f35a6e3544.en.html"
      ]
     }
    ]
