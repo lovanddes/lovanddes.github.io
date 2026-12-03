@@ -2,11 +2,11 @@
   "format": "shinken-sms-update",
   "version": 1,
   "android": {
-    "versionCode": 14,
-    "versionName": "0.1.13",
-    "url": "https://lovanddes.github.io/shinken-sms/update/shinken-sms-0.1.13.apk",
-    "sha256": "44c7da3beb802042510d0ec69ac25a45250eb90441e98ddb7bb47d62d042cb61",
-    "notes": "新增「手動已讀」設定:開啟後,點進對話再返回不會自動變已讀,要按畫面最下面的大按鈕「標為已讀」才算。預設關閉,和以前一樣。",
+    "versionCode": 15,
+    "versionName": "0.1.14",
+    "url": "https://lovanddes.github.io/shinken-sms/update/shinken-sms-0.1.14.apk",
+    "sha256": "5932c1fd528d698e19c5a9827d16c42a1459de39dadd4fce8294b7fc13d11e16",
+    "notes": "標為已讀後會直接回到列表,而且「只看未讀」會保留,可以接著處理下一筆。\n進對話再返回,搜尋字和「只看未讀」不會歸零。",
     "date": "2026-12-03"
   }
 }
