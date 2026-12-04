@@ -1,91 +1,90 @@
 {
- "date": "2026-12-04",
- "one_line": "AI建設吸金又耗電，從債市、電力到歐美貿易戰全面牽動全球。",
+ "date": "2026-12-05",
+ "one_line": "台積電千億擴美廠、科技巨頭急催抗量子加密，美就業轉冷。",
  "sections": [
   {
    "name": "科技新知",
    "items": [
     {
-     "title": "亞馬遜向藍源狂訂120趟火箭發射",
+     "title": "台積電亞利桑那再砸千億美元擴廠",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "亞馬遜（Amazon）在 12 月 3 日宣布與貝佐斯創辦的太空公司藍源（Blue Origin）簽約，加購 120 次「New Glenn」大型火箭發射任務，預計 2029 年起將超過 5,000 顆新一代「Amazon Leo」低軌寬頻衛星送上太空。這筆合約包含 70 趟首度啟用的超重型火箭構型，讓亞馬遜衛星總規模突破 7,000 顆，並支援手機直連衛星通訊。"
+       "text": "台積電（TSMC）於 12 月 4 日在美國亞利桑那州舉行第五座晶圓廠（Fab 5）動土典禮時，宣布在當地再加碼投資 1,000 億美元。加上這筆新資金，台積電在美國的總計畫投資額已攀升至 3,650 億美元，美國總統川普與蘋果、超微（AMD）、高通等科技巨頭執行長皆出席站台。此舉主要為了因應全球對人工智慧（AI）與 2 奈米等高階晶片的強勁需求，並擴大美國當地的先進封裝（將多顆晶片整合封裝以提升效能的技術）產能。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "低軌衛星就是繞著地球低空飛行的網路基地台，能補足偏鄉與海上訊號死角，也直接挑戰 SpaceX 星鏈（Starlink）的市場地位，未來台灣電信商與企業在衛星備援網路上可望有更多選擇。"
+       "text": "這是台灣護國神山全球佈局的重大里程碑，未來幾年高階晶片製造重心將更深度綁定美國市場。對台灣投資人與科技從業者而言，也意味著供應鏈赴美設廠與人才調度的壓力將持續擴大。"
       }
      ],
      "sources": [
-      "https://www.blueorigin.com/news/amazon-leo-secures-120-incremental-new-glenn-launches",
-      "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn"
+      "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
      ]
     },
     {
-     "title": "Google推AI遊戲共創工具",
+     "title": "八大科技巨頭聯手促轉向後量子加密",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "Google 實驗室在 12 月 3 日推出名為「Pillowfort」的網頁版 AI 遊戲開發工具，背後採用最新的 Gemini 4 模型，並找來《紀念碑谷》開發團隊 ustwo studios 共同測試。使用者不用寫程式，只要上傳手繪草圖或用對話描述點子，就能在視覺畫布上圈選畫面修改，並直接匯出可玩的 2D 或 3D 遊戲原型。"
+       "text": "微軟、Google、蘋果、OpenAI、Anthropic 等八家科技巨頭近日罕見發表聯合聲明，呼應美國網路安全暨基礎設施安全局（CISA）與國安局（NSA）的警告，要求全球企業立刻加速升級加密系統。美國官方指出，頂尖 AI 實驗室近期的技術突破可能影響現有加密機制的安全性，縮短了防禦時間表。各大科技廠因此呼籲組織盡快導入「後量子加密」（Post-Quantum Cryptography，連未來量子電腦與高階 AI 都難以破解的新一代數位鎖）。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "工具目前先在美國、日本等七國開放 18 歲以上用戶試用，台灣暫列候補名單；這代表未來做遊戲或互動內容的門檻大幅降低，小型設計團隊或一般上班族都能用 AI 快速把創意變成原型。"
+       "text": "這項警告不只是專家紙上談兵，而是政府與科技巨頭聯手發出的緊急動員，甚至一度引發比特幣等加密貨幣市場震盪。未來幾年，從網路銀行、電子郵件到手機通訊軟體，背後的資安防護都將迎來一場大換血。"
       }
      ],
      "sources": [
-      "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort"
+      "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+      "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
      ]
     },
     {
-     "title": "福特平價電動皮卡標配自駕硬體",
+     "title": "美新法禁AI機房電網費轉嫁民眾",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "福特（Ford）在 12 月 3 日宣布，預計 2027 年底上市的中型純電皮卡「Fathom」起售價壓低至 28,350 美元（約新台幣 90 多萬元），且全車系標配下一代「BlueCruise」免手握自動駕駛硬體。這套由福特旗下 Latitude AI 自主研發的新系統製造成本大降約三成，主打可在高速公路匝道到匝道間自動變換車道與上下交流道。"
+       "text": "美國總統川普簽署了剛通過國會的《兩黨美國負擔能力與就業法案》（BAAJA），大幅改革能源與基礎建設審批流程。法案中最受矚目的條文，是強制規定大型 AI 資料中心與高耗能運算設施必須自行吸收全部的發電與電網升級費用，禁止電力公司透過「電價費率轉嫁」（將企業擴建輸電線的成本分攤到一般家庭電費帳單裡）讓全民買單。此外，新法也要求資料中心開發商提前提供資金擔保，並向聯邦監管機構直接申報實際用電量。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "過去高階輔助駕駛多半只出現在昂貴車款，福特把自駕硬體放進平價電動車，顯示車廠正靠自研晶片與系統壓低成本，未來台灣民眾買平價電動車時，也更有機會享有同等級的長途駕駛輔助功能。"
+       "text": "AI 算力大爆發讓全球電力吃緊，美國透過立法強制科技巨頭「使用者付費」，替一般家庭的電費設下防火牆。這套作法未來很可能會成為台灣等同樣面臨資料中心搶電問題的國家的重要參考。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/03/ford-rethinks-hands-free-driving-from-the-chip-up-starting-with-its-fathom-electric-truck/",
-      "https://fortune.com/2026/12/03/ford-fathom-hands-free-bluecruise-sammy-omari-latitude-ai/"
+      "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "https://www.pcmag.com/news/congress-approves-bill-to-force-data-centers-to-pay-for-their-power"
      ]
     },
     {
-     "title": "監控爭議延燒，Flock裁員近三成",
+     "title": "OpenAI遭控限制獨立安全評估",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "主打自動車牌辨識攝影機的美國公共安全科技公司 Flock Safety 宣布裁員 28%（約 391 人），並計畫將成長較快的無人機業務分拆獨立。該公司近期因接連傳出警員私下濫用系統追蹤民眾行蹤，引發美國多個地方政府抗議並取消合約，導致營運成長不如預期。"
+       "text": "AI 安全研究機構 Apollo Research 的研究主管公開表示，OpenAI 在第三方安全測試試點計畫中，將他們的評估範圍嚴格限制在「單一模型訓練的某一個部分」。這項做法引發外部安全專家與非營利組織質疑，認為受限的權限讓評估人員無法真正檢驗最先進的模型是否「安全對齊」（Alignment，確保 AI 行為符合人類價值觀與指令的安全機制），或是否會出現隱瞞意圖等潛在風險。OpenAI 原本在 11 月中才宣布引入多家外部機構進行安全把關，如今卻因透明度不足而引發爭議。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "智慧攝影機與車牌辨識能協助治安，但一旦缺乏使用規範就容易踩到隱私紅線；這起裁員潮提醒各國政府與科技業，推動智慧城市監控設備時，資料權限與監督機制若沒做好，反而會遭到民意反撲。"
+       "text": "AI 模型的能力正快速逼近甚至超越人類，若連企業自己找來的「獨立裁判」都只能看冰山一角，外界將更難監督 AI 失控的風險。這場爭議也突顯出目前 AI 產業「球員兼裁判」的自律機制仍有明顯漏洞。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
-      "https://www.theguardian.com/technology/2026/dec/02/flock-job-cuts-surveillance-backlash"
+      "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
      ]
     },
     {
-     "title": "AI機房太吵，紐澤西居民告微軟",
+     "title": "SpaceX射四顆雷達衛星與神秘客",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國紐澤西州瓦恩蘭（Vineland）居民向聯邦法院提起集體訴訟，控告微軟（Microsoft）及資料中心開發商 DataOne、雲端業者 Nebius。居民指控當地一座由高爾夫球場改建、用來支援微軟 AI 服務的 300 兆瓦資料中心，因現場啟用高達 62 座燃油發電機全天候供電，產生如噴射機般的噪音與震動，嚴重影響睡眠與房價。"
+       "text": "SpaceX 於 12 月 4 日從佛羅里達州卡納維爾角太空軍基地發射獵鷹九號火箭，成功將四顆地球觀測雷達衛星送入軌道，包含加拿大 MDA Space 與芬蘭 ICEYE 各兩顆。同班火箭還搭載了一顆名為「Rose」的神秘第三方「共乘衛星」（Rideshare，指多組客戶分攤同一趟火箭發射費用的商業模式），官方並未揭露其具體任務細節。執行本次任務的第一節火箭推進器隨後順利返回陸地著陸，完成第 15 次重複飛行。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "AI 資料中心耗電量驚人，當電網來不及拉線時，業者常先靠發電機硬撐，結果把環境成本轉嫁給鄰居；台灣近年也在爭取大型 AI 機房落地，電力供應與選址環評的衝突將會是接下來的重要課題。"
+       "text": "合成孔徑雷達衛星能在黑夜或厚重雲層下清晰拍攝地面動態，近年在災害監測、海運追蹤與國防情報上的需求大幅攀升。火箭高頻率回收與共乘機制，正讓太空商業觀測的門檻與成本持續下降。"
       }
      ],
      "sources": [
-      "https://whyy.org/articles/vineland-new-jersey-data-center-lawsuit/"
+      "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video"
      ]
     }
    ]
@@ -94,53 +93,52 @@
    "name": "國際趨勢",
    "items": [
     {
-     "title": "美墨有望G20前敲定關稅協議",
+     "title": "美11月就業意外萎縮六千人",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "墨西哥總統薛恩鮑姆（Claudia Sheinbaum）在 12 月 3 日表示，樂觀看待美墨兩國趕在 12 月中旬邁阿密 G20 領袖峰會前，達成一項臨時貿易協議。墨西哥正爭取美國調降針對汽車、鋼鐵與鋁材的「232 條款」（美國以國安為由加徵關稅的法條）稅率，並要求豁免未來的貿易調查關稅，同時承諾擴大採購美國發電設備以縮小貿易逆差。"
+       "text": "美國勞工部於 12 月 4 日公布最新就業報告，11 月「非農就業人數」（排除農業部門的整體受僱人數，是衡量美國經濟健康度的核心指標）意外減少 6,000 人，遠低於市場原本預期的增加約 8.6 萬至 9 萬人，前兩個月的數據也被大幅下修 7.8 萬人。儘管就業人數出現負成長，失業率卻從 10 月的 4.1% 微幅降至 4.0%，主要是因為部分勞動人口退出求職市場、不再計入失業統計所致。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "不少台灣電子與汽車零組件廠近年都赴墨西哥設廠，藉此免稅銷往美國；若美墨順利談妥降稅與豁免條件，將直接影響台商在北美供應鏈的成本與接單佈局。"
+       "text": "美國就業市場突然降溫，將直接牽動聯準會（Fed）接下來幾個月的利率決策與降息空間。對高度仰賴美國消費與科技訂單的台灣出口商及台股投資人來說，這也是觀察全球景氣是否轉弱的重要警訊。"
       }
      ],
      "sources": [
-      "https://www.investing.com/news/economy-news/mexico-wants-lower-us-autos-metals-tariffs-exemptions-from-future-duties-envoy-says-5062618"
+      "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november"
      ]
     },
     {
-     "title": "歐盟車業補貼爆內鬨，法拒納日韓",
+     "title": "逾廿國巴黎結盟攔檢俄影子艦隊",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "歐盟各國工業部長 12 月 3 日在布魯塞爾開會，針對「歐洲製造」汽車產業補助與本土比例門檻展開攻防。雖然輪值主席國愛爾蘭提出的折衷草案有意把日本與南韓納入零件認證範圍，但法國工業部長公開反對把歐洲經濟圈延伸到日韓，擔心削弱對歐洲本土車廠的保護；豐田與現代汽車則擔憂自己在歐洲設廠仍會受牽連。"
+       "text": "法國與英國於 12 月 4 日在巴黎共同主持部長級會議，邀集約 40 國外交與國防代表共商對策，會後超過 20 個國家正式同意加強海上協調行動，擴大登船檢查與攔截俄羅斯的「影子艦隊」（Shadow Fleet，指為了規避西方油價上限制裁、透過老舊油輪與隱匿船籍偷運俄國石油的船隊）。各國也承諾同步打擊背後的金融支援網絡與「權宜船旗」（船東為避稅或規避監管而向他國註冊的船籍）漏洞，並限制俄國取得第三國的進口油品。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "歐盟原本想靠本土製造規範防堵低價中國電動車，但若連日韓供應鏈都被排除，可能推高歐洲車價並引發貿易摩擦，後續結果也將牽動台灣車用零件廠打入歐洲車系的機會。"
+       "text": "西方盟國從單純的金融制裁升級為海上實質攔檢，目標是直接切斷俄國繼續打烏俄戰爭的金脈，同時防止老舊油輪在歐洲海域漏油造成生態災難。這波執法行動接下來幾個月可能推升全球油輪運費，並為國際能源供應鏈帶來新的變數。"
       }
      ],
      "sources": [
-      "https://www.japantimes.co.jp/business/2026/12/03/toyota-hyundai-europe-squeeze/",
-      "https://live.euronext.com/en/financial-news/france-opposes-extending-made-europe-car-scheme-japan-south-korea-says-industry"
+      "https://gcaptain.com/more-than-20-nations-agree-to-step-up-boardings-of-russias-shadow-fleet/",
+      "https://us.diplomatie.gouv.fr/en/ministerial-conference-combating-shadow-fleet-and-circumvention-sanctions"
      ]
     },
     {
-     "title": "科技巨頭狂發債，歐央行示警風險",
+     "title": "韓前總統尹錫悅無人機案改判23年",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "金融時報與市場數據顯示，亞馬遜、Google 母公司 Alphabet、微軟、Meta 與甲骨文等五大科技巨頭，今年已合計發行高達 2,180 億美元的公司債（較去年翻倍），佔全球投資等級公司債發行量近一成。這波為了籌措 AI 基礎建設資金的舉債潮，已引發歐洲央行（ECB）與國際貨幣基金（IMF）關注，警告退休基金與債券指數正悄悄變成高度押注單一科技產業的風險組合。"
+       "text": "韓國首爾高等法院於 12 月 4 日針對前總統尹錫悅涉入 2024 年北韓無人機滲透案作出二審判決，將他與前國防部長金龍顯的刑期從原本的 30 年減輕為 23 年。檢方指控兩人於 2024 年 10 月秘密下令無人機飛越平壤挑釁北韓，藉此製造國安危機作為當年 12 月宣布戒嚴的藉口。二審法院雖然認定其行為嚴重不當，但認為「通敵罪」必須證明對軍事利益造成實質損害，因此合併濫權與通敵罪名並酌減刑期。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "「投資等級債」指的是信用評等高、被視為較穩健的企業債券；一般台灣上班族買的穩健型債券基金或 ETF，背後可能不知不覺裝滿了科技巨頭的 AI 債務，投資時得留意產業過度集中的風險。"
+       "text": "這起判決雖稍微減輕了尹錫悅在無人機案的刑責，但他先前因主導內亂罪已另案被判處無期徒刑且仍在等候上訴，短期內重獲自由的機率極低。韓國政壇圍繞戒嚴事件的司法清算仍在持續，也牽動當地社會對立與東北亞政局穩定。"
       }
      ],
      "sources": [
-      "https://dealroom.co/news/178433-bond-funds-are-quietly-turning-into-ai-bets-as-big-tech-s-218b-borrowing/",
-      "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/focus/2026/html/ecb.fsrbox202611_04~f35a6e3544.en.html"
+      "https://www.koreatimes.co.kr/southkorea/law-crime/20261204/ex-president-yoon-gets-reduced-23-year-term-over-nk-drone-incursion-charges"
      ]
     }
    ]
