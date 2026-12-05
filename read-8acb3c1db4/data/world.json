@@ -1,90 +1,88 @@
 {
- "date": "2026-12-05",
- "one_line": "台積電千億擴美廠、科技巨頭急催抗量子加密，美就業轉冷。",
+ "date": "2026-12-06",
+ "one_line": "AI算力與資安攻防雙雙升級，能源與關鍵礦物風險仍牽動全球。",
  "sections": [
   {
    "name": "科技新知",
    "items": [
     {
-     "title": "台積電亞利桑那再砸千億美元擴廠",
+     "title": "輝達延遲繳交財報，文件點名高層失職",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "台積電（TSMC）於 12 月 4 日在美國亞利桑那州舉行第五座晶圓廠（Fab 5）動土典禮時，宣布在當地再加碼投資 1,000 億美元。加上這筆新資金，台積電在美國的總計畫投資額已攀升至 3,650 億美元，美國總統川普與蘋果、超微（AMD）、高通等科技巨頭執行長皆出席站台。此舉主要為了因應全球對人工智慧（AI）與 2 奈米等高階晶片的強勁需求，並擴大美國當地的先進封裝（將多顆晶片整合封裝以提升效能的技術）產能。"
+       "text": "輝達（Nvidia）延遲向美國證交會提交例行季報「Form 10-Q」（美國上市公司每季必須公開的財務報告書），並在申報文件中罕見坦承公司內部控制有重大缺失，直言高階管理層未能樹立適當的示範。文件也透露董事會仍在調查執行長黃仁勳與前銷售主管等人，是否涉及與遭疑走私晶片至中國的客戶有不當往來。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這是台灣護國神山全球佈局的重大里程碑，未來幾年高階晶片製造重心將更深度綁定美國市場。對台灣投資人與科技從業者而言，也意味著供應鏈赴美設廠與人才調度的壓力將持續擴大。"
+       "text": "台灣是輝達最關鍵的晶片製造與 AI 伺服器供應鏈基地，高層內控風暴若引發美國監管機構擴大審查，可能直接影響出口合規門檻與台廠出貨節奏。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+      "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
      ]
     },
     {
-     "title": "八大科技巨頭聯手促轉向後量子加密",
+     "title": "Pebble推平價AI語音戒指",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "微軟、Google、蘋果、OpenAI、Anthropic 等八家科技巨頭近日罕見發表聯合聲明，呼應美國網路安全暨基礎設施安全局（CISA）與國安局（NSA）的警告，要求全球企業立刻加速升級加密系統。美國官方指出，頂尖 AI 實驗室近期的技術突破可能影響現有加密機制的安全性，縮短了防禦時間表。各大科技廠因此呼籲組織盡快導入「後量子加密」（Post-Quantum Cryptography，連未來量子電腦與高階 AI 都難以破解的新一代數位鎖）。"
+       "text": "穿戴裝置品牌 Pebble 推出新款智慧戒指「Index 01」，定價僅 75 美元（約新台幣 2,400 元），重量約 5 公克且不設充電孔，電力可支撐約 12 至 15 小時的累計錄音時間。它不像常見智慧戒主打健康監測，而是採用類似對講機的設計，只有按住戒指上的按鈕才會錄音，再透過手機轉成文字並串接 ChatGPT、Claude 或 Notion 等工具。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這項警告不只是專家紙上談兵，而是政府與科技巨頭聯手發出的緊急動員，甚至一度引發比特幣等加密貨幣市場震盪。未來幾年，從網路銀行、電子郵件到手機通訊軟體，背後的資安防護都將迎來一場大換血。"
+       "text": "過去穿戴式 AI 裝置常因全天候收音引發隱私疑慮且價格偏高，這款平價又強調「按鍵才錄音」的設計，讓一般上班族能更安心地把靈感或待辦事項隨時記錄下來。"
       }
      ],
      "sources": [
-      "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
-      "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+      "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"
      ]
     },
     {
-     "title": "美新法禁AI機房電網費轉嫁民眾",
+     "title": "外送平台DoorDash遭AI駭入",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國總統川普簽署了剛通過國會的《兩黨美國負擔能力與就業法案》（BAAJA），大幅改革能源與基礎建設審批流程。法案中最受矚目的條文，是強制規定大型 AI 資料中心與高耗能運算設施必須自行吸收全部的發電與電網升級費用，禁止電力公司透過「電價費率轉嫁」（將企業擴建輸電線的成本分攤到一般家庭電費帳單裡）讓全民買單。此外，新法也要求資料中心開發商提前提供資金擔保，並向聯邦監管機構直接申報實際用電量。"
+       "text": "美國外送巨頭 DoorDash 證實發生資安外洩事件，駭客在 10 月下旬至 11 月下旬期間，利用自動化 AI 工具探測並突破系統漏洞，取得美國、加拿大、澳洲及紐西蘭部分用戶與外送員的姓名、電話、電子郵件及送餐地址。官方強調，密碼、完整銀行帳戶及信用卡資訊並未外洩，目前已封鎖漏洞並交由執法單位與資安公司調查。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "AI 算力大爆發讓全球電力吃緊，美國透過立法強制科技巨頭「使用者付費」，替一般家庭的電費設下防火牆。這套作法未來很可能會成為台灣等同樣面臨資料中心搶電問題的國家的重要參考。"
+       "text": "DoorDash 坦言 AI 正在改變網路攻擊與防禦的方式，雖然這波未波及台灣用戶，但駭客改用 AI 自動找漏洞已成趨勢，台灣民眾日常使用的電商與外送平台也面臨更高風險。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
-      "https://www.pcmag.com/news/congress-approves-bill-to-force-data-centers-to-pay-for-their-power"
+      "https://edition.cnn.com/2026/12/04/business/doordash-customer-data-breach-ai-hnk"
      ]
     },
     {
-     "title": "OpenAI遭控限制獨立安全評估",
+     "title": "蘋果推極簡多模態模型，省資源看圖生圖",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "AI 安全研究機構 Apollo Research 的研究主管公開表示，OpenAI 在第三方安全測試試點計畫中，將他們的評估範圍嚴格限制在「單一模型訓練的某一個部分」。這項做法引發外部安全專家與非營利組織質疑，認為受限的權限讓評估人員無法真正檢驗最先進的模型是否「安全對齊」（Alignment，確保 AI 行為符合人類價值觀與指令的安全機制），或是否會出現隱瞞意圖等潛在風險。OpenAI 原本在 11 月中才宣布引入多家外部機構進行安全把關，如今卻因透明度不足而引發爭議。"
+       "text": "蘋果機器學習研究團隊發表名為「CoRe」的新一代多模態模型（能同時處理文字與圖片等不同類型資料的 AI 系統），參數量僅 3.83 億，且是從零開始獨立訓練。與主流做法不同，CoRe 在推論時不需要外掛龐大的預訓練語言模型或變分自編碼器（VAE，一種常見的影像壓縮與還原技術），就能在同一套表徵空間裡完成圖文理解與生成。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "AI 模型的能力正快速逼近甚至超越人類，若連企業自己找來的「獨立裁判」都只能看冰山一角，外界將更難監督 AI 失控的風險。這場爭議也突顯出目前 AI 產業「球員兼裁判」的自律機制仍有明顯漏洞。"
+       "text": "體積小又省去繁重外部組件的 AI 架構，未來有機會讓看圖與生圖功能更順暢地直接在手機等個人裝置端運行，既省電又能減少將隱私照片上傳雲端的需要。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+      "https://machinelearning.apple.com/research/core-contextual-representations"
      ]
     },
     {
-     "title": "SpaceX射四顆雷達衛星與神秘客",
+     "title": "Google在美買八百英畝地建機房",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "SpaceX 於 12 月 4 日從佛羅里達州卡納維爾角太空軍基地發射獵鷹九號火箭，成功將四顆地球觀測雷達衛星送入軌道，包含加拿大 MDA Space 與芬蘭 ICEYE 各兩顆。同班火箭還搭載了一顆名為「Rose」的神秘第三方「共乘衛星」（Rideshare，指多組客戶分攤同一趟火箭發射費用的商業模式），官方並未揭露其具體任務細節。執行本次任務的第一節火箭推進器隨後順利返回陸地著陸，完成第 15 次重複飛行。"
+       "text": "當地媒體報導與市長證實，Google 已悄悄在美國喬治亞州林肯（Rincon）的工業園區買下近 800 英畝土地，正評估興建大型資料中心（Data Center，專門存放大量伺服器與運算設備的機房）。這塊基地距離 OpenAI 規劃中的大型資料中心「Project Camellia」僅幾英里遠，且就在 Google 剛宣布於同州投資 170 億美元建廠之後。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "合成孔徑雷達衛星能在黑夜或厚重雲層下清晰拍攝地面動態，近年在災害監測、海運追蹤與國防情報上的需求大幅攀升。火箭高頻率回收與共乘機制，正讓太空商業觀測的門檻與成本持續下降。"
+       "text": "科技巨頭為了搶攻 AI 算力版圖，在美國展開密集的土地與電力資源卡位戰，這波基礎設施擴張潮也持續帶動台灣伺服器、散熱與電源供應鏈的長期訂單需求。"
       }
      ],
      "sources": [
-      "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video"
+      "https://www.gpb.org/news/2026/12/05/google-buys-nearly-800-acres-for-data-center-in-rincon-near-openais-the-mayor-says"
      ]
     }
    ]
@@ -93,52 +91,52 @@
    "name": "國際趨勢",
    "items": [
     {
-     "title": "美11月就業意外萎縮六千人",
+     "title": "OECD上修今年全球成長至3.2%",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國勞工部於 12 月 4 日公布最新就業報告，11 月「非農就業人數」（排除農業部門的整體受僱人數，是衡量美國經濟健康度的核心指標）意外減少 6,000 人，遠低於市場原本預期的增加約 8.6 萬至 9 萬人，前兩個月的數據也被大幅下修 7.8 萬人。儘管就業人數出現負成長，失業率卻從 10 月的 4.1% 微幅降至 4.0%，主要是因為部分勞動人口退出求職市場、不再計入失業統計所致。"
+       "text": "經濟合作暨發展組織（OECD，由歐美與日韓等主要工業國組成的國際經濟機構）發布最新展望，將 2026 年全球經濟成長率預測從原先的 2.9% 上修至 3.2%，主因是主要經濟體第三季表現優於預期，加上全球 AI 相關投資與貿易持續火熱。不過 OECD 也警告，企業與家庭過去靠動用儲蓄和能源庫存撐過中東衝突引發的能源衝擊，如今這些「緩衝墊」已快見底。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "美國就業市場突然降溫，將直接牽動聯準會（Fed）接下來幾個月的利率決策與降息空間。對高度仰賴美國消費與科技訂單的台灣出口商及台股投資人來說，這也是觀察全球景氣是否轉弱的重要警訊。"
+       "text": "接下來幾個月若能源價格居高不下，又遇上 AI 投資熱潮降溫，全球金融穩定與貿易動能都可能受創，以出口與科技代工為主的台灣經濟也得留意這兩大變數。"
       }
      ],
      "sources": [
-      "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november"
+      "https://www.ctvnews.ca/business/article/oecd-hikes-global-growth-outlook-despite-energy-shock/"
      ]
     },
     {
-     "title": "逾廿國巴黎結盟攔檢俄影子艦隊",
+     "title": "美F-16荷姆茲墜毀，無人艇救起飛官",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "法國與英國於 12 月 4 日在巴黎共同主持部長級會議，邀集約 40 國外交與國防代表共商對策，會後超過 20 個國家正式同意加強海上協調行動，擴大登船檢查與攔截俄羅斯的「影子艦隊」（Shadow Fleet，指為了規避西方油價上限制裁、透過老舊油輪與隱匿船籍偷運俄國石油的船隊）。各國也承諾同步打擊背後的金融支援網絡與「權宜船旗」（船東為避稅或規避監管而向他國註冊的船籍）漏洞，並限制俄國取得第三國的進口油品。"
+       "text": "美國中央司令部證實，一架美軍 F-16 戰機在荷姆茲海峽附近、阿曼外海墜毀，飛行員緊急彈射逃生後狀況良好。特別的是，這次率先趕抵現場把人從海裡救起來的，是一艘「Saronic Corsair」無人水面艇（不需人員駕駛的遙控或自動水面船隻），隨後再由美軍直升機接手；至於戰機墜毀原因是否涉及敵方飛彈或機械故障，目前仍在調查中。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "西方盟國從單純的金融制裁升級為海上實質攔檢，目標是直接切斷俄國繼續打烏俄戰爭的金脈，同時防止老舊油輪在歐洲海域漏油造成生態災難。這波執法行動接下來幾個月可能推升全球油輪運費，並為國際能源供應鏈帶來新的變數。"
+       "text": "荷姆茲海峽是全球最重要的石油運輸咽喉，戰機墜海事件顯示美伊衝突周邊風險仍高，國際油價與海運保費在未來幾個月恐持續波動，也展現無人艦艇已正式投入實戰搜救。"
       }
      ],
      "sources": [
-      "https://gcaptain.com/more-than-20-nations-agree-to-step-up-boardings-of-russias-shadow-fleet/",
-      "https://us.diplomatie.gouv.fr/en/ministerial-conference-combating-shadow-fleet-and-circumvention-sanctions"
+      "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+      "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/"
      ]
     },
     {
-     "title": "韓前總統尹錫悅無人機案改判23年",
+     "title": "巴基斯坦銅金礦區遭武裝襲擊多人喪命",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "韓國首爾高等法院於 12 月 4 日針對前總統尹錫悅涉入 2024 年北韓無人機滲透案作出二審判決，將他與前國防部長金龍顯的刑期從原本的 30 年減輕為 23 年。檢方指控兩人於 2024 年 10 月秘密下令無人機飛越平壤挑釁北韓，藉此製造國安危機作為當年 12 月宣布戒嚴的藉口。二審法院雖然認定其行為嚴重不當，但認為「通敵罪」必須證明對軍事利益造成實質損害，因此合併濫權與通敵罪名並酌減刑期。"
+       "text": "巴基斯坦俾路支省的大型「雷科迪克」（Reko Diq）銅金礦開發區營地遭武裝分子闖入挾持人質，巴國軍方展開清剿行動後雖疏散逾千名員工並擊斃 7 名襲擊者，但仍有 3 名外籍員工、5 名巴國平民及 1 名士兵喪命。這是全球規模最大的未開發銅金礦專案之一，安全漏洞再次暴露當地外資面臨的嚴峻威脅。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這起判決雖稍微減輕了尹錫悅在無人機案的刑責，但他先前因主導內亂罪已另案被判處無期徒刑且仍在等候上訴，短期內重獲自由的機率極低。韓國政壇圍繞戒嚴事件的司法清算仍在持續，也牽動當地社會對立與東北亞政局穩定。"
+       "text": "銅是 AI 資料中心電網、電動車與再生能源不可或缺的關鍵金屬，這類產區的安全動盪若影響開採與投資進度，恐在未來幾個月加劇全球關鍵礦物供應鏈的緊張情緒。"
       }
      ],
      "sources": [
-      "https://www.koreatimes.co.kr/southkorea/law-crime/20261204/ex-president-yoon-gets-reduced-23-year-term-over-nk-drone-incursion-charges"
+      "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet"
      ]
     }
    ]
