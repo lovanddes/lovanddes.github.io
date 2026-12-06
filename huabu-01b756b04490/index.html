@@ -3411,4 +3411,1374 @@ $('invite').onclick=()=>copyText(location.href.split('#')[0]+'#'+encodeURICompon
   scan();new MutationObserver(scan).observe(document.body,{childList:true,subtree:true});
 })();
 </script>
+<!-- ===== 簡單模式(同學端 + 班長端) 只加不改附加層 ===== -->
+<style id="smStyle">
+:root{
+  --sm-bg:#fffaf2; --sm-card:#ffffff; --sm-ink:#222222; --sm-muted:#5a524a; --sm-line:#d4cbc0;
+  --sm-pri:#d9622b; --sm-pri-ink:#ffffff; --sm-pri-soft:#fde6d8;
+  --sm-sec-bg:#f0ebe3; --sm-sec-ink:#3d3732;
+  --sm-ok-bg:#e7f6ec; --sm-ok-ink:#1b5e20; --sm-ok-line:#81c784;
+  --sm-warn-bg:#fff3d6; --sm-warn-ink:#7a4b00; --sm-warn-line:#e6b85c;
+  --sm-err-bg:#fdecea; --sm-err-ink:#a61d1d; --sm-err-line:#e57373;
+  --sm-shadow:0 3px 0 rgba(0,0,0,.18);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --sm-bg:#171513; --sm-card:#24211e; --sm-ink:#f5f0e8; --sm-muted:#c2b8ac; --sm-line:#443e38;
+  --sm-pri:#e87742; --sm-pri-ink:#1a0f08; --sm-pri-soft:#3f271b;
+  --sm-sec-bg:#2f2b27; --sm-sec-ink:#ebe4db;
+  --sm-ok-bg:#1b3322; --sm-ok-ink:#9be7b0; --sm-ok-line:#3d7a4f;
+  --sm-warn-bg:#3b2d12; --sm-warn-ink:#ffd479; --sm-warn-line:#8f6b24;
+  --sm-err-bg:#3f1c1c; --sm-err-ink:#ffaca8; --sm-err-line:#9e4747;
+  --sm-shadow:0 3px 0 rgba(0,0,0,.45);
+}}
+:root[data-theme="dark"]{
+  --sm-bg:#171513; --sm-card:#24211e; --sm-ink:#f5f0e8; --sm-muted:#c2b8ac; --sm-line:#443e38;
+  --sm-pri:#e87742; --sm-pri-ink:#1a0f08; --sm-pri-soft:#3f271b;
+  --sm-sec-bg:#2f2b27; --sm-sec-ink:#ebe4db;
+  --sm-ok-bg:#1b3322; --sm-ok-ink:#9be7b0; --sm-ok-line:#3d7a4f;
+  --sm-warn-bg:#3b2d12; --sm-warn-ink:#ffd479; --sm-warn-line:#8f6b24;
+  --sm-err-bg:#3f1c1c; --sm-err-ink:#ffaca8; --sm-err-line:#9e4747;
+  --sm-shadow:0 3px 0 rgba(0,0,0,.45);
+}
+body.sm-on{background:var(--sm-bg);color:var(--sm-ink);padding:0;overflow-x:hidden}
+body.sm-on .wrap{display:none!important}
+body.sm-on .toast{font-size:20px;line-height:1.4;padding:12px 18px;max-width:92vw;text-align:center;z-index:95}
+#smFullBar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+#smFullBar button{flex:1 1 auto;min-height:56px;font-size:24px;font-weight:700;border-radius:14px;padding:12px 14px;border:2px solid var(--sm-pri);background:var(--sm-pri);color:var(--sm-pri-ink);box-shadow:var(--sm-shadow)}
+#smFullBar button.sm-fb-sec{background:var(--sm-card);color:var(--sm-ink)}
+
+#smApp{box-sizing:border-box;width:100%;max-width:480px;min-height:100dvh;margin:0 auto;padding:14px 14px 28px;display:flex;flex-direction:column;gap:14px;font-family:var(--sans);font-size:20px;line-height:1.5;color:var(--sm-ink);overflow-x:hidden}
+#smApp *,#smApp *::before,#smApp *::after{box-sizing:border-box}
+.sm-top{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:56px}
+.sm-brand{font-size:20px;font-weight:700;color:var(--sm-muted)}
+.sm-top-btn{background:transparent;border:2px solid var(--sm-line);color:var(--sm-ink);border-radius:12px;font-size:20px;font-weight:700;padding:10px 14px;min-height:56px;white-space:nowrap}
+.sm-step{font-size:20px;font-weight:700;color:var(--sm-pri);margin:0}
+.sm-h1{font-family:var(--sans);font-size:30px;font-weight:700;line-height:1.3;margin:0;color:var(--sm-ink);overflow-wrap:anywhere}
+.sm-h2{font-size:24px;font-weight:700;line-height:1.35;margin:8px 0 4px;color:var(--sm-ink)}
+.sm-hint{font-size:20px;line-height:1.55;color:var(--sm-muted);margin:0;overflow-wrap:anywhere}
+.sm-round-sel{width:100%;min-height:56px;font-size:22px;font-weight:700;padding:10px 12px;border-radius:14px;border:2px solid var(--sm-line);background:var(--sm-card);color:var(--sm-ink)}
+
+.sm-big{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:64px;padding:16px 14px;border-radius:16px;border:3px solid transparent;font-size:26px;font-weight:700;line-height:1.3;text-align:center;box-shadow:var(--sm-shadow);cursor:pointer;overflow-wrap:anywhere}
+.sm-big.left{justify-content:flex-start;text-align:left}
+.sm-big.pri{background:var(--sm-pri);color:var(--sm-pri-ink);border-color:var(--sm-pri)}
+.sm-big.out{background:var(--sm-card);color:var(--sm-ink);border-color:var(--sm-pri)}
+.sm-big.sec{background:var(--sm-sec-bg);color:var(--sm-sec-ink);border-color:var(--sm-line);box-shadow:none}
+.sm-big.danger{background:var(--sm-err-bg);color:var(--sm-err-ink);border-color:var(--sm-err-line);box-shadow:none}
+.sm-big.sm-btn-col{flex-direction:column;align-items:flex-start;gap:4px}
+.sm-big .sm-sub{font-size:20px;font-weight:500;opacity:.9}
+
+.sm-grid-2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;width:100%}
+.sm-nm{width:100%;min-height:62px;padding:12px 8px;border-radius:14px;border:3px solid var(--sm-line);background:var(--sm-card);color:var(--sm-ink);font-size:26px;font-weight:700;line-height:1.25;text-align:center;overflow-wrap:anywhere}
+.sm-nm.on{border-color:var(--sm-pri);background:var(--sm-pri-soft)}
+
+.sm-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:100%}
+.sm-tabs.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sm-tab{min-height:56px;padding:10px 4px;border-radius:14px;border:2px solid var(--sm-line);background:var(--sm-card);color:var(--sm-ink);font-size:26px;font-weight:700;text-align:center;line-height:1.2}
+.sm-tab.on{border-color:var(--sm-pri);background:var(--sm-pri-soft);color:var(--sm-ink)}
+
+.sm-sz{width:100%;min-height:112px;padding:12px 6px;border-radius:16px;border:3px solid var(--sm-line);background:var(--sm-card);color:var(--sm-ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center}
+.sm-sz.on{border-color:var(--sm-pri);background:var(--sm-pri-soft)}
+.sm-sz-num{font-size:28px;font-weight:700;line-height:1.2}
+.sm-sz-cm{font-size:20px;color:var(--sm-muted);line-height:1.25;overflow-wrap:anywhere}
+.sm-sz-pr{font-size:22px;font-weight:700;color:var(--sm-pri);line-height:1.25}
+.sm-sz-pr.tbd{color:var(--sm-muted);font-weight:500}
+
+.sm-more{width:100%;min-height:56px;padding:12px;border-radius:14px;border:2px dashed var(--sm-pri);background:transparent;color:var(--sm-pri);font-size:26px;font-weight:700;text-align:center}
+
+.sm-qty-row{display:flex;align-items:center;justify-content:center;gap:18px;margin:14px 0}
+.sm-qty-btn{width:84px;height:84px;flex:none;border-radius:50%;border:none;background:var(--sm-pri);color:var(--sm-pri-ink);font-size:48px;font-weight:700;display:flex;align-items:center;justify-content:center;padding:0;box-shadow:var(--sm-shadow)}
+.sm-qty-val{font-size:70px;font-weight:700;min-width:96px;text-align:center;font-variant-numeric:tabular-nums;line-height:1}
+
+.sm-card{background:var(--sm-card);border:2px solid var(--sm-line);border-radius:16px;padding:16px;font-size:22px;line-height:1.55;overflow-wrap:anywhere}
+.sm-card-lg{font-size:26px;line-height:1.6}
+.sm-card-ok{background:var(--sm-ok-bg);border-color:var(--sm-ok-line);color:var(--sm-ok-ink)}
+.sm-card-warn{background:var(--sm-warn-bg);border-color:var(--sm-warn-line);color:var(--sm-warn-ink)}
+.sm-card-err{background:var(--sm-err-bg);border-color:var(--sm-err-line);color:var(--sm-err-ink);font-weight:700}
+.sm-pri-txt{color:var(--sm-pri);font-weight:700}
+
+.sm-inp{width:100%;min-height:62px;padding:12px 14px;border-radius:14px;border:3px solid var(--sm-line);background:var(--sm-card);color:var(--sm-ink);font-size:26px;line-height:1.3}
+.sm-inp:focus{border-color:var(--sm-pri);outline:none}
+.sm-pw-eye{width:100%;min-height:56px;padding:10px 14px;border-radius:12px;border:2px solid var(--sm-line);background:var(--sm-sec-bg);color:var(--sm-sec-ink);font-size:26px;font-weight:700;text-align:center}
+
+.sm-order-card{background:var(--sm-card);border:2px solid var(--sm-line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:10px}
+.sm-order-title{font-size:26px;font-weight:700;line-height:1.3;overflow-wrap:anywhere}
+.sm-order-meta{font-size:22px;color:var(--sm-muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+.sm-order-acts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.sm-act-btn{min-height:58px;padding:12px 8px;border-radius:14px;font-size:26px;font-weight:700;text-align:center;border:3px solid var(--sm-pri);background:var(--sm-card);color:var(--sm-ink)}
+.sm-act-btn.del{border-color:var(--sm-err-line);background:var(--sm-err-bg);color:var(--sm-err-ink)}
+
+.sm-chips{display:flex;flex-wrap:wrap;gap:8px}
+.sm-chip{min-height:56px;padding:10px 14px;border-radius:999px;border:2px solid var(--sm-line);background:var(--sm-card);color:var(--sm-ink);font-size:24px;font-weight:700;display:inline-flex;align-items:center;gap:8px}
+.sm-chip.on{border-color:var(--sm-pri);background:var(--sm-pri-soft)}
+.sm-chip i{width:18px;height:18px;border-radius:50%;border:1px solid var(--sm-line);flex:none;display:inline-block}
+.sm-rb-card{background:var(--sm-card);border:2px solid var(--sm-line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:10px}
+.sm-rb-top{display:flex;align-items:center;gap:12px}
+.sm-rb-sw{width:54px;height:54px;border-radius:12px;border:2px solid var(--sm-line);flex:none}
+.sm-rb-tx{flex:1 1 0;min-width:0;overflow-wrap:anywhere}
+.sm-rb-tx b{display:block;font-size:24px;line-height:1.25}
+.sm-rb-tx span{display:block;font-size:20px;color:var(--sm-muted);line-height:1.3}
+.sm-ml-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.sm-ml-btn{min-height:58px;padding:10px 8px;border-radius:14px;border:3px solid var(--sm-pri);background:var(--sm-pri-soft);color:var(--sm-ink);font-size:26px;font-weight:700;text-align:center}
+
+.sm-sum-row{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:10px 0;border-bottom:1px solid var(--sm-line);font-size:22px;flex-wrap:wrap}
+.sm-sum-row:last-child{border-bottom:none;padding-bottom:0}
+.sm-sum-row b{font-size:24px;overflow-wrap:anywhere}
+.sm-price-card{background:var(--sm-card);border:2px solid var(--sm-line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.sm-price-in-row{display:flex;align-items:center;gap:8px}
+.sm-price-in-row span{font-size:26px;font-weight:700;color:var(--sm-muted)}
+
+.sm-foot{margin-top:auto;padding-top:10px;display:flex;flex-direction:column;gap:8px}
+.sm-back{width:100%;min-height:58px;padding:12px 14px;border-radius:14px;border:2px solid var(--sm-line);background:transparent;color:var(--sm-ink);font-size:26px;font-weight:700;text-align:left}
+.sm-link-btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:56px;padding:12px;border-radius:14px;border:2px solid var(--sm-line);background:var(--sm-card);color:var(--sm-ink);text-decoration:none;font-size:21px;font-weight:700;text-align:center}
+.sm-admin-entry{width:100%;min-height:56px;padding:10px 12px;border-radius:12px;border:none;background:transparent;color:var(--sm-muted);font-size:20px;font-weight:700;text-align:center}
+.sm-done-icon{font-size:58px;line-height:1;text-align:center;margin:8px 0 0}
+.sm-img-preview{width:100%;height:auto;border-radius:12px;border:2px solid var(--sm-line);display:block}
+.sm-copy-box{width:100%;min-height:140px;font-size:20px;line-height:1.5;padding:12px;border-radius:12px;border:2px solid var(--sm-line);background:var(--sm-card);color:var(--sm-ink);font-family:var(--sans)}
+</style>
+<div id="smApp" hidden></div>
+<script>
+(function(){
+  'use strict';
+  const MODE_KEY = 'hb-mode';
+  const sm = {
+    active: false,
+    screen: 'home', // home, buy-who, buy-pw, buy-size, buy-mat, buy-mat-custom, buy-qty, buy-confirm, buy-done, my-who, my-pw, my-list, my-edit, my-del, adm-login, adm-home, adm-summary, adm-prices, adm-close, adm-share, adm-new-name, adm-new-kind, adm-new-done
+    person: '',
+    typingName: false,
+    pw: '',
+    forceReenterPw: false,
+    showPw: false,
+    shape: 'F',
+    showMoreSz: false,
+    size: '',
+    qty: 1,
+    matQ: '',
+    matFam: null,
+    matCustom: '',
+    err: '',
+    errNeedPw: false,
+    busy: false,
+    lastSubmit: null, // {roundId, person, size, qty}
+    editId: '',
+    editQty: 1,
+    delId: '',
+    admReturn: false,
+    admNewName: '',
+    admNewKind: '',
+    shareImgUrl: '',
+    shareImgName: '',
+    shareImgBlob: null,
+    shareCopiedText: '',
+    priceDraft: null, // {label: val}
+    priceSavedMsg: ''
+  };
+
+  function smErrText(e, ctx){
+    const r = typeof R === 'function' ? R() : null;
+    if(e && e.code === 'permission-denied'){
+      if(ctx === 'admin') return '班長密碼不對喔，請再打一次試試看。';
+      if(r && r.closed) return '這一場已經結單了，不能再登記或修改喔。';
+      return '密碼不對喔！這個名字之前可能設過別的密碼。請重新打密碼，忘了請找班長幫忙重設。';
+    }
+    return '網路好像不穩或斷線了，資料還沒送出。請確認網路有連上，再試一次。';
+  }
+
+  function smUnit(r){ return isMat(r) ? '件' : '片'; }
+
+  function smFmtSizeTitle(r, l){
+    if(isMat(r)) return dispName(l);
+    const m = String(l).match(/^(\d+)([FPM])$/);
+    if(!m) return l;
+    return m[2] === 'F' ? (m[1] + ' 號') : (m[1] + ' 號 ' + m[2]);
+  }
+
+  function smFmtSizeFull(r, l){
+    if(isMat(r)) return dispName(l);
+    const cm = CM[l] ? '（' + CM[l] + ' 公分）' : '';
+    return l + cm;
+  }
+
+  function smCanvasAvail(r){
+    const labels = allSizes(r), quo = isQuoting(r);
+    return quo
+      ? [...new Set([...labels, ...SIZES.map(x => x.label)])].sort(sortSize)
+      : labels.filter(l => price(r, l) > 0);
+  }
+
+  function smRoundTotals(r){
+    const g = groups();
+    let grand = 0, pieces = 0;
+    orders.forEach(o => { grand += price(r, o.size) * oq(o); pieces += oq(o); });
+    const ship = shipOf(r);
+    const pcsBy = {};
+    Object.keys(g).forEach(n => pcsBy[n] = g[n].reduce((a, o) => a + oq(o), 0));
+    const sh = shipShares(r, pcsBy);
+    const unp = orders.some(o => !price(r, o.size));
+    const grandTxt = unp ? (grand ? $$(grand + ship) + ' + 待報價' : '價錢待定') : $$(grand + ship);
+    return { g, grand, pieces, peopleCnt: Object.keys(g).length, ship, pcsBy, sh, unp, grandTxt };
+  }
+
+  function smPersonOrders(r, name, includeOptimistic){
+    let list = orders.filter(o => o.person === name).map(o => ({ ...o }));
+    if(includeOptimistic && sm.lastSubmit && sm.lastSubmit.roundId === cur && sm.lastSubmit.person === name){
+      const ls = sm.lastSubmit;
+      const found = list.find(o => o.size === ls.size);
+      if(!found){
+        list.push({ id: '__opt__', person: ls.person, size: ls.size, qty: ls.qty });
+      }
+    }
+    list.sort((a, b) => sortSize(a.size, b.size));
+    const rt = smRoundTotals(r);
+    let sub = 0, unp = false, pcs = 0;
+    list.forEach(o => {
+      const q = oq(o), pr = price(r, o.size);
+      pcs += q;
+      if(pr > 0) sub += pr * q; else unp = true;
+    });
+    const shipShare = rt.ship ? (rt.sh[name] || 0) : 0;
+    const tot = sub + shipShare;
+    const totTxt = unp ? (tot > 0 ? '共 ' + $$(tot) + ' + 價錢待定' : '價錢待定') : ('共 ' + $$(tot));
+    return { list, sub, shipShare, tot, unp, pcs, totTxt };
+  }
+
+  function smInjectFullBar(){
+    const appEl = $('app');
+    if(!appEl || $('smFullBar')) return;
+    const bar = document.createElement('div');
+    bar.id = 'smFullBar';
+    bar.innerHTML = '<button type="button" id="smEnterBtn">✨ 大字簡單版</button><button type="button" id="smBackAdmBtn" class="sm-fb-sec" hidden>‹ 回班長簡單版</button>';
+    appEl.insertBefore(bar, appEl.firstChild);
+    $('smEnterBtn').onclick = () => {
+      lsSet(MODE_KEY, 'simple');
+      sm.admReturn = false;
+      smEnter('home');
+    };
+    $('smBackAdmBtn').onclick = () => {
+      lsSet(MODE_KEY, 'simple');
+      sm.admReturn = false;
+      smEnter(isAdmin ? 'adm-home' : 'adm-login');
+    };
+  }
+
+  function smUpdateFullBar(){
+    smInjectFullBar();
+    const b = $('smBackAdmBtn');
+    if(b) b.hidden = !sm.admReturn;
+  }
+
+  function smEnter(screen){
+    if(!room) return;
+    sm.active = true;
+    sm.err = '';
+    sm.errNeedPw = false;
+    sm.busy = false;
+    if(screen) sm.screen = screen;
+    document.body.classList.add('sm-on');
+    $('smApp').hidden = false;
+    smDraw(true);
+    window.scrollTo(0, 0);
+  }
+
+  function smExit(saveFull, scrollAdmin){
+    sm.active = false;
+    if(saveFull) lsSet(MODE_KEY, 'full');
+    document.body.classList.remove('sm-on');
+    $('smApp').hidden = true;
+    smUpdateFullBar();
+    if(scrollAdmin){
+      setTimeout(() => {
+        const el = $('adminOn');
+        if(el && !el.hidden) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 60);
+    } else {
+      window.scrollTo(0, 0);
+    }
+  }
+
+  function smGo(screen){
+    sm.screen = screen;
+    sm.err = '';
+    sm.errNeedPw = false;
+    sm.busy = false;
+    sm.showPw = false;
+    const t = $('toast'); if(t) t.hidden = true;
+    if(screen !== 'adm-share'){
+      if(sm.shareImgUrl){ try{ URL.revokeObjectURL(sm.shareImgUrl); }catch(e){} }
+      sm.shareImgUrl = ''; sm.shareImgName = ''; sm.shareImgBlob = null; sm.shareCopiedText = '';
+    }
+    if(screen !== 'adm-prices'){
+      sm.priceDraft = null; sm.priceSavedMsg = '';
+    }
+    smDraw(true);
+    window.scrollTo(0, 0);
+  }
+
+  function smSwitchRound(id){
+    if(!id || id === cur) return;
+    cur = id;
+    lsSet('hb-round-' + room, cur);
+    sm.showMoreSz = false;
+    sm.size = '';
+    sm.matQ = '';
+    sm.matFam = null;
+    sm.priceDraft = null;
+    sm.priceSavedMsg = '';
+    watchOrders();
+    render();
+  }
+
+  function smRoundPickerHtml(){
+    if(rounds.length <= 1) return '';
+    return `<select class="sm-round-sel" id="smRoundSel" aria-label="切換場次">${rounds.map(x => `<option value="${esc(x.id)}"${x.id === cur ? ' selected' : ''}>場次：${esc(x.name)}${x.closed ? '（已結單）' : ''}</option>`).join('')}</select>`;
+  }
+
+  function smErrBoxHtml(){
+    if(!sm.err) return '';
+    return `<div class="sm-card sm-card-err" role="alert">${esc(sm.err)}</div>`
+      + (sm.errNeedPw ? `<button type="button" class="sm-big out" id="smFixPw">🔑 回去重打密碼</button>` : '');
+  }
+
+  function smRenderMatResults(r){
+    const box = $('smMatRes');
+    if(!box) return;
+    const q = sm.matQ.trim();
+    const fam = sm.matFam;
+    let h = '';
+    if(!q && fam === null){
+      const existing = allSizes(r);
+      if(existing.length){
+        h += `<div class="sm-h2">班上已有品項（點一下直接選）</div>`;
+        h += existing.map(l => {
+          const pr = price(r, l);
+          return `<button type="button" class="sm-big out left sm-btn-col" data-sm-mat="${esc(l)}"><span>${esc(dispName(l))}</span><span class="sm-sub">${pr > 0 ? $$(pr) : '價錢待定'}</span></button>`;
+        }).join('');
+      } else {
+        h += `<p class="sm-hint">在上面打色號（像 105）或顏色（像 鈦白、藍），也可以直接點色系找。</p>`;
+      }
+      box.innerHTML = h;
+      return;
+    }
+    const hit = q ? rbSearch(q) : RB.filter(c => !fam || (c[0] === '295' ? '6' : c[0][0]) === fam);
+    if(!hit.length){
+      box.innerHTML = `<div class="sm-card">找不到「${esc(q)}」這個色號或顏色。<br>可以換別的字找，或按下面「自己打品名」。</div>`;
+      return;
+    }
+    const show = hit.slice(0, 40);
+    h += `<p class="sm-hint">找到 ${hit.length} 色${hit.length > 40 ? '（先顯示前 40 色，可以多打字縮小範圍）' : ''}，請點容量：</p>`;
+    h += show.map(c => `<div class="sm-rb-card"><div class="sm-rb-top"><span class="sm-rb-sw" style="background:#${esc(c[3])}"></span><div class="sm-rb-tx"><b>${esc(c[0])} ${esc(c[1])}</b><span>${esc(c[2])}</span></div></div><div class="sm-ml-row"><button type="button" class="sm-ml-btn" data-sm-rb="${esc(c[0])}" data-sm-ml="40ml">選 40ml</button><button type="button" class="sm-ml-btn" data-sm-rb="${esc(c[0])}" data-sm-ml="150ml">選 150ml</button></div></div>`).join('');
+    box.innerHTML = h;
+  }
+
+  function smDraw(force){
+    if(!sm.active || !room) return;
+    const root = $('smApp');
+    if(!force){
+      const ae = document.activeElement;
+      if(ae && root.contains(ae) && (ae.tagName === 'INPUT' || ae.tagName === 'TEXTAREA' || ae.tagName === 'SELECT')){
+        return;
+      }
+    }
+    const r = R();
+    const mat = isMat(r);
+    const U = smUnit(r);
+    const closed = !!(r && r.closed);
+
+    // If round closed while user was in buy flow, return to home cleanly
+    if(closed && sm.screen.startsWith('buy-')){
+      sm.screen = 'home';
+      sm.err = '';
+    }
+    // If leader logged out while in leader flow
+    if(!isAdmin && sm.screen.startsWith('adm-') && sm.screen !== 'adm-login'){
+      sm.screen = 'adm-login';
+    }
+
+    let h = '';
+
+    // ===== A1: STUDENT HOME =====
+    if(sm.screen === 'home'){
+      h += `<div class="sm-top"><span class="sm-brand">油畫班</span><button type="button" class="sm-top-btn" id="smToFull">小字版 ›</button></div>`;
+      if(!r){
+        h += `<h1 class="sm-h1">還沒有開團購</h1>`;
+        h += `<div class="sm-card">班長還沒有開這一場團購喔，請等班長通知。</div>`;
+        h += `<button type="button" class="sm-big sec left" id="smSeeAll">👀 看全部（原本的畫面）</button>`;
+      } else {
+        h += `<h1 class="sm-h1">${mat ? '團購油畫材料' : '團購畫布'}<br>${esc(r.name || '')}</h1>`;
+        h += smRoundPickerHtml();
+        if(closed){
+          h += `<div class="sm-card sm-card-warn"><b>🔒 這一場已結單</b><br>不能再登記或修改，只能查看自己買了什麼。</div>`;
+          h += `<button type="button" class="sm-big pri left" id="smGoMy">📋 我買了什麼</button>`;
+          h += `<button type="button" class="sm-big sec left" id="smSeeAll">👀 看全部（原本的畫面）</button>`;
+        } else {
+          h += `<button type="button" class="sm-big pri left" id="smGoBuy">🛒 我要買</button>`;
+          h += `<button type="button" class="sm-big out left" id="smGoMy">📋 我買了什麼</button>`;
+          h += `<button type="button" class="sm-big sec left" id="smSeeAll">👀 看全部（原本的畫面）</button>`;
+        }
+      }
+      h += `<div class="sm-foot">`;
+      h += `<a class="sm-link-btn" href="help/?v=student" target="_blank" rel="noopener">▶ 看 1 分鐘教學影片</a>`;
+      h += `<button type="button" class="sm-admin-entry" id="smGoAdm">班長專用 ›</button>`;
+      h += `</div>`;
+    }
+
+    // ===== A2 / A5: WHO (buy-who / my-who) =====
+    else if(sm.screen === 'buy-who' || sm.screen === 'my-who'){
+      const isBuy = sm.screen === 'buy-who';
+      const orderedNames = [...new Set(orders.map(o => o.person))].sort((a, b) => a.localeCompare(b, 'zh-Hant'));
+      const btnNames = roster.length ? roster : (!isBuy && orderedNames.length ? orderedNames : []);
+      const showGrid = btnNames.length > 0 && !sm.typingName;
+      const savedMe = sm.person || lsGet('hb-me') || '';
+
+      if(isBuy) h += `<p class="sm-step">第 1 步 / 共 4 步</p>`;
+      h += `<h1 class="sm-h1">${showGrid ? '請點你的名字' : '請打你的名字'}</h1>`;
+      h += smErrBoxHtml();
+
+      if(showGrid){
+        h += `<div class="sm-grid-2">${btnNames.map(n => `<button type="button" class="sm-nm${n === savedMe ? ' on' : ''}" data-sm-who="${esc(n)}">${esc(n)}</button>`).join('')}</div>`;
+        h += `<button type="button" class="sm-big sec" id="smTypeOwn">名單上沒有我 → 自己打名字</button>`;
+      } else {
+        h += `<input type="text" class="sm-inp" id="smWhoIn" maxlength="40" autocomplete="name" placeholder="例如：王小美" value="${esc(sm.person || (!roster.length ? savedMe : ''))}">`;
+        h += `<button type="button" class="sm-big pri" id="smWhoNext">下一步 ›</button>`;
+        if(btnNames.length){
+          h += `<button type="button" class="sm-big sec" id="smBackList">回到名單用點的</button>`;
+        }
+      }
+      h += `<div class="sm-foot"><button type="button" class="sm-back" id="smBack">‹ 回上一步</button></div>`;
+    }
+
+    // ===== A3 / A5: PASSWORD (buy-pw / my-pw) =====
+    else if(sm.screen === 'buy-pw' || sm.screen === 'my-pw'){
+      const isBuy = sm.screen === 'buy-pw';
+      const saved = myPws()[sm.person] || '';
+      const useSaved = !!saved && !sm.forceReenterPw;
+      if(isBuy) h += `<p class="sm-step">第 2 步 / 共 4 步</p>`;
+      h += `<h1 class="sm-h1">${esc(sm.person)} 你好<br>${useSaved ? '密碼已經記住了' : '請打你的密碼'}</h1>`;
+      h += smErrBoxHtml();
+      if(useSaved){
+        h += `<div class="sm-card sm-card-ok">🔒 這支手機已經記住你的密碼了，直接按「下一步」就好！</div>`;
+        h += `<button type="button" class="sm-big pri" id="smPwUseSaved">下一步 ›</button>`;
+        h += `<button type="button" class="sm-big sec" id="smPwReenter">換打別的密碼</button>`;
+      } else {
+        h += `<input type="${sm.showPw ? 'text' : 'password'}" data-eye="1" class="sm-inp" id="smPwIn" maxlength="40" autocomplete="off" placeholder="請打 4 個字以上" value="${esc(sm.pw)}">`;
+        h += `<button type="button" class="sm-pw-eye" id="smTogglePw">${sm.showPw ? '🙈 把密碼藏起來' : '👁 看我打的字'}</button>`;
+        h += `<p class="sm-hint">${isBuy ? '第一次來：自己想一個 4 個字以上的密碼，以後要改或刪才用得到。忘了請找班長重設。' : '請打你之前設的密碼。忘了請找班長重設。'}</p>`;
+        h += `<button type="button" class="sm-big pri" id="smPwNext">下一步 ›</button>`;
+      }
+      h += `<div class="sm-foot"><button type="button" class="sm-back" id="smBack">‹ 回上一步</button></div>`;
+    }
+
+    // ===== A4: CHOOSE CANVAS SIZE (buy-size) =====
+    else if(sm.screen === 'buy-size'){
+      h += `<p class="sm-step">第 3 步 / 共 4 步</p>`;
+      h += `<h1 class="sm-h1">要哪一種大小？</h1>`;
+      const avail = r ? smCanvasAvail(r) : [];
+      if(!avail.length){
+        h += `<div class="sm-card">這一場還沒有可以選的尺寸，請找班長設定喔。</div>`;
+      } else {
+        const types = ['F', 'P', 'M'].filter(t => avail.some(l => l.endsWith(t)));
+        if(!types.includes(sm.shape)) sm.shape = types[0];
+        if(types.length > 1){
+          const tabNames = { F: '人物 F', P: '風景 P', M: '海景 M' };
+          h += `<div class="sm-tabs${types.length === 2 ? ' two' : ''}">${types.map(t => `<button type="button" class="sm-tab${t === sm.shape ? ' on' : ''}" data-sm-sh="${t}">${tabNames[t]}</button>`).join('')}</div>`;
+        }
+        const inShape = avail.filter(l => l.endsWith(sm.shape));
+        const com = new Set(commonOf(r));
+        let primary = inShape.filter(l => com.has(l.slice(0, -1)));
+        if(!primary.length) primary = inShape.slice(0, 4);
+        const primSet = new Set(primary);
+        const others = inShape.filter(l => !primSet.has(l));
+        const szCard = l => {
+          const pr = price(r, l);
+          const num = l.slice(0, -1);
+          const lbl = sm.shape === 'F' ? (num + ' 號') : (num + ' 號 ' + sm.shape);
+          return `<button type="button" class="sm-sz${sm.size === l ? ' on' : ''}" data-sm-sz="${esc(l)}"><span class="sm-sz-num">${esc(lbl)}</span><span class="sm-sz-cm">${esc(CM[l] || '')}${CM[l] ? '公分' : ''}</span><span class="sm-sz-pr${pr > 0 ? '' : ' tbd'}">${pr > 0 ? $$(pr) : '價錢待定'}</span></button>`;
+        };
+        h += `<div class="sm-grid-2">${primary.map(szCard).join('')}</div>`;
+        if(others.length){
+          h += `<button type="button" class="sm-more" id="smMoreSz">${sm.showMoreSz ? '收起其他大小 ▴' : '其他大小 ▾'}</button>`;
+          if(sm.showMoreSz){
+            h += `<div class="sm-grid-2">${others.map(szCard).join('')}</div>`;
+          }
+        }
+      }
+      h += `<div class="sm-foot"><button type="button" class="sm-back" id="smBack">‹ 回上一步</button></div>`;
+    }
+
+    // ===== A4 (MAT): PAINT / MATERIAL SEARCH (buy-mat) =====
+    else if(sm.screen === 'buy-mat'){
+      h += `<p class="sm-step">第 3 步 / 共 4 步</p>`;
+      h += `<h1 class="sm-h1">要買什麼顏料或材料？</h1>`;
+      h += `<label class="sm-hint" for="smMatQ">打色號或顏色找（林布蘭 121 色）</label>`;
+      h += `<input type="search" class="sm-inp" id="smMatQ" maxlength="30" autocomplete="off" placeholder="例如：105、鈦白、藍" value="${esc(sm.matQ)}">`;
+      h += `<div class="sm-chips">${RB_FAM.map(f => `<button type="button" class="sm-chip${sm.matFam === f[0] ? ' on' : ''}" data-sm-fam="${esc(f[0])}"><i style="background:${f[2]}"></i>${esc(f[1])}</button>`).join('')}</div>`;
+      h += `<div id="smMatRes" style="display:flex;flex-direction:column;gap:10px"></div>`;
+      h += `<button type="button" class="sm-big out" id="smMatCustomBtn">✏️ 自己打品名</button>`;
+      h += `<div class="sm-foot"><button type="button" class="sm-back" id="smBack">‹ 回上一步</button></div>`;
+    }
+
+    // ===== A4 (MAT CUSTOM): TYPE CUSTOM ITEM NAME =====
+    else if(sm.screen === 'buy-mat-custom'){
+      h += `<p class="sm-step">第 3 步 / 共 4 步</p>`;
+      h += `<h1 class="sm-h1">自己打品名</h1>`;
+      h += smErrBoxHtml();
+      h += `<p class="sm-hint">請寫清楚要買的東西（顏料請寫色號或顏色、容量）：</p>`;
+      h += `<input type="text" class="sm-inp" id="smMatCustomIn" maxlength="30" autocomplete="off" placeholder="例如：松節油 250ml" value="${esc(sm.matCustom)}">`;
+      h += `<button type="button" class="sm-big pri" id="smMatCustomNext">下一步 ›</button>`;
+      h += `<div class="sm-foot"><button type="button" class="sm-back" id="smBack">‹ 回上一步</button></div>`;
+    }
+
+    // ===== A5: QUANTITY (buy-qty) =====
+    else if(sm.screen === 'buy-qty'){
+      const pr = price(r, sm.size);
+      h += `<p class="sm-step">第 4 步 / 共 4 步</p>`;
+      h += `<h1 class="sm-h1">${esc(smFmtSizeTitle(r, sm.size))}<br>要幾${U}？</h1>`;
+      if(!mat && CM[sm.size]){
+        h += `<p class="sm-hint">${esc(sm.size)}（${esc(CM[sm.size])} 公分）</p>`;
+      }
+      h += `<div class="sm-qty-row"><button type="button" class="sm-qty-btn" id="smQm" aria-label="減少">−</button><span class="sm-qty-val" id="smQVal">${sm.qty}</span><button type="button" class="sm-qty-btn" id="smQp" aria-label="增加">＋</button></div>`;
+      h += `<div class="sm-card" style="text-align:center" id="smQPrice">${pr > 0 ? `單價 ${$$(pr)}，共 <span class="sm-pri-txt">${$$(pr * sm.qty)}</span>` : '價錢待定（班長填好單價後會自動算好）'}</div>`;
+      h += `<button type="button" class="sm-big pri" id="smQtyNext">下一步 ›</button>`;
+      h += `<div class="sm-foot"><button type="button" class="sm-back" id="smBack">‹ 回上一步</button></div>`;
+    }
+
+    // ===== A6: CONFIRM (buy-confirm) =====
+    else if(sm.screen === 'buy-confirm'){
+      const pr = price(r, sm.size);
+      h += `<h1 class="sm-h1">對嗎？</h1>`;
+      h += `<div class="sm-card sm-card-lg">${esc(sm.person)}<br>${esc(smFmtSizeFull(r, sm.size))} × ${sm.qty} ${U}<br><span class="sm-pri-txt">${pr > 0 ? ('共 ' + $$(pr * sm.qty)) : '價錢待定'}</span></div>`;
+      h += smErrBoxHtml();
+      h += `<button type="button" class="sm-big pri" id="smSubmit" ${sm.busy ? 'disabled' : ''}>${sm.busy ? '送出中…' : '✅ 對，送出'}</button>`;
+      h += `<button type="button" class="sm-big sec" id="smRedo" ${sm.busy ? 'disabled' : ''}>✏️ 不對，重來</button>`;
+      h += `<div class="sm-foot"><button type="button" class="sm-back" id="smBack" ${sm.busy ? 'disabled' : ''}>‹ 回上一步</button></div>`;
+    }
+
+    // ===== A7: DONE (buy-done) =====
+    else if(sm.screen === 'buy-done'){
+      const po = r ? smPersonOrders(r, sm.person, true) : { list: [], shipShare: 0, totTxt: '' };
+      h += `<div class="sm-done-icon">✅</div>`;
+      h += `<h1 class="sm-h1" style="text-align:center">登記好了</h1>`;
+      h += `<div class="sm-card sm-card-lg">你目前買了：<br>`;
+      h += po.list.map(o => `${esc(smFmtSizeTitle(r, o.size))} × ${oq(o)} ${U}`).join('<br>');
+      if(po.shipShare > 0) h += `<br>運費分攤 ${$$(po.shipShare)}`;
+      h += `<br><span class="sm-pri-txt">${esc(po.totTxt)}</span></div>`;
+      h += `<button type="button" class="sm-big out" id="smBuyMore">🛒 再買別的</button>`;
+      h += `<button type="button" class="sm-big sec" id="smGoHome">🏠 回首頁</button>`;
+    }
+
+    // ===== A-MY: MY ORDERS LIST (my-list) =====
+    else if(sm.screen === 'my-list'){
+      const po = r ? smPersonOrders(r, sm.person, false) : { list: [], shipShare: 0, totTxt: '' };
+      h += `<h1 class="sm-h1">${esc(sm.person)} 買了什麼</h1>`;
+      if(closed){
+        h += `<div class="sm-card sm-card-warn">🔒 這一場已結單，只能看、不能修改。</div>`;
+      }
+      h += smErrBoxHtml();
+      if(!po.list.length){
+        h += `<div class="sm-card">你這一場還沒有登記買東西喔。</div>`;
+        if(!closed){
+          h += `<button type="button" class="sm-big pri" id="smMyBuyNow">🛒 現在就去買</button>`;
+        }
+      } else {
+        po.list.forEach(o => {
+          const pr = price(r, o.size), q = oq(o);
+          h += `<div class="sm-order-card"><div class="sm-order-title">${esc(smFmtSizeFull(r, o.size))}</div><div class="sm-order-meta"><span>數量：<b>${q} ${U}</b></span><span class="sm-pri-txt">${pr > 0 ? $$(pr * q) : '價錢待定'}</span></div>`;
+          if(!closed){
+            h += `<div class="sm-order-acts"><button type="button" class="sm-act-btn" data-sm-edit="${esc(o.id)}">${mat ? '改數量' : '改片數'}</button><button type="button" class="sm-act-btn del" data-sm-del="${esc(o.id)}">刪掉</button></div>`;
+          }
+          h += `</div>`;
+        });
+        h += `<div class="sm-card sm-card-lg">共 ${po.pcs} ${U}${po.shipShare > 0 ? `<br>含運費分攤 ${$$(po.shipShare)}` : ''}<br><span class="sm-pri-txt">${esc(po.totTxt)}</span></div>`;
+        if(!closed){
+          h += `<button type="button" class="sm-big out" id="smMyBuyMore">🛒 再買別的</button>`;
+        }
+      }
+      h += `<div class="sm-foot"><button type="button" class="sm-back" id="smBack">‹ 回上一步</button><button type="button" class="sm-big sec" id="smGoHome">🏠 回首頁</button></div>`;
+    }
+
+    // ===== A-MY: EDIT QTY (my-edit) =====
+    else if(sm.screen === 'my-edit'){
+      const o = orders.find(x => x.id === sm.editId);
+      if(!o){
+        h += `<div class="sm-card">這筆登記已經不在了。</div>`;
+        h += `<div class="sm-foot"><button type="button" class="sm-back" id="smBack">‹ 回上一步</button></div>`;
+      } else {
+        const pr = price(r, o.size);
+        h += `<h1 class="sm-h1">${mat ? '改數量' : '改片數'}</h1>`;
+        h += `<div class="sm-card">${esc(smFmtSizeFull(r, o.size))}</div>`;
+        h += `<div class="sm-qty-row"><button type="button" class="sm-qty-btn" id="smEqm" aria-label="減少">−</button><span class="sm-qty-val" id="smEQVal">${sm.editQty}</span><button type="button" class="sm-qty-btn" id="smEqp" aria-label="增加">＋</button></div>`;
+        h += `<div class="sm-card" style="text-align:center" id="smEQPrice">${pr > 0 ? `單價 ${$$(pr)}，共 <span class="sm-pri-txt">${$$(pr * sm.editQty)}</span>` : '價錢待定'}</div>`;
+        h += smErrBoxHtml();
+        h += `<button type="button" class="sm-big pri" id="smSaveEdit" ${sm.busy ? 'disabled' : ''}>${sm.busy ? '儲存中…' : '✅ 存起來'}</button>`;
+        h += `<div class="sm-foot"><button type="button" class="sm-back" id="smBack" ${sm.busy ? 'disabled' : ''}>‹ 回上一步</button></div>`;
+      }
+    }
+
+    // ===== A-MY: DELETE CONFIRM (my-del) =====
+    else if(sm.screen === 'my-del'){
+      const o = orders.find(x => x.id === sm.delId);
+      if(!o){
+        h += `<div class="sm-card">這筆登記已經刪掉了。</div>`;
+        h += `<div class="sm-foot"><button type="button" class="sm-back" id="smBack">‹ 回上一步</button></div>`;
+      } else {
+        h += `<h1 class="sm-h1">確定要刪掉嗎？</h1>`;
+        h += `<div class="sm-card sm-card-warn sm-card-lg">${esc(o.person)}<br>${esc(smFmtSizeFull(r, o.size))} × ${oq(o)} ${U}<br>刪掉之後就沒有了喔。</div>`;
+        h += smErrBoxHtml();
+        h += `<button type="button" class="sm-big danger" id="smDoDel" ${sm.busy ? 'disabled' : ''}>${sm.busy ? '刪除中…' : '🗑️ 確定刪掉'}</button>`;
+        h += `<button type="button" class="sm-big sec" id="smCancelDel" ${sm.busy ? 'disabled' : ''}>不刪了，回去</button>`;
+        h += `<div class="sm-foot"><button type="button" class="sm-back" id="smBack" ${sm.busy ? 'disabled' : ''}>‹ 回上一步</button></div>`;
+      }
+    }
+
+    // ===== B0: LEADER LOGIN (adm-login) =====
+    else if(sm.screen === 'adm-login'){
+      h += `<h1 class="sm-h1">班長登入</h1>`;
+      h += `<p class="sm-hint">請輸入班長管理密碼：</p>`;
+      h += smErrBoxHtml();
+      h += `<input type="${sm.showPw ? 'text' : 'password'}" data-eye="1" class="sm-inp" id="smAdmPw" maxlength="60" autocomplete="current-password" placeholder="請打班長密碼" value="">`;
+      h += `<button type="button" class="sm-pw-eye" id="smTogglePw">${sm.showPw ? '🙈 把密碼藏起來' : '👁 看我打的字'}</button>`;
+      h += `<button type="button" class="sm-big pri" id="smAdmGo" ${sm.busy ? 'disabled' : ''}>${sm.busy ? '確認中…' : '登入 ›'}</button>`;
+      h += `<div class="sm-foot"><button type="button" class="sm-back" id="smBack">‹ 回首頁</button></div>`;
+    }
+
+    // ===== B-HOME: LEADER HOME (adm-home) =====
+    else if(sm.screen === 'adm-home'){
+      h += `<div class="sm-top"><span class="sm-brand">班長專用</span><button type="button" class="sm-top-btn" id="smAdmToStu">回同學首頁</button></div>`;
+      h += `<h1 class="sm-h1">${r ? esc(r.name) : '還沒有場次'}</h1>`;
+      h += smRoundPickerHtml();
+      if(r){
+        const rt = smRoundTotals(r);
+        h += `<div class="sm-card">狀態：<b>${closed ? '🔒 已結單' : '🟢 進行中'}</b><br>目前：<b>${rt.pieces} ${U} / ${rt.peopleCnt} 人</b><br>總計：<span class="sm-pri-txt">${esc(rt.grandTxt)}</span></div>`;
+        h += `<button type="button" class="sm-big pri left" id="smAdmSummary">📊 大家買了多少</button>`;
+        h += `<button type="button" class="sm-big out left" id="smAdmPrices">💰 改單價</button>`;
+        h += `<button type="button" class="sm-big out left" id="smAdmClose">${closed ? '🔓 重新開放' : '🔒 結單'}</button>`;
+        h += `<button type="button" class="sm-big out left" id="smAdmShare">📤 傳到 LINE</button>`;
+      }
+      h += `<button type="button" class="sm-big out left" id="smAdmNew">🆕 開新的一場</button>`;
+      h += `<button type="button" class="sm-big sec left" id="smAdmMore">⚙️ 其他功能</button>`;
+      h += `<div class="sm-foot"><button type="button" class="sm-back" id="smBack">‹ 回同學首頁</button><button type="button" class="sm-admin-entry" id="smAdmLogout">登出班長</button></div>`;
+    }
+
+    // ===== B1: LEADER SUMMARY (adm-summary) =====
+    else if(sm.screen === 'adm-summary'){
+      h += `<h1 class="sm-h1">📊 大家買了多少</h1>`;
+      if(!r){
+        h += `<div class="sm-card">目前沒有場次。</div>`;
+      } else {
+        const rt = smRoundTotals(r);
+        h += `<div class="sm-card">${esc(r.name)}<br>共 <b>${rt.pieces} ${U}</b>／<b>${rt.peopleCnt} 人</b>${rt.ship ? `（含運費 ${$$(rt.ship)}）` : ''}<br>總計：<span class="sm-pri-txt">${esc(rt.grandTxt)}</span></div>`;
+        if(!orders.length){
+          h += `<div class="sm-card">這一場還沒有人登記。</div>`;
+        } else {
+          // 1) By size/item
+          const bs = {};
+          orders.forEach(o => { bs[o.size] = (bs[o.size] || 0) + oq(o); });
+          const ks = Object.keys(bs).sort(sortSize);
+          h += `<div class="sm-h2">${mat ? '各品項合計' : '各尺寸合計'}</div>`;
+          h += `<div class="sm-card">`;
+          h += ks.map(k => {
+            const pr = price(r, k);
+            return `<div class="sm-sum-row"><div><b>${esc(smFmtSizeTitle(r, k))}</b>${!mat && CM[k] ? `<div class="sm-hint">${esc(CM[k])} 公分</div>` : ''}</div><div style="text-align:right"><b>${bs[k]} ${U}</b><div class="sm-pri-txt">${pr > 0 ? $$(pr * bs[k]) : '價錢待定'}</div></div></div>`;
+          }).join('');
+          if(rt.ship){
+            h += `<div class="sm-sum-row"><div><b>運費</b></div><div class="sm-pri-txt">${$$(rt.ship)}</div></div>`;
+          }
+          h += `</div>`;
+
+          // 2) By person
+          const names = Object.keys(rt.g).sort((a, b) => a.localeCompare(b, 'zh-Hant'));
+          h += `<div class="sm-h2">每個人買了什麼（共 ${names.length} 人）</div>`;
+          names.forEach(n => {
+            const list = rt.g[n].slice().sort((a, b) => sortSize(a.size, b.size));
+            let sub = 0, unp = false;
+            list.forEach(o => { const pr = price(r, o.size); if(pr > 0) sub += pr * oq(o); else unp = true; });
+            const shv = rt.ship ? (rt.sh[n] || 0) : 0;
+            const pTot = sub + shv;
+            const pTotTxt = unp ? (pTot > 0 ? $$(pTot) + ' + 待定' : '價錢待定') : $$(pTot);
+            h += `<div class="sm-card"><div class="sm-sum-row" style="padding-top:0"><b>${esc(n)}</b><span class="sm-pri-txt">${esc(pTotTxt)}</span></div>`;
+            list.forEach(o => {
+              const pr = price(r, o.size);
+              h += `<div style="padding:4px 0">・${esc(smFmtSizeTitle(r, o.size))} × ${oq(o)} ${U}　${pr > 0 ? $$(pr * oq(o)) : '價錢待定'}</div>`;
+            });
+            if(shv > 0) h += `<div class="sm-hint" style="padding-top:4px">・運費分攤 ${$$(shv)}</div>`;
+            h += `</div>`;
+          });
+        }
+      }
+      h += `<div class="sm-foot"><button type="button" class="sm-back" id="smBack">‹ 回班長首頁</button></div>`;
+    }
+
+    // ===== B2: LEADER EDIT PRICES (adm-prices) =====
+    else if(sm.screen === 'adm-prices'){
+      h += `<h1 class="sm-h1">💰 改單價</h1>`;
+      if(!r){
+        h += `<div class="sm-card">目前沒有場次。</div>`;
+      } else {
+        const labels = allSizes(r);
+        if(!sm.priceDraft){
+          sm.priceDraft = {};
+          labels.forEach(l => { sm.priceDraft[l] = price(r, l) ? String(price(r, l)) : ''; });
+        }
+        h += `<p class="sm-hint">改好數字後按最下面的「存起來」，金額會自動重算。</p>`;
+        if(sm.priceSavedMsg){
+          h += `<div class="sm-card sm-card-ok">${esc(sm.priceSavedMsg)}</div>`;
+        }
+        h += smErrBoxHtml();
+        if(!labels.length){
+          h += `<div class="sm-card">目前還沒有品項可以填單價，請先到「其他功能」新增尺寸，或等同學登記後就會自動出現。</div>`;
+        } else {
+          labels.forEach((l, idx) => {
+            const val = (l in sm.priceDraft) ? sm.priceDraft[l] : (price(r, l) ? String(price(r, l)) : '');
+            h += `<div class="sm-price-card"><label for="smp_${idx}"><b style="font-size:24px">${esc(smFmtSizeTitle(r, l))}</b>${!mat && CM[l] ? ` <span class="sm-hint">${esc(CM[l])} 公分</span>` : ''}</label><div class="sm-price-in-row"><span>$</span><input type="number" inputmode="decimal" min="0" class="sm-inp" id="smp_${idx}" data-sm-pr="${esc(l)}" placeholder="還沒填" value="${esc(val)}"></div></div>`;
+          });
+          h += `<button type="button" class="sm-big pri" id="smSavePrices" ${sm.busy ? 'disabled' : ''}>${sm.busy ? '儲存中…' : '✅ 存起來'}</button>`;
+        }
+      }
+      h += `<div class="sm-foot"><button type="button" class="sm-back" id="smBack">‹ 回班長首頁</button></div>`;
+    }
+
+    // ===== B3: LEADER CLOSE / REOPEN CONFIRM (adm-close) =====
+    else if(sm.screen === 'adm-close'){
+      if(!r){
+        h += `<div class="sm-card">目前沒有場次。</div>`;
+      } else if(!closed){
+        h += `<h1 class="sm-h1">確定要結單嗎？</h1>`;
+        h += `<div class="sm-card sm-card-warn">場次：<b>${esc(r.name)}</b><br>結單之後，同學就不能再登記、改片數或刪掉了，只能查看。</div>`;
+        h += smErrBoxHtml();
+        h += `<button type="button" class="sm-big pri" id="smDoClose" ${sm.busy ? 'disabled' : ''}>${sm.busy ? '處理中…' : '🔒 確定結單'}</button>`;
+        h += `<button type="button" class="sm-big sec" id="smBack2" ${sm.busy ? 'disabled' : ''}>先不要，回去</button>`;
+      } else {
+        h += `<h1 class="sm-h1">確定要重新開放嗎？</h1>`;
+        h += `<div class="sm-card sm-card-ok">場次：<b>${esc(r.name)}</b><br>重新開放之後，同學又可以繼續登記、改片數或刪掉了。</div>`;
+        h += smErrBoxHtml();
+        h += `<button type="button" class="sm-big pri" id="smDoClose" ${sm.busy ? 'disabled' : ''}>${sm.busy ? '處理中…' : '🔓 確定重新開放'}</button>`;
+        h += `<button type="button" class="sm-big sec" id="smBack2" ${sm.busy ? 'disabled' : ''}>先不要，回去</button>`;
+      }
+      h += `<div class="sm-foot"><button type="button" class="sm-back" id="smBack" ${sm.busy ? 'disabled' : ''}>‹ 回班長首頁</button></div>`;
+    }
+
+    // ===== B4: LEADER SHARE TO LINE (adm-share) =====
+    else if(sm.screen === 'adm-share'){
+      h += `<h1 class="sm-h1">📤 傳到 LINE</h1>`;
+      h += `<p class="sm-hint">選一種方式傳到班級 LINE 群組：</p>`;
+      h += smErrBoxHtml();
+      h += `<button type="button" class="sm-big pri" id="smShareImg" ${sm.busy ? 'disabled' : ''}>${sm.busy ? '做圖中…' : '🖼 存明細表圖'}</button>`;
+      h += `<button type="button" class="sm-big out" id="smShareTxt">📋 複製 LINE 文字</button>`;
+      if(sm.shareImgUrl){
+        const canShareFile = !!(sm.shareImgBlob && navigator.canShare && navigator.canShare({ files: [new File([sm.shareImgBlob], sm.shareImgName, { type: 'image/png' })] }));
+        h += `<div class="sm-card sm-card-ok">✅ 明細表圖做好了！手機可以<b>長按圖片</b>存起來，或按下面按鈕。</div>`;
+        h += `<img class="sm-img-preview" src="${sm.shareImgUrl}" alt="訂購明細表圖">`;
+        if(canShareFile){
+          h += `<button type="button" class="sm-big pri" id="smShareNative">📤 直接分享到 LINE</button>`;
+        }
+        h += `<a class="sm-link-btn" href="${sm.shareImgUrl}" download="${esc(sm.shareImgName)}" style="font-size:26px;min-height:60px">⬇ 下載圖檔</a>`;
+      }
+      if(sm.shareCopiedText){
+        h += `<div class="sm-card sm-card-ok">✅ LINE 文字準備好了！打開 LINE 群組貼上就行。</div>`;
+        h += `<textarea class="sm-copy-box" readonly id="smCopyBox">${esc(sm.shareCopiedText)}</textarea>`;
+      }
+      h += `<div class="sm-foot"><button type="button" class="sm-back" id="smBack">‹ 回班長首頁</button></div>`;
+    }
+
+    // ===== B5 STEP 1: NEW ROUND NAME (adm-new-name) =====
+    else if(sm.screen === 'adm-new-name'){
+      h += `<p class="sm-step">第 1 步 / 共 2 步</p>`;
+      h += `<h1 class="sm-h1">新的一場要叫什麼名字？</h1>`;
+      h += smErrBoxHtml();
+      h += `<input type="text" class="sm-inp" id="smNewNameIn" maxlength="60" placeholder="例如：第 ${rounds.length + 1} 次團購" value="${esc(sm.admNewName)}">`;
+      h += `<button type="button" class="sm-big pri" id="smNewNameNext">下一步 ›</button>`;
+      h += `<div class="sm-foot"><button type="button" class="sm-back" id="smBack">‹ 回班長首頁</button></div>`;
+    }
+
+    // ===== B5 STEP 2: NEW ROUND KIND (adm-new-kind) =====
+    else if(sm.screen === 'adm-new-kind'){
+      h += `<p class="sm-step">第 2 步 / 共 2 步</p>`;
+      h += `<h1 class="sm-h1">這一場要買什麼？</h1>`;
+      h += `<div class="sm-card">場次名稱：<b>${esc(sm.admNewName)}</b></div>`;
+      h += smErrBoxHtml();
+      h += `<button type="button" class="sm-big pri left sm-btn-col" id="smNewCanvas" ${sm.busy ? 'disabled' : ''}><span>🖼️ 畫布</span><span class="sm-sub">沿用上一場畫布的單價與常用號數</span></button>`;
+      h += `<button type="button" class="sm-big out left sm-btn-col" id="smNewMat" ${sm.busy ? 'disabled' : ''}><span>🎨 顏料和材料</span><span class="sm-sub">同學可以搜林布蘭色卡或自己打品名</span></button>`;
+      h += `<div class="sm-foot"><button type="button" class="sm-back" id="smBackStep" ${sm.busy ? 'disabled' : ''}>‹ 回上一步</button><button type="button" class="sm-back" id="smBack" ${sm.busy ? 'disabled' : ''}>‹ 回班長首頁</button></div>`;
+    }
+
+    // ===== B5 STEP 3: NEW ROUND DONE (adm-new-done) =====
+    else if(sm.screen === 'adm-new-done'){
+      h += `<div class="sm-done-icon">✅</div>`;
+      h += `<h1 class="sm-h1" style="text-align:center">新的一場開好了！</h1>`;
+      h += `<div class="sm-card sm-card-lg">場次：<b>${esc(sm.admNewName)}</b><br>種類：<b>${sm.admNewKind === 'mat' ? '🎨 顏料和材料' : '🖼️ 畫布'}</b><br>現在已經自動切換到這一場了。</div>`;
+      h += `<button type="button" class="sm-big pri" id="smBack">回班長首頁</button>`;
+      h += `<button type="button" class="sm-big sec" id="smGoHome">🏠 回同學首頁</button>`;
+    }
+
+    root.innerHTML = h;
+    smBindEvents(r);
+  }
+
+  function smBindEvents(r){
+    const mat = isMat(r);
+    const closed = !!(r && r.closed);
+
+    const rs = $('smRoundSel');
+    if(rs) rs.onchange = () => smSwitchRound(rs.value);
+
+    const fixPw = $('smFixPw');
+    if(fixPw) fixPw.onclick = () => {
+      sm.forceReenterPw = true;
+      sm.pw = '';
+      smGo(sm.screen.startsWith('my-') ? 'my-pw' : 'buy-pw');
+    };
+
+    // Home
+    if(sm.screen === 'home'){
+      const tf = $('smToFull'); if(tf) tf.onclick = () => smExit(true, false);
+      const sa = $('smSeeAll'); if(sa) sa.onclick = () => { sm.admReturn = false; smExit(false, false); };
+      const gb = $('smGoBuy'); if(gb) gb.onclick = () => {
+        sm.typingName = false; sm.forceReenterPw = false; sm.pw = ''; sm.size = ''; sm.qty = 1; sm.showMoreSz = false; sm.matQ = ''; sm.matFam = null; sm.matCustom = '';
+        smGo('buy-who');
+      };
+      const gm = $('smGoMy'); if(gm) gm.onclick = () => {
+        sm.typingName = false; sm.forceReenterPw = false; sm.pw = '';
+        smGo('my-who');
+      };
+      const ga = $('smGoAdm'); if(ga) ga.onclick = () => smGo(isAdmin ? 'adm-home' : 'adm-login');
+    }
+
+    // Who
+    else if(sm.screen === 'buy-who' || sm.screen === 'my-who'){
+      const isBuy = sm.screen === 'buy-who';
+      const nextStep = name => {
+        sm.person = name;
+        lsSet('hb-me', name);
+        $('who').value = name;
+        sm.forceReenterPw = false;
+        sm.pw = '';
+        if(!isBuy && closed) smGo('my-list');
+        else smGo(isBuy ? 'buy-pw' : 'my-pw');
+      };
+      $('smApp').querySelectorAll('[data-sm-who]').forEach(b => {
+        b.onclick = () => nextStep(b.dataset.smWho);
+      });
+      const to = $('smTypeOwn'); if(to) to.onclick = () => { sm.typingName = true; sm.person = ''; smDraw(true); };
+      const bl = $('smBackList'); if(bl) bl.onclick = () => { sm.typingName = false; smDraw(true); };
+      const wi = $('smWhoIn');
+      const wn = $('smWhoNext');
+      const submitName = () => {
+        const v = (wi ? wi.value : '').trim().slice(0, 40);
+        if(!v){ sm.err = '請先打你的名字，再按下一步喔。'; smDraw(true); return; }
+        if(v.indexOf('/') >= 0){ sm.err = '名字不能有 / 符號，請改掉再試。'; smDraw(true); return; }
+        nextStep(v);
+      };
+      if(wn) wn.onclick = submitName;
+      if(wi) wi.onkeydown = e => { if(e.key === 'Enter') submitName(); };
+      $('smBack').onclick = () => smGo('home');
+    }
+
+    // Password
+    else if(sm.screen === 'buy-pw' || sm.screen === 'my-pw'){
+      const isBuy = sm.screen === 'buy-pw';
+      const goAfterPw = () => {
+        if(isBuy) smGo(mat ? 'buy-mat' : 'buy-size');
+        else smGo('my-list');
+      };
+      const us = $('smPwUseSaved');
+      if(us) us.onclick = () => {
+        sm.pw = myPws()[sm.person] || '';
+        goAfterPw();
+      };
+      const re = $('smPwReenter');
+      if(re) re.onclick = () => { sm.forceReenterPw = true; sm.pw = ''; smDraw(true); };
+      const tp = $('smTogglePw');
+      if(tp) tp.onclick = () => {
+        const pi = $('smPwIn'); if(pi) sm.pw = pi.value;
+        sm.showPw = !sm.showPw; smDraw(true);
+      };
+      const pi = $('smPwIn');
+      const pn = $('smPwNext');
+      const submitPw = () => {
+        const v = pi ? pi.value : '';
+        if(!goodPw(v)){ sm.pw = v; sm.err = '密碼要 4 個字以上喔！請多打幾個字再按下一步。'; smDraw(true); return; }
+        sm.pw = v;
+        goAfterPw();
+      };
+      if(pn) pn.onclick = submitPw;
+      if(pi) pi.onkeydown = e => { if(e.key === 'Enter') submitPw(); };
+      $('smBack').onclick = () => smGo(isBuy ? 'buy-who' : 'my-who');
+    }
+
+    // Canvas Size
+    else if(sm.screen === 'buy-size'){
+      $('smApp').querySelectorAll('[data-sm-sh]').forEach(b => {
+        b.onclick = () => { sm.shape = b.dataset.smSh; sm.showMoreSz = false; smDraw(true); };
+      });
+      $('smApp').querySelectorAll('[data-sm-sz]').forEach(b => {
+        b.onclick = () => { sm.size = b.dataset.smSz; sm.qty = 1; smGo('buy-qty'); };
+      });
+      const ms = $('smMoreSz');
+      if(ms) ms.onclick = () => { sm.showMoreSz = !sm.showMoreSz; smDraw(true); };
+      $('smBack').onclick = () => smGo('buy-pw');
+    }
+
+    // Paint / Material Search
+    else if(sm.screen === 'buy-mat'){
+      smRenderMatResults(r);
+      const mq = $('smMatQ');
+      if(mq){
+        mq.oninput = () => {
+          sm.matQ = mq.value;
+          if(sm.matQ.trim() && sm.matFam !== null){
+            sm.matFam = null;
+            $('smApp').querySelectorAll('[data-sm-fam]').forEach(x => x.classList.remove('on'));
+          }
+          smRenderMatResults(r);
+        };
+      }
+      $('smApp').querySelectorAll('[data-sm-fam]').forEach(b => {
+        b.onclick = () => {
+          const f = b.dataset.smFam;
+          sm.matFam = (sm.matFam === f) ? null : f;
+          sm.matQ = '';
+          if(mq) mq.value = '';
+          $('smApp').querySelectorAll('[data-sm-fam]').forEach(x => x.classList.toggle('on', x.dataset.smFam === sm.matFam));
+          smRenderMatResults(r);
+        };
+      });
+      const mr = $('smMatRes');
+      if(mr){
+        mr.onclick = e => {
+          const rbBtn = e.target.closest('[data-sm-rb]');
+          if(rbBtn){
+            const c = RB.find(x => x[0] === rbBtn.dataset.smRb);
+            if(!c) return;
+            sm.size = rbName(c, rbBtn.dataset.smMl);
+            sm.qty = 1;
+            smGo('buy-qty');
+            return;
+          }
+          const matBtn = e.target.closest('[data-sm-mat]');
+          if(matBtn){
+            sm.size = matBtn.dataset.smMat;
+            sm.qty = 1;
+            smGo('buy-qty');
+          }
+        };
+      }
+      $('smMatCustomBtn').onclick = () => { sm.matCustom = sm.matQ.trim(); smGo('buy-mat-custom'); };
+      $('smBack').onclick = () => smGo('buy-pw');
+    }
+
+    // Material Custom Name
+    else if(sm.screen === 'buy-mat-custom'){
+      const ci = $('smMatCustomIn');
+      const cn = $('smMatCustomNext');
+      const submitCustom = () => {
+        const v = cleanItem(ci ? ci.value : '');
+        if(!v){ sm.err = '請先打要買的品名再按下一步喔。'; smDraw(true); return; }
+        sm.size = v;
+        sm.qty = 1;
+        smGo('buy-qty');
+      };
+      cn.onclick = submitCustom;
+      if(ci) ci.onkeydown = e => { if(e.key === 'Enter') submitCustom(); };
+      $('smBack').onclick = () => smGo('buy-mat');
+    }
+
+    // Qty
+    else if(sm.screen === 'buy-qty'){
+      const updQ = d => {
+        sm.qty = Math.min(99, Math.max(1, sm.qty + d));
+        $('smQVal').textContent = sm.qty;
+        const pr = price(r, sm.size);
+        $('smQPrice').innerHTML = pr > 0 ? `單價 ${$$(pr)}，共 <span class="sm-pri-txt">${$$(pr * sm.qty)}</span>` : '價錢待定（班長填好單價後會自動算好）';
+      };
+      $('smQm').onclick = () => updQ(-1);
+      $('smQp').onclick = () => updQ(1);
+      $('smQtyNext').onclick = () => smGo('buy-confirm');
+      $('smBack').onclick = () => smGo(mat ? 'buy-mat' : 'buy-size');
+    }
+
+    // Confirm
+    else if(sm.screen === 'buy-confirm'){
+      $('smSubmit').onclick = async () => {
+        if(sm.busy || !R()) return;
+        sm.busy = true; sm.err = ''; sm.errNeedPw = false; smDraw(true);
+        try {
+          const ref = ordersCol(cur).doc((sm.size + '|' + sm.person).replace(/\//g, '／'));
+          await personWrite(sm.person, sm.pw, b => b.set(ref, { person: sm.person, size: sm.size, qty: FV.increment(sm.qty), t: Date.now() }, { merge: true }));
+          saveMyPw(sm.person, sm.pw);
+          lsSet('hb-me', sm.person);
+          $('who').value = sm.person;
+          sm.lastSubmit = { roundId: cur, person: sm.person, size: sm.size, qty: sm.qty };
+          sm.busy = false;
+          smGo('buy-done');
+        } catch(e){
+          sm.busy = false;
+          if(e && e.code === 'permission-denied' && !(R() && R().closed)){
+            const m = myPws(); delete m[sm.person]; lsSet('hb-pw-' + room, JSON.stringify(m));
+            sm.errNeedPw = true;
+          }
+          sm.err = smErrText(e, 'student');
+          smDraw(true);
+        }
+      };
+      $('smRedo').onclick = () => smGo('buy-who');
+      $('smBack').onclick = () => smGo('buy-qty');
+    }
+
+    // Done
+    else if(sm.screen === 'buy-done'){
+      $('smBuyMore').onclick = () => {
+        sm.size = ''; sm.qty = 1; sm.showMoreSz = false; sm.matQ = ''; sm.matFam = null; sm.lastSubmit = null;
+        smGo(mat ? 'buy-mat' : 'buy-size');
+      };
+      $('smGoHome').onclick = () => { sm.lastSubmit = null; smGo('home'); };
+    }
+
+    // My List
+    else if(sm.screen === 'my-list'){
+      $('smApp').querySelectorAll('[data-sm-edit]').forEach(b => {
+        b.onclick = () => {
+          const o = orders.find(x => x.id === b.dataset.smEdit);
+          if(!o) return;
+          sm.editId = o.id; sm.editQty = oq(o) || 1;
+          smGo('my-edit');
+        };
+      });
+      $('smApp').querySelectorAll('[data-sm-del]').forEach(b => {
+        b.onclick = () => { sm.delId = b.dataset.smDel; smGo('my-del'); };
+      });
+      const bn = $('smMyBuyNow'); if(bn) bn.onclick = () => { sm.size = ''; sm.qty = 1; smGo(mat ? 'buy-mat' : 'buy-size'); };
+      const bm = $('smMyBuyMore'); if(bm) bm.onclick = () => { sm.size = ''; sm.qty = 1; smGo(mat ? 'buy-mat' : 'buy-size'); };
+      $('smBack').onclick = () => smGo(closed ? 'my-who' : 'my-pw');
+      $('smGoHome').onclick = () => smGo('home');
+    }
+
+    // My Edit
+    else if(sm.screen === 'my-edit'){
+      const o = orders.find(x => x.id === sm.editId);
+      if(o){
+        const updEQ = d => {
+          sm.editQty = Math.min(99, Math.max(1, sm.editQty + d));
+          $('smEQVal').textContent = sm.editQty;
+          const pr = price(r, o.size);
+          $('smEQPrice').innerHTML = pr > 0 ? `單價 ${$$(pr)}，共 <span class="sm-pri-txt">${$$(pr * sm.editQty)}</span>` : '價錢待定';
+        };
+        $('smEqm').onclick = () => updEQ(-1);
+        $('smEqp').onclick = () => updEQ(1);
+        $('smSaveEdit').onclick = async () => {
+          if(sm.busy) return;
+          sm.busy = true; sm.err = ''; sm.errNeedPw = false; smDraw(true);
+          try {
+            const ref = ordersCol(cur).doc(o.id);
+            await personWrite(o.person, sm.pw, bt => bt.update(ref, { qty: sm.editQty }));
+            saveMyPw(o.person, sm.pw);
+            sm.busy = false;
+            toast('已經改好了');
+            smGo('my-list');
+          } catch(e){
+            sm.busy = false;
+            if(e && e.code === 'permission-denied' && !(R() && R().closed)){
+              const m = myPws(); delete m[o.person]; lsSet('hb-pw-' + room, JSON.stringify(m));
+              sm.errNeedPw = true;
+            }
+            sm.err = smErrText(e, 'student');
+            smDraw(true);
+          }
+        };
+      }
+      $('smBack').onclick = () => smGo('my-list');
+    }
+
+    // My Delete
+    else if(sm.screen === 'my-del'){
+      const o = orders.find(x => x.id === sm.delId);
+      if(o){
+        $('smDoDel').onclick = async () => {
+          if(sm.busy) return;
+          sm.busy = true; sm.err = ''; sm.errNeedPw = false; smDraw(true);
+          try {
+            const ref = ordersCol(cur).doc(o.id);
+            await personWrite(o.person, sm.pw, bt => bt.delete(ref));
+            saveMyPw(o.person, sm.pw);
+            sm.busy = false;
+            toast('已經刪掉了');
+            smGo('my-list');
+          } catch(e){
+            sm.busy = false;
+            if(e && e.code === 'permission-denied' && !(R() && R().closed)){
+              const m = myPws(); delete m[o.person]; lsSet('hb-pw-' + room, JSON.stringify(m));
+              sm.errNeedPw = true;
+            }
+            sm.err = smErrText(e, 'student');
+            smDraw(true);
+          }
+        };
+        $('smCancelDel').onclick = () => smGo('my-list');
+      }
+      $('smBack').onclick = () => smGo('my-list');
+    }
+
+    // Leader Login
+    else if(sm.screen === 'adm-login'){
+      const ap = $('smAdmPw');
+      const tp = $('smTogglePw');
+      if(tp) tp.onclick = () => {
+        const curV = ap ? ap.value : '';
+        sm.showPw = !sm.showPw; smDraw(true);
+        const np = $('smAdmPw'); if(np) np.value = curV;
+      };
+      const doLogin = async () => {
+        const pw = ap ? ap.value : '';
+        if(!pw){ sm.err = '請先打班長密碼喔。'; smDraw(true); return; }
+        sm.busy = true; sm.err = ''; smDraw(true);
+        try {
+          adminHash = await derive(room, pw);
+          await adminBatch(() => {});
+          isAdmin = true;
+          lsSet('hb-admin-' + room, adminHash);
+          sm.busy = false;
+          applyAdmin();
+          render();
+          toast('班長登入成功');
+          smGo('adm-home');
+        } catch(e){
+          adminHash = '';
+          sm.busy = false;
+          sm.err = smErrText(e, 'admin');
+          smDraw(true);
+        }
+      };
+      $('smAdmGo').onclick = doLogin;
+      if(ap) ap.onkeydown = e => { if(e.key === 'Enter') doLogin(); };
+      $('smBack').onclick = () => smGo('home');
+    }
+
+    // Leader Home
+    else if(sm.screen === 'adm-home'){
+      const s1 = $('smAdmSummary'); if(s1) s1.onclick = () => smGo('adm-summary');
+      const s2 = $('smAdmPrices'); if(s2) s2.onclick = () => { sm.priceDraft = null; sm.priceSavedMsg = ''; smGo('adm-prices'); };
+      const s3 = $('smAdmClose'); if(s3) s3.onclick = () => smGo('adm-close');
+      const s4 = $('smAdmShare'); if(s4) s4.onclick = () => smGo('adm-share');
+      $('smAdmNew').onclick = () => { sm.admNewName = '第 ' + (rounds.length + 1) + ' 次團購'; smGo('adm-new-name'); };
+      $('smAdmMore').onclick = () => { sm.admReturn = true; smExit(false, true); };
+      $('smAdmToStu').onclick = () => smGo('home');
+      $('smBack').onclick = () => smGo('home');
+      $('smAdmLogout').onclick = () => {
+        isAdmin = false; adminHash = ''; lsDel('hb-admin-' + room);
+        applyAdmin(); render(); toast('已登出班長'); smGo('home');
+      };
+    }
+
+    // Leader Summary
+    else if(sm.screen === 'adm-summary'){
+      $('smBack').onclick = () => smGo('adm-home');
+    }
+
+    // Leader Prices
+    else if(sm.screen === 'adm-prices'){
+      $('smApp').querySelectorAll('[data-sm-pr]').forEach(inp => {
+        inp.oninput = () => {
+          if(!sm.priceDraft) sm.priceDraft = {};
+          sm.priceDraft[inp.dataset.smPr] = inp.value;
+        };
+      });
+      const sv = $('smSavePrices');
+      if(sv) sv.onclick = async () => {
+        if(sm.busy || !r) return;
+        const updates = {};
+        $('smApp').querySelectorAll('[data-sm-pr]').forEach(inp => {
+          const l = inp.dataset.smPr;
+          const v = Math.max(0, Number(inp.value) || 0);
+          updates['prices.' + l] = v;
+          if(sm.priceDraft) sm.priceDraft[l] = v ? String(v) : '';
+        });
+        sm.busy = true; sm.err = ''; sm.priceSavedMsg = ''; smDraw(true);
+        try {
+          await adminBatch(b => b.update(roundRef(cur), updates));
+          sm.busy = false;
+          sm.priceSavedMsg = '✅ 單價已經存好了！';
+          toast('單價已儲存');
+          smDraw(true);
+        } catch(e){
+          sm.busy = false;
+          sm.err = smErrText(e, 'admin');
+          smDraw(true);
+        }
+      };
+      $('smBack').onclick = () => smGo('adm-home');
+    }
+
+    // Leader Close/Reopen
+    else if(sm.screen === 'adm-close'){
+      const dc = $('smDoClose');
+      if(dc) dc.onclick = async () => {
+        if(sm.busy || !r) return;
+        const target = !r.closed;
+        sm.busy = true; sm.err = ''; smDraw(true);
+        try {
+          await adminBatch(b => b.update(roundRef(cur), { closed: target }));
+          sm.busy = false;
+          toast(target ? '已經結單了' : '已經重新開放了');
+          smGo('adm-home');
+        } catch(e){
+          sm.busy = false;
+          sm.err = smErrText(e, 'admin');
+          smDraw(true);
+        }
+      };
+      const b2 = $('smBack2'); if(b2) b2.onclick = () => smGo('adm-home');
+      $('smBack').onclick = () => smGo('adm-home');
+    }
+
+    // Leader Share
+    else if(sm.screen === 'adm-share'){
+      $('smShareImg').onclick = async () => {
+        if(sm.busy || !r) return;
+        if(!orders.length){ sm.err = '目前還沒有人登記，有人登記後才能做明細表圖喔。'; smDraw(true); return; }
+        sm.busy = true; sm.err = ''; smDraw(true);
+        try {
+          if(document.fonts && document.fonts.ready) await document.fonts.ready;
+          const cv = drawSheetCanvas();
+          const blob = await new Promise((ok, no) => cv.toBlob(b => b ? ok(b) : no(new Error('blob')), 'image/png'));
+          if(sm.shareImgUrl){ try{ URL.revokeObjectURL(sm.shareImgUrl); }catch(e){} }
+          sm.shareImgUrl = URL.createObjectURL(blob);
+          sm.shareImgName = (r.name || '團購') + '_訂購明細.png';
+          sm.shareImgBlob = blob;
+          sm.busy = false;
+          smDraw(true);
+        } catch(e){
+          sm.busy = false;
+          sm.err = '圖檔沒有做成功，請再按一次試試看。';
+          smDraw(true);
+        }
+      };
+      $('smShareTxt').onclick = async () => {
+        if(!r) return;
+        const txt = lineBrief();
+        sm.shareCopiedText = txt;
+        sm.err = '';
+        try {
+          await navigator.clipboard.writeText(txt);
+        } catch(e){}
+        smDraw(true);
+      };
+      const sn = $('smShareNative');
+      if(sn) sn.onclick = () => {
+        if(!sm.shareImgBlob) return;
+        navigator.share({ files: [new File([sm.shareImgBlob], sm.shareImgName, { type: 'image/png' })], title: sm.shareImgName }).catch(() => {});
+      };
+      $('smBack').onclick = () => smGo('adm-home');
+    }
+
+    // Leader New Round Step 1
+    else if(sm.screen === 'adm-new-name'){
+      const ni = $('smNewNameIn');
+      const goNext = () => {
+        const v = (ni ? ni.value : '').trim().slice(0, 60);
+        if(!v){ sm.err = '請先打一個場次名稱喔。'; smDraw(true); return; }
+        sm.admNewName = v;
+        smGo('adm-new-kind');
+      };
+      $('smNewNameNext').onclick = goNext;
+      if(ni) ni.onkeydown = e => { if(e.key === 'Enter') goNext(); };
+      $('smBack').onclick = () => smGo('adm-home');
+    }
+
+    // Leader New Round Step 2
+    else if(sm.screen === 'adm-new-kind'){
+      const createKind = async isMatKind => {
+        if(sm.busy) return;
+        sm.busy = true; sm.err = ''; smDraw(true);
+        try {
+          const prev = lastOf(isMatKind);
+          if(isMatKind){
+            await makeRound(sm.admNewName, prev ? { ...prev.prices } : {}, null, { kind: 'mat' });
+          } else {
+            await makeRound(sm.admNewName, prev ? { ...prev.prices } : {}, prev && Array.isArray(prev.common) ? prev.common : null);
+          }
+          sm.admNewKind = isMatKind ? 'mat' : 'canvas';
+          sm.busy = false;
+          smGo('adm-new-done');
+        } catch(e){
+          sm.busy = false;
+          sm.err = smErrText(e, 'admin');
+          smDraw(true);
+        }
+      };
+      $('smNewCanvas').onclick = () => createKind(false);
+      $('smNewMat').onclick = () => createKind(true);
+      $('smBackStep').onclick = () => smGo('adm-new-name');
+      $('smBack').onclick = () => smGo('adm-home');
+    }
+
+    // Leader New Round Done
+    else if(sm.screen === 'adm-new-done'){
+      $('smBack').onclick = () => smGo('adm-home');
+      $('smGoHome').onclick = () => smGo('home');
+    }
+  }
+
+  function smSyncFromApp(){
+    smInjectFullBar();
+    smUpdateFullBar();
+    if(!room){
+      if(sm.active){
+        sm.active = false;
+        document.body.classList.remove('sm-on');
+        $('smApp').hidden = true;
+      }
+      return;
+    }
+    if(!sm.active && lsGet(MODE_KEY) !== 'full' && !sm._userExitedOnce){
+      smEnter('home');
+      return;
+    }
+    if(sm.active){
+      smDraw(false);
+    }
+  }
+
+  // Track temporary exit via "看全部" or "其他功能" so background renders don't yank user back
+  const _rawExit = smExit;
+  smExit = function(saveFull, scrollAdmin){
+    sm._userExitedOnce = true;
+    _rawExit(saveFull, scrollAdmin);
+  };
+  const _rawEnter = smEnter;
+  smEnter = function(screen){
+    sm._userExitedOnce = false;
+    _rawEnter(screen);
+  };
+
+  // Hook existing globals without modifying any original code
+  const _origRender = render;
+  render = function(){
+    _origRender.apply(this, arguments);
+    smSyncFromApp();
+  };
+  const _origApplyAdmin = applyAdmin;
+  applyAdmin = function(){
+    _origApplyAdmin.apply(this, arguments);
+    smSyncFromApp();
+  };
+  const _origOpenRoom = openRoom;
+  openRoom = async function(code){
+    sm._userExitedOnce = false;
+    const ok = await _origOpenRoom.apply(this, arguments);
+    if(ok && lsGet(MODE_KEY) !== 'full') smEnter('home');
+    else smSyncFromApp();
+    return ok;
+  };
+  const leaveBtn = $('leave');
+  if(leaveBtn){
+    leaveBtn.addEventListener('click', () => {
+      sm.active = false;
+      sm._userExitedOnce = false;
+      document.body.classList.remove('sm-on');
+      $('smApp').hidden = true;
+    });
+  }
+
+  smInjectFullBar();
+  if(room && lsGet(MODE_KEY) !== 'full') smEnter('home');
+})();
+</script>
 </body></html>
