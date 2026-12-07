@@ -4829,5 +4829,2190 @@ renderHome = function () {
 addForgot_();
 
 </script><!--/EXTRAS-->
+<!--SIMPLE-MODE-->
+<style id="smStyle">
+:root{
+  --sm-linen:#E3EAD8;
+  --sm-card:#FBFCF4;
+  --sm-ink:#2B2620;
+  --sm-muted:#5C5646;
+  --sm-line:#CBD0B5;
+  --sm-vir:#1E6B58;
+  --sm-vir-btn:#1E6B58;
+  --sm-vir-deep:#14503F;
+  --sm-vir-soft:#DCECE3;
+  --sm-ochre:#A87018;
+  --sm-ochre-deep:#7A500D;
+  --sm-ochre-soft:#F5E8CC;
+  --sm-red:#B23E2E;
+  --sm-red-soft:#F8E1DC;
+  --sm-soft-btn:#ECECE0;
+  --sm-soft-ink:#2B2620;
+  --sm-input-bg:#FFFFFF;
+}
+html.dark{
+  --sm-linen:#20251E;
+  --sm-card:#2B3127;
+  --sm-ink:#F2EFE4;
+  --sm-muted:#C4BEAC;
+  --sm-line:#4C5545;
+  --sm-vir:#3E9C7F;
+  --sm-vir-btn:#287D63;
+  --sm-vir-deep:#96DEC0;
+  --sm-vir-soft:#234237;
+  --sm-ochre:#DDA84F;
+  --sm-ochre-deep:#F3CB7A;
+  --sm-ochre-soft:#43361B;
+  --sm-red:#F08E79;
+  --sm-red-soft:#4C2620;
+  --sm-soft-btn:#384034;
+  --sm-soft-ink:#F2EFE4;
+  --sm-input-bg:#343B30;
+}
+.sm-back-banner{
+  width:100%;
+  min-height:60px;
+  padding:12px 14px;
+  margin:10px 0 8px;
+  border-radius:14px;
+  background:var(--sm-vir-btn);
+  color:#FFFFFF;
+  font-size:24px;
+  font-weight:900;
+  line-height:1.25;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:6px;
+  border:none;
+  cursor:pointer;
+  box-shadow:0 2px 6px rgba(20,80,63,.25);
+  box-sizing:border-box;
+}
+.sm-back-banner:active{transform:scale(.98)}
+#simpleApp{
+  box-sizing:border-box;
+  width:100%;
+  max-width:480px;
+  min-height:100dvh;
+  margin:0 auto;
+  padding:14px 16px calc(24px + env(safe-area-inset-bottom));
+  background:var(--sm-linen);
+  color:var(--sm-ink);
+  font-family:'Noto Sans TC','Noto Sans CJK TC','PingFang TC','Microsoft JhengHei',sans-serif;
+  font-size:20px;
+  line-height:1.45;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  overflow-x:hidden;
+}
+#simpleApp[hidden]{display:none !important}
+#simpleApp *,#simpleApp *::before,#simpleApp *::after{box-sizing:border-box}
+#simpleApp .sm-topbar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  min-width:0;
+}
+#simpleApp .sm-brand-sub{
+  font-size:20px;
+  font-weight:700;
+  color:var(--sm-muted);
+  min-width:0;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+#simpleApp .sm-step-tag{
+  font-size:20px;
+  font-weight:700;
+  color:var(--sm-vir-deep);
+  min-width:0;
+  word-break:break-word;
+}
+#simpleApp .sm-pill{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:56px;
+  padding:0 12px;
+  border-radius:14px;
+  background:var(--sm-card);
+  border:1.5px solid var(--sm-line);
+  color:var(--sm-ink);
+  font-size:20px;
+  font-weight:700;
+  white-space:nowrap;
+  flex-shrink:0;
+}
+#simpleApp .sm-pill:active{transform:scale(.97)}
+#simpleApp .sm-title{
+  margin:0;
+  font-family:'Noto Serif TC','Noto Serif CJK TC',serif;
+  font-size:28px;
+  font-weight:900;
+  line-height:1.25;
+  color:var(--sm-ink);
+  word-break:break-word;
+}
+#simpleApp .sm-sub{
+  margin:-4px 0 0;
+  font-size:20px;
+  color:var(--sm-muted);
+  word-break:break-word;
+}
+#simpleApp .sm-cls-tabs{
+  display:flex;
+  gap:6px;
+  background:var(--sm-soft-btn);
+  padding:5px;
+  border-radius:14px;
+}
+#simpleApp .sm-cls-tab{
+  flex:1;
+  min-width:0;
+  min-height:56px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:11px;
+  font-size:22px;
+  font-weight:700;
+  color:var(--sm-muted);
+  border:2px solid transparent;
+}
+#simpleApp .sm-cls-tab.on{
+  background:var(--sm-card);
+  color:var(--sm-vir-deep);
+  border-color:var(--sm-vir);
+}
+#simpleApp .sm-card{
+  background:var(--sm-card);
+  border:1.5px solid var(--sm-line);
+  border-radius:16px;
+  padding:14px;
+  font-size:20px;
+  word-break:break-word;
+}
+#simpleApp .sm-card.sm-soft-vir{background:var(--sm-vir-soft);border-color:var(--sm-vir)}
+#simpleApp .sm-card.sm-soft-ochre{background:var(--sm-ochre-soft);border-color:var(--sm-ochre)}
+#simpleApp .sm-card.sm-soft-red{background:var(--sm-red-soft);border:2px solid var(--sm-red)}
+#simpleApp .sm-prog-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  flex-wrap:wrap;
+  font-size:20px;
+  font-weight:700;
+  margin-bottom:8px;
+  gap:4px 8px;
+}
+#simpleApp .sm-prog-bar{
+  height:14px;
+  border-radius:99px;
+  background:var(--sm-soft-btn);
+  overflow:hidden;
+}
+#simpleApp .sm-prog-bar>i{
+  display:block;
+  height:100%;
+  background:var(--sm-vir);
+  border-radius:99px;
+  transition:width .25s ease;
+}
+#simpleApp .sm-btn{
+  width:100%;
+  min-height:62px;
+  padding:12px 14px;
+  border-radius:16px;
+  font-size:26px;
+  font-weight:700;
+  line-height:1.25;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  gap:4px;
+  border:2px solid transparent;
+  text-decoration:none;
+  word-break:break-word;
+}
+#simpleApp .sm-btn:active{transform:scale(.98)}
+#simpleApp .sm-btn:disabled{opacity:.6;cursor:not-allowed}
+#simpleApp .sm-btn-sub{font-size:20px;font-weight:500;line-height:1.25}
+#simpleApp .sm-btn-main{background:var(--sm-vir-btn);color:#FFFFFF}
+#simpleApp .sm-btn-main .sm-btn-sub{color:#E7F7F0}
+#simpleApp .sm-btn-sec{background:var(--sm-card);color:var(--sm-vir-deep);border-color:var(--sm-vir)}
+#simpleApp .sm-btn-sec .sm-btn-sub{color:var(--sm-muted)}
+#simpleApp .sm-btn-ochre{background:var(--sm-card);color:var(--sm-ochre-deep);border-color:var(--sm-ochre)}
+#simpleApp .sm-btn-ochre .sm-btn-sub{color:var(--sm-muted)}
+#simpleApp .sm-btn-red{background:var(--sm-red-soft);color:var(--sm-red);border-color:var(--sm-red)}
+#simpleApp .sm-btn-soft{background:var(--sm-soft-btn);color:var(--sm-soft-ink);border-color:var(--sm-line)}
+#simpleApp .sm-btn-back{
+  margin-top:auto;
+  width:100%;
+  min-height:56px;
+  padding:10px 14px;
+  border-radius:14px;
+  background:var(--sm-card);
+  border:1.5px solid var(--sm-line);
+  color:var(--sm-ink);
+  font-size:22px;
+  font-weight:700;
+  display:flex;
+  align-items:center;
+  justify-content:flex-start;
+  gap:6px;
+}
+#simpleApp .sm-btn-back:active{transform:scale(.98)}
+#simpleApp .sm-input{
+  width:100%;
+  min-width:0;
+  max-width:100%;
+  min-height:60px;
+  padding:12px 14px;
+  border-radius:14px;
+  border:2px solid var(--sm-line);
+  background:var(--sm-input-bg);
+  color:var(--sm-ink);
+  font-size:24px;
+  font-weight:700;
+}
+#simpleApp .sm-input:focus{border-color:var(--sm-vir);outline:none}
+#simpleApp .sm-amt-wrap{
+  width:100%;
+  min-height:64px;
+  padding:4px 14px;
+  border-radius:14px;
+  border:2px solid var(--sm-vir);
+  background:var(--sm-input-bg);
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+html.dark #simpleApp .sm-amt-wrap{background:#343B30;border-color:var(--sm-vir)}
+#simpleApp .sm-amt-wrap .sm-dollar{font-size:28px;font-weight:700;color:var(--sm-muted);flex-shrink:0}
+#simpleApp .sm-amt-wrap input{
+  flex:1;
+  min-width:0;
+  min-height:56px;
+  border:none !important;
+  background:transparent !important;
+  color:var(--sm-ink);
+  font-size:32px;
+  font-weight:900;
+  text-align:right;
+  padding:6px 0;
+  outline:none;
+}
+#simpleApp .sm-seg{display:flex;gap:8px}
+#simpleApp .sm-seg-btn{
+  flex:1;
+  min-width:0;
+  min-height:56px;
+  padding:8px 6px;
+  border-radius:14px;
+  font-size:22px;
+  font-weight:700;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:var(--sm-soft-btn);
+  color:var(--sm-muted);
+  border:2px solid var(--sm-line);
+}
+#simpleApp .sm-seg-btn.on{background:var(--sm-vir-btn);color:#FFFFFF;border-color:var(--sm-vir-btn)}
+#simpleApp .sm-stu-item{
+  width:100%;
+  text-align:left;
+  background:var(--sm-card);
+  border:2px solid var(--sm-line);
+  border-radius:16px;
+  padding:12px 14px;
+  min-height:76px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+}
+#simpleApp .sm-stu-item:active{transform:scale(.99)}
+#simpleApp .sm-stu-item.sm-part{border-color:var(--sm-ochre);background:var(--sm-ochre-soft)}
+#simpleApp .sm-stu-item.sm-paid{border-color:var(--sm-vir);background:var(--sm-vir-soft)}
+#simpleApp .sm-stu-left{display:flex;flex-direction:column;gap:4px;min-width:0;flex:1}
+#simpleApp .sm-stu-name{font-size:24px;font-weight:700;line-height:1.25;word-break:break-word}
+#simpleApp .sm-stu-tag{font-size:20px;font-weight:700;line-height:1.25;word-break:break-word}
+#simpleApp .sm-stu-tag.unpaid{color:var(--sm-red)}
+#simpleApp .sm-stu-tag.part{color:var(--sm-ochre-deep)}
+#simpleApp .sm-stu-tag.paid{color:var(--sm-vir-deep)}
+#simpleApp .sm-stu-tag.muted{color:var(--sm-muted)}
+#simpleApp .sm-stu-amt{
+  font-size:24px;
+  font-weight:900;
+  white-space:nowrap;
+  flex-shrink:0;
+  font-variant-numeric:tabular-nums;
+}
+#simpleApp .sm-kv{
+  display:flex;
+  justify-content:space-between;
+  align-items:baseline;
+  padding:8px 0;
+  border-bottom:1px dashed var(--sm-line);
+  font-size:21px;
+  gap:10px;
+}
+#simpleApp .sm-kv>span:first-child{min-width:0;word-break:break-word}
+#simpleApp .sm-kv>b,#simpleApp .sm-kv>span:last-child{flex-shrink:0;text-align:right;font-variant-numeric:tabular-nums}
+#simpleApp .sm-kv:last-child{border-bottom:none}
+#simpleApp .sm-kv.sm-total{
+  border-top:2px solid var(--sm-line);
+  border-bottom:none;
+  margin-top:4px;
+  padding-top:10px;
+  font-size:26px;
+  font-weight:900;
+  color:var(--sm-vir-deep);
+}
+#simpleApp .sm-check-card{
+  width:100%;
+  min-height:66px;
+  padding:12px 14px;
+  border-radius:16px;
+  border:2px solid var(--sm-line);
+  background:var(--sm-card);
+  color:var(--sm-ink);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  text-align:left;
+  font-size:22px;
+  font-weight:700;
+  gap:10px;
+}
+#simpleApp .sm-check-card.checked{border-color:var(--sm-vir);background:var(--sm-vir-soft);color:var(--sm-vir-deep)}
+#simpleApp .sm-check-card>span:first-child{min-width:0;word-break:break-word}
+#simpleApp .sm-check-card>span:last-child{flex-shrink:0;white-space:nowrap}
+#simpleApp .sm-stepper{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#simpleApp .sm-step-circle{
+  width:60px;
+  height:60px;
+  min-height:60px;
+  border-radius:50%;
+  background:var(--sm-vir-btn);
+  color:#FFFFFF;
+  font-size:30px;
+  font-weight:900;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-shrink:0;
+}
+#simpleApp .sm-step-val{font-size:30px;font-weight:900;text-align:center}
+#simpleApp .sm-quick-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#simpleApp .sm-quick-chip{
+  width:100%;
+  min-width:0;
+  min-height:58px;
+  padding:10px 8px;
+  border-radius:14px;
+  background:var(--sm-card);
+  border:2px solid var(--sm-line);
+  color:var(--sm-ink);
+  font-size:22px;
+  font-weight:700;
+  text-align:center;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  word-break:break-word;
+}
+#simpleApp .sm-quick-chip.sel{border-color:var(--sm-vir);background:var(--sm-vir-soft);color:var(--sm-vir-deep)}
+#simpleApp .sm-choice-card{
+  width:100%;
+  min-height:84px;
+  padding:14px;
+  border-radius:16px;
+  border:2.5px solid var(--sm-line);
+  background:var(--sm-card);
+  color:var(--sm-ink);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:4px;
+  text-align:center;
+}
+#simpleApp .sm-choice-card.on-red{border-color:var(--sm-red);background:var(--sm-red-soft);color:var(--sm-red)}
+#simpleApp .sm-choice-card.on-vir{border-color:var(--sm-vir);background:var(--sm-vir-soft);color:var(--sm-vir-deep)}
+#simpleApp .sm-choice-big{font-size:26px;font-weight:900}
+#simpleApp .sm-choice-desc{font-size:20px;color:var(--sm-muted)}
+#simpleApp .sm-menu-item{
+  width:100%;
+  min-height:60px;
+  padding:12px 14px;
+  border-radius:14px;
+  background:var(--sm-card);
+  border:1.5px solid var(--sm-line);
+  color:var(--sm-ink);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  text-align:left;
+  font-size:21px;
+  font-weight:700;
+  gap:8px;
+}
+#simpleApp .sm-menu-item>span:first-child{min-width:0;word-break:break-word}
+#simpleApp .sm-menu-item>span:last-child{flex-shrink:0}
+#simpleApp .sm-done-hero{text-align:center;padding:6px 0}
+#simpleApp .sm-done-icon{font-size:54px;line-height:1.1}
+#simpleApp .sm-date-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+#simpleApp .sm-date-chip{
+  background:var(--sm-vir-soft);
+  color:var(--sm-vir-deep);
+  border-radius:10px;
+  padding:4px 10px;
+  font-size:20px;
+  font-weight:700;
+}
+#simpleApp .sm-link-btn{
+  width:100%;
+  min-height:56px;
+  padding:8px 10px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  font-size:20px;
+  font-weight:700;
+  color:var(--sm-vir-deep);
+  text-decoration:underline;
+  background:transparent;
+  border:none;
+}
+#simpleApp .sm-inline-link{
+  min-height:56px;
+  padding:8px 0;
+  display:inline-flex;
+  align-items:center;
+  font-size:20px;
+  font-weight:700;
+  color:var(--sm-vir-deep);
+  text-decoration:underline;
+  background:transparent;
+  border:none;
+  text-align:left;
+}
+#simpleApp .sm-part-row{display:flex;gap:8px;align-items:center;min-width:0}
+#simpleApp .sm-part-row .sm-amt-wrap{flex:1;min-width:0;min-height:60px;padding:2px 10px}
+#simpleApp .sm-part-row .sm-amt-wrap input{font-size:24px;min-height:56px}
+#simpleApp .sm-part-row .sm-btn{width:auto;min-width:86px;min-height:60px;padding:0 14px;font-size:22px;flex-shrink:0}
+#simpleApp .sm-img-preview{
+  width:100%;
+  height:auto;
+  display:block;
+  border-radius:12px;
+  border:2px solid var(--sm-line);
+  background:#FFFDF8;
+}
+#simpleApp .sm-select{
+  width:100%;
+  min-height:58px;
+  padding:10px 14px;
+  border-radius:14px;
+  border:2px solid var(--sm-line);
+  background:var(--sm-input-bg);
+  color:var(--sm-ink);
+  font-size:22px;
+  font-weight:700;
+}
+#simpleApp .sm-pre{
+  white-space:pre-wrap;
+  word-break:break-word;
+  font-size:20px;
+  line-height:1.5;
+  margin:8px 0 0;
+  font-family:inherit;
+}
+body.sm-on .toast{
+  bottom:86px;
+  border-radius:14px;
+  padding:10px 18px;
+  width:max-content;
+  max-width:calc(100vw - 32px);
+  white-space:normal;
+  text-align:center;
+  line-height:1.35;
+}
+html.dark #simpleApp input[type="date"]{color-scheme:dark}
+</style>
+<div id="simpleApp" hidden></div>
+<script>
+(function () {
+  var SM_KEY = 'feeSimple';
+  var SM = {
+    active: true,
+    view: 'login',
+    room: '',
+    pw: '',
+    showPw: false,
+    editRoom: false,
+    loginErr: '',
+    loginBusy: false,
+    forgotCode: '',
+    forgotNewPw: '',
+    forgotErr: '',
+    forgotBusy: false,
+    newRescueCode: '',
+    loadErr: '',
+    filter: 'unpaid',
+    stuIdx: 0,
+    partDraft: null,
+    doneInfo: null,
+    undoneNotice: false,
+    npDraft: null,
+    npErr: '',
+    reportImgUrl: '',
+    reportCopiedText: '',
+    fundDraft: null,
+    fundErr: '',
+    fundBusy: false,
+    fundEditDate: false,
+    gbSummary: null,
+    gbFilter: 'unpaid',
+    gbStuIdx: 0,
+    gbBusy: false,
+    gbCopied: false,
+    gbImgUrl: '',
+    gbImgName: '',
+    gbLoading: false,
+    gbErr: ''
+  };
+
+  function smPrefOn_() {
+    try { return localStorage.getItem(SM_KEY) !== '0'; } catch (e) { return true; }
+  }
+  function smSavePref_(on) {
+    try { localStorage.setItem(SM_KEY, on ? '1' : '0'); } catch (e) {}
+  }
+  SM.active = smPrefOn_();
+  try { SM.room = localStorage.getItem('fee-room') || ''; } catch (e) {}
+
+  function smIsOn_() { return !!SM.active; }
+
+  function smTodayIso_() {
+    var d = new Date();
+    return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+  }
+  function smIsoToSlash_(iso) { return String(iso || '').replace(/-/g, '/'); }
+  function smSlashToIso_(s) { return String(s || '').replace(/\//g, '-'); }
+
+  function smAddDaysIso_(iso, days) {
+    if (!iso) return '';
+    var d = new Date(iso + 'T12:00:00');
+    if (isNaN(d.getTime())) return '';
+    d.setDate(d.getDate() + days);
+    return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+  }
+  function smFourDates_(iso0) {
+    if (!iso0) return [];
+    var out = [];
+    for (var i = 0; i < 4; i++) out.push(smIsoToSlash_(smAddDaysIso_(iso0, 7 * i)));
+    return out;
+  }
+  function smWeekday_(iso) {
+    if (!iso) return '';
+    var d = new Date(iso + 'T12:00:00');
+    if (isNaN(d.getTime())) return '';
+    return ['日', '一', '二', '三', '四', '五', '六'][d.getDay()];
+  }
+  function smShortMD_(slashDate) {
+    var p = String(slashDate || '').split('/');
+    return p.length === 3 ? p[1] + '/' + p[2] : slashDate;
+  }
+
+  function smFriendlyErr_(e, ctx) {
+    var raw = String((e && (e.message || e.code)) || e || '');
+    if (raw.indexOf('找不到這個班級暗號') >= 0) {
+      return { title: '找不到這個班級暗號', body: '請確認班級暗號有沒有打錯字，可以點「換別的班級暗號」重打一次。' };
+    }
+    if (raw.indexOf('管理密碼不對') >= 0 || raw.indexOf('permission-denied') >= 0 || raw.indexOf('沒有權限') >= 0) {
+      return { title: '密碼不對喔', body: '請點「看我打的字」檢查有沒有打錯，再試一次，或點下方「忘記密碼了」用救援碼重設。' };
+    }
+    if (raw.indexOf('救援碼不對') >= 0) {
+      return { title: '救援碼不對喔', body: '請核對抄下來的救援碼，注意英文字母與數字不要看錯。' };
+    }
+    if (raw.indexOf('還沒有設定救援碼') >= 0) {
+      return { title: '這個班還沒有設救援碼', body: '目前沒有設定救援碼，請聯繫建立班級的協助人員幫忙處理。' };
+    }
+    if (raw.indexOf('offline') >= 0 || raw.indexOf('unavailable') >= 0 || raw.indexOf('network') >= 0 || raw.indexOf('Failed to fetch') >= 0) {
+      return { title: '目前網路連不上', body: '請確認手機網路或 Wi-Fi 有打開，等一下再按一次。' };
+    }
+    if (ctx === 'login') {
+      return { title: '登入沒有成功', body: '請檢查班級暗號、管理密碼和網路連線，再試一次。' };
+    }
+    if (ctx === 'save') {
+      return { title: '還沒存成功喔', body: '請確認手機有網路，等一下再按一次「存檔」。' };
+    }
+    return { title: '暫時無法完成', body: '請確認手機網路正常後，再試一次。' };
+  }
+
+  function smErrCard_(errObj) {
+    if (!errObj) return '';
+    return '<div class="sm-card sm-soft-red">' +
+      '<div style="font-weight:900;color:var(--sm-red);margin-bottom:4px">❗ ' + esc(errObj.title) + '</div>' +
+      '<div>' + esc(errObj.body) + '</div></div>';
+  }
+
+  function smLatestPeriod_() {
+    if (!S.data || !S.data.periods || !S.data.periods.length) return null;
+    var list = S.data.periods.slice().sort(function (a, b) { return b.no - a.no; });
+    for (var i = 0; i < list.length; i++) {
+      if (list[i].status !== '已結束') return list[i];
+    }
+    return list[0];
+  }
+
+  function smFlushIfDirty_() {
+    try { if (S.dirty && (S.cur !== null || S.dirtyCur != null)) flushSave(); } catch (e) {}
+  }
+
+  function smInjectBanner_(container) {
+    if (!container) return;
+    if (container.querySelector('.sm-back-banner')) return;
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'sm-back-banner';
+    btn.textContent = '✨ 切換回大字簡單版';
+    btn.onclick = function () { window.smEnter_(); };
+    container.insertBefore(btn, container.firstChild);
+  }
+
+  function smShow_() {
+    var sa = $('simpleApp'), app = $('app'), gate = $('feegate');
+    if (!sa) return;
+    document.body.classList.add('sm-on');
+    sa.hidden = false;
+    if (app) app.style.display = 'none';
+    if (gate) gate.style.display = 'none';
+    smRender_();
+  }
+
+  function smHide_() {
+    var sa = $('simpleApp'), app = $('app'), gate = $('feegate');
+    document.body.classList.remove('sm-on');
+    if (sa) sa.hidden = true;
+    if (FEE && FEE.key) {
+      if (app) app.style.display = '';
+      if (gate) gate.remove();
+    } else {
+      if (app) app.style.display = '';
+      if (gate) {
+        gate.style.display = 'flex';
+        smInjectBanner_(gate.firstChild);
+      }
+    }
+  }
+
+  window.smEnter_ = function () {
+    SM.active = true;
+    smSavePref_(true);
+    closeDialog();
+    if (!FEE || !FEE.key) {
+      SM.view = 'login';
+      smShow_();
+      return;
+    }
+    if (!S.data) {
+      SM.view = 'loading';
+      smShow_();
+      return;
+    }
+    smFlushIfDirty_();
+    gbUnwatch_();
+    SM.view = 'home';
+    smShow_();
+    smFetchGbSummary_();
+  };
+
+  window.smToFull_ = function (targetFn, persistPref) {
+    smFlushIfDirty_();
+    if (SM.view === 'gbRound' || SM.view === 'gbPayStu' || SM.view === 'gbImg') {
+      gbUnwatch_();
+    }
+    SM.active = false;
+    if (persistPref) smSavePref_(false);
+    smHide_();
+    if (typeof targetFn === 'function') {
+      targetFn();
+      smInjectBanner_($('view'));
+    } else if (FEE && FEE.key && S.data) {
+      if (SM.view === 'period' || SM.view === 'stuPay' || SM.view === 'stuPartial' || SM.view === 'payDone') {
+        if (S.cur != null) renderPeriod(); else renderHome();
+      } else if (SM.view === 'report' || SM.view === 'reportImg') {
+        if (S.cur != null) renderReport(); else renderHome();
+      } else if (SM.view === 'fund1' || SM.view === 'fund2' || SM.view === 'fund3' || SM.view === 'fund4') {
+        renderFund();
+      } else if (SM.view === 'gbRound' || SM.view === 'gbPayStu' || SM.view === 'gbImg') {
+        if (G.cur) renderGroupRound(G.cur); else renderGroupList();
+      } else {
+        renderHome();
+      }
+    }
+    window.scrollTo(0, 0);
+  };
+
+  window.smSwitchSmall_ = function () {
+    window.smToFull_(null, true);
+  };
+
+  function smTopbar_(leftText, isBrand) {
+    return '<div class="sm-topbar">' +
+      '<span class="' + (isBrand ? 'sm-brand-sub' : 'sm-step-tag') + '">' + leftText + '</span>' +
+      '<button type="button" class="sm-pill" onclick="smSwitchSmall_()">小字版 ›</button>' +
+      '</div>';
+  }
+
+  /* ── 團購摘要（首頁按鈕副標） ── */
+  function smFetchGbSummary_() {
+    if (!FEE || !FEE.key) return;
+    gbLoadRounds_().then(function (rs) {
+      if (!rs || !rs.length) {
+        SM.gbSummary = { empty: true };
+        if (smIsOn_() && SM.view === 'home') smRender_();
+        return;
+      }
+      var last = rs[rs.length - 1];
+      return gbRoundsCol_().doc(last.id).collection('orders').get().then(function (snap) {
+        var orders = snap.docs.map(function (d) { return d.data(); });
+        var t = gbCalc_(last, orders, gbPay_(last.id));
+        var unpaid = t.list.filter(function (p) { return p.due - p.paid > 0; }).length;
+        SM.gbSummary = { empty: false, id: last.id, name: last.name, unpaid: unpaid, cnt: t.cnt };
+        if (smIsOn_() && SM.view === 'home') smRender_();
+      });
+    }).catch(function () {});
+  }
+
+  function smClearToast_() {
+    var tEl = $('toast');
+    if (tEl) { tEl.classList.remove('show'); tEl.style.pointerEvents = 'none'; }
+  }
+
+  /* ── 頁面動作（掛到 window 供按鈕呼叫） ── */
+  window.smGo_ = function (v) {
+    if (SM.view === 'gbRound' || SM.view === 'gbPayStu' || SM.view === 'gbImg') {
+      if (v !== 'gbRound' && v !== 'gbPayStu' && v !== 'gbImg') gbUnwatch_();
+    }
+    if (v === 'home') smFlushIfDirty_();
+    if (v === 'fund2' || v === 'fund3' || v === 'fund4') SM.fundErr = '';
+    smClearToast_();
+    SM.view = v;
+    smRender_();
+    window.scrollTo(0, 0);
+    if (v === 'home') smFetchGbSummary_();
+  };
+
+  window.smEditRoomForgot_ = function () {
+    var cEl = $('smCode'), nEl = $('smNewPw');
+    if (cEl) SM.forgotCode = cEl.value;
+    if (nEl) SM.forgotNewPw = nEl.value;
+    SM.editRoom = true;
+    SM.forgotErr = '';
+    smRender_();
+  };
+
+  window.smEditRoom_ = function () {
+    var pwEl = $('smPw'); if (pwEl) SM.pw = pwEl.value;
+    SM.editRoom = true;
+    SM.loginErr = '';
+    smRender_();
+  };
+
+  window.smTogglePw_ = function (inputId, btnId) {
+    SM.showPw = !SM.showPw;
+    var inp = $(inputId), btn = $(btnId);
+    if (inp) inp.type = SM.showPw ? 'text' : 'password';
+    if (btn) btn.textContent = SM.showPw ? '🙈 把字藏起來' : '👁 看我打的字';
+  };
+
+  window.smDoLogin_ = function () {
+    if (SM.loginBusy) return;
+    var rEl = $('smRoom'), pEl = $('smPw');
+    var room = (rEl ? rEl.value : SM.room).trim();
+    var pw = pEl ? pEl.value : SM.pw;
+    SM.room = room; SM.pw = pw;
+    if (!room) {
+      SM.editRoom = true;
+      SM.loginErr = { title: '還沒填班級暗號喔', body: '請在上面輸入班級暗號，再按「進入收費表」。' };
+      smRender_(); return;
+    }
+    if (!pw) {
+      SM.loginErr = { title: '還沒打管理密碼喔', body: '請在上面的格子打管理密碼，再按「進入收費表」。' };
+      smRender_(); return;
+    }
+    SM.loginBusy = true; SM.loginErr = '';
+    smRender_();
+    feeLogin_(room, pw).then(function () {
+      try { localStorage.setItem('fee-room', room); } catch (e) {}
+      SM.loginBusy = false; SM.pw = ''; SM.editRoom = false; SM.loginErr = '';
+      var g = $('feegate'); if (g) g.remove();
+      bootData_();
+    }).catch(function (e) {
+      SM.loginBusy = false;
+      SM.loginErr = smFriendlyErr_(e, 'login');
+      smRender_();
+    });
+  };
+
+  window.smOpenForgot_ = function () {
+    var rEl = $('smRoom'); if (rEl) SM.room = rEl.value.trim();
+    SM.forgotErr = ''; SM.forgotBusy = false; SM.view = 'forgot';
+    smRender_(); window.scrollTo(0, 0);
+  };
+
+  window.smDoForgot_ = function () {
+    if (SM.forgotBusy) return;
+    var rEl = $('smFgRoom'), cEl = $('smCode'), nEl = $('smNewPw');
+    var room = (rEl ? rEl.value : SM.room).trim();
+    var code = (cEl ? cEl.value : SM.forgotCode).trim();
+    var npw = nEl ? nEl.value : SM.forgotNewPw;
+    SM.room = room; SM.forgotCode = code; SM.forgotNewPw = npw;
+    if (!room) {
+      SM.editRoom = true;
+      SM.forgotErr = { title: '請先填班級暗號', body: '上面要填班級暗號才能重設密碼喔。' };
+      smRender_(); return;
+    }
+    if (!code) {
+      SM.forgotErr = { title: '請輸入救援碼', body: '請把之前抄下來的救援碼填在上面的格子裡。' };
+      smRender_(); return;
+    }
+    if (npw.length < 6) {
+      SM.forgotErr = { title: '新密碼太短了', body: '新密碼至少要 6 個字（英文或數字都可以）。' };
+      smRender_(); return;
+    }
+    SM.forgotBusy = true; SM.forgotErr = '';
+    smRender_();
+    feeRescueReset_(room, code, npw).then(function (nc) {
+      try { localStorage.setItem('fee-room', room); } catch (e) {}
+      SM.forgotBusy = false; SM.forgotCode = ''; SM.forgotNewPw = ''; SM.forgotErr = ''; SM.editRoom = false;
+      SM.newRescueCode = nc || '';
+      var g = $('feegate'); if (g) g.remove();
+      bootData_();
+    }).catch(function (e) {
+      SM.forgotBusy = false;
+      SM.forgotErr = smFriendlyErr_(e, 'forgot');
+      smRender_();
+    });
+  };
+
+  window.smSwitchCls_ = function (cls) {
+    if (cls === S.cls || !S.all || !S.all[cls]) return;
+    smFlushIfDirty_();
+    S.cls = cls;
+    S.data = S.all[cls];
+    S.cur = null;
+    smRender_();
+    toast('已切換到' + cls);
+  };
+
+  window.smOpenPeriod_ = function (no) {
+    S.cur = no;
+    SM.filter = 'unpaid';
+    SM.undoneNotice = false;
+    SM.view = 'period';
+    smRender_(); window.scrollTo(0, 0);
+  };
+
+  window.smSetFilter_ = function (f) {
+    SM.filter = f;
+    smRender_();
+  };
+
+  window.smOpenStu_ = function (idx) {
+    SM.stuIdx = idx;
+    SM.undoneNotice = false;
+    SM.view = 'stuPay';
+    smRender_(); window.scrollTo(0, 0);
+  };
+
+  window.smUnlockStu_ = function (idx) {
+    var r = rowsOf(S.cur)[idx]; if (!r) return;
+    S.payUnlock[lockKey_(r)] = true;
+    toast('🔓 已解鎖，可以修改');
+    smRender_();
+  };
+
+  window.smPayAll_ = function (idx) {
+    var r = rowsOf(S.cur)[idx]; if (!r) return;
+    recalcRow(r);
+    if (r.total === 0) { toast(r.name + ' 這期金額是 $0'); return; }
+    if (payState(r) === 'full' && !S.payUnlock[lockKey_(r)]) { toast('🔒 請先點解鎖再修改'); return; }
+    var willBeFull = payState(r) !== 'full';
+    togglePayAll(idx);
+    var tEl = $('toast'); if (tEl) { tEl.classList.remove('show'); tEl.style.pointerEvents = 'none'; }
+    SM.doneInfo = {
+      name: r.name,
+      idx: idx,
+      mode: willBeFull ? 'full' : 'none',
+      amount: r.total,
+      paidAmt: paidAmount(r),
+      remain: Math.max(0, r.total - paidAmount(r)),
+      locked: willBeFull
+    };
+    SM.view = 'payDone';
+    smRender_(); window.scrollTo(0, 0);
+  };
+
+  window.smOpenPartial_ = function (idx) {
+    var r = rowsOf(S.cur)[idx]; if (!r) return;
+    recalcRow(r);
+    SM.stuIdx = idx;
+    SM.partDraft = {
+      paidFee: !!r.paidFee,
+      paidClass: !!r.paidClass,
+      paidMat: !!r.paidMat
+    };
+    SM.view = 'stuPartial';
+    smRender_(); window.scrollTo(0, 0);
+  };
+
+  window.smTogglePartKey_ = function (k) {
+    if (!SM.partDraft) return;
+    SM.partDraft[k] = !SM.partDraft[k];
+    smRender_();
+  };
+
+  window.smSavePartial_ = function () {
+    var idx = SM.stuIdx, r = rowsOf(S.cur)[idx];
+    if (!r || !SM.partDraft) return;
+    recalcRow(r);
+    pushUndo(idx);
+    r.paidFee = Number(r.fee) > 0 ? !!SM.partDraft.paidFee : false;
+    r.paidClass = Number(r.classFee) > 0 ? !!SM.partDraft.paidClass : false;
+    r.paidMat = r.matSubtotal > 0 ? !!SM.partDraft.paidMat : false;
+    var st = payState(r);
+    if (st === 'full') delete S.payUnlock[lockKey_(r)];
+    markDirty();
+    SM.doneInfo = {
+      name: r.name,
+      idx: idx,
+      mode: st,
+      amount: r.total,
+      paidAmt: paidAmount(r),
+      remain: Math.max(0, r.total - paidAmount(r)),
+      locked: st === 'full'
+    };
+    SM.view = 'payDone';
+    smRender_(); window.scrollTo(0, 0);
+  };
+
+  window.smUndoLast_ = function () {
+    if (!UNDO || UNDO.no !== S.cur) {
+      toast('已經沒有可以改回的紀錄');
+      return;
+    }
+    var idx = UNDO.idx;
+    SM.stuIdx = idx;
+    SM.undoneNotice = true;
+    SM.view = 'stuPay';
+    doUndo();
+    smRender_(); window.scrollTo(0, 0);
+  };
+
+  window.smJumpStuCard_ = function (idx) {
+    var no = S.cur;
+    window.smToFull_(function () {
+      S.cur = no;
+      renderPeriod();
+      openStuCard(idx);
+    }, false);
+  };
+
+  /* ── 開新的一期 ── */
+  window.smStartNewPeriod_ = function () {
+    var maxNo = 0, lastDateIso = '';
+    (S.data.periods || []).forEach(function (p) {
+      if (p.no > maxNo) {
+        maxNo = p.no;
+        if (p.dates && p.dates.length) lastDateIso = smSlashToIso_(p.dates[p.dates.length - 1]);
+      }
+    });
+    var defDate = lastDateIso ? smAddDaysIso_(lastDateIso, 7) : smTodayIso_();
+    SM.npDraft = { no: maxNo + 1, date0: defDate, copy: true };
+    SM.npErr = '';
+    SM.view = 'newPeriod1';
+    smRender_(); window.scrollTo(0, 0);
+  };
+
+  window.smNpStep_ = function (delta) {
+    if (!SM.npDraft) return;
+    SM.npDraft.no = Math.max(1, (Number(SM.npDraft.no) || 1) + delta);
+    SM.npErr = '';
+    smRender_();
+  };
+
+  window.smNpDateChg_ = function (val) {
+    if (!SM.npDraft) return;
+    SM.npDraft.date0 = val;
+    SM.npErr = '';
+    smRender_();
+  };
+
+  window.smNpToggleCopy_ = function () {
+    if (!SM.npDraft) return;
+    SM.npDraft.copy = !SM.npDraft.copy;
+    smRender_();
+  };
+
+  window.smNpNext_ = function () {
+    var d = SM.npDraft; if (!d) return;
+    if (!d.no || d.no < 1) {
+      SM.npErr = { title: '期數不對喔', body: '期數至少要從第 1 期開始。' };
+      smRender_(); return;
+    }
+    if (findPeriod(d.no)) {
+      SM.npErr = { title: '第 ' + d.no + ' 期已經有了', body: '請點「＋」換一個還沒有開過的期數。' };
+      smRender_(); return;
+    }
+    if (!d.date0) {
+      SM.npErr = { title: '還沒選上課日期喔', body: '請點上面格子選第 1 次上課的日期。' };
+      smRender_(); return;
+    }
+    SM.npErr = '';
+    SM.view = 'newPeriod2';
+    smRender_(); window.scrollTo(0, 0);
+  };
+
+  window.smNpConfirm_ = function () {
+    var d = SM.npDraft; if (!d) return;
+    if (findPeriod(d.no)) {
+      SM.npErr = { title: '第 ' + d.no + ' 期已經有了', body: '請回上一步換一個期數。' };
+      SM.view = 'newPeriod1'; smRender_(); return;
+    }
+    var dates = smFourDates_(d.date0);
+    if (!dates.length) {
+      SM.npErr = { title: '日期格式不對', body: '請回上一步重新選第 1 次上課日。' };
+      SM.view = 'newPeriod1'; smRender_(); return;
+    }
+    var p = { no: d.no, dates: dates, status: '進行中', posts: [] };
+    S.data.periods.push(p);
+    var rows = [];
+    if (d.copy) {
+      S.data.roster.forEach(function (r) { if (r.active) rows.push(newRow(r.name)); });
+    }
+    S.data.records[String(d.no)] = rows;
+    S.cur = d.no;
+    markDirty();
+    flushSave();
+    SM.filter = 'unpaid';
+    SM.view = 'period';
+    smRender_(); window.scrollTo(0, 0);
+    toast('第 ' + d.no + ' 期開好了 ✓');
+  };
+
+  /* ── 帳單傳 LINE ── */
+  window.smOpenReport_ = function (no) {
+    S.cur = no;
+    SM.reportImgUrl = '';
+    SM.reportCopiedText = '';
+    SM.view = 'report';
+    smRender_(); window.scrollTo(0, 0);
+  };
+
+  window.smToggleShowPay_ = function () {
+    S.showPay = !S.showPay;
+    smRender_();
+  };
+
+  window.smMakeReportImg_ = function () {
+    var go = function () {
+      try {
+        smClearToast_();
+        SM.reportImgUrl = drawReportJpg();
+        SM.view = 'reportImg';
+        smRender_(); window.scrollTo(0, 0);
+      } catch (e) {
+        toast('圖片暫時做不出來，請再試一次');
+      }
+    };
+    if (document.fonts && document.fonts.ready && document.fonts.ready.then) document.fonts.ready.then(go);
+    else go();
+  };
+
+  window.smCopyPeriodRemind_ = function () {
+    var p = findPeriod(S.cur); if (!p) return;
+    var rows = rowsOf(p.no);
+    rows.forEach(recalcRow);
+    var s = summary(p.no);
+    var unpaid = rows.filter(function (r) { return r.total > 0 && payState(r) !== 'full'; });
+    var lines = ['【' + S.cls + ' 第' + p.no + '期 收費通知】'];
+    if (p.dates && p.dates.length) lines.push('上課日期：' + rocDates(p.dates));
+    lines.push('已收 ' + money(s.sumPaid) + ' / 應收 ' + money(s.sumDue) + '（已全繳 ' + s.paidCnt + '/' + s.due + ' 人）');
+    if (!unpaid.length) {
+      lines.push('這期大家都繳齊了，謝謝大家 🙏');
+    } else {
+      lines.push('');
+      lines.push('還沒繳清的同學：');
+      unpaid.forEach(function (r) {
+        var left = Math.max(0, r.total - paidAmount(r));
+        var st = payState(r);
+        if (st === 'part') {
+          var miss = [];
+          if (Number(r.fee) > 0 && !r.paidFee) miss.push('學費');
+          if (Number(r.classFee) > 0 && !r.paidClass) miss.push('班費');
+          if (r.matSubtotal > 0 && !r.paidMat) miss.push('材料');
+          lines.push('・' + r.name + ' 還差 ' + money(left) + '（缺' + miss.join('、') + '）');
+        } else {
+          lines.push('・' + r.name + ' ' + money(left));
+        }
+      });
+      lines.push('');
+      lines.push('麻煩上課時再交給我，謝謝大家！');
+    }
+    var txt = lines.join('\n');
+    SM.reportCopiedText = txt;
+    gbCopy_(txt, '催繳文字已複製，直接去 LINE 貼上');
+    smRender_();
+  };
+
+  /* ── 班費記一筆 ── */
+  window.smStartFund_ = function () {
+    SM.fundDraft = { type: '支出', amount: '', item: '', date: smIsoToSlash_(smTodayIso_()) };
+    SM.fundErr = ''; SM.fundBusy = false; SM.fundEditDate = false;
+    SM.view = 'fund1';
+    smRender_(); window.scrollTo(0, 0);
+  };
+
+  window.smFundType_ = function (t) {
+    if (!SM.fundDraft) return;
+    SM.fundDraft.type = t;
+    smRender_();
+  };
+
+  window.smFundPickAmt_ = function (n) {
+    if (!SM.fundDraft) return;
+    SM.fundDraft.amount = String(n);
+    SM.fundErr = '';
+    smRender_();
+  };
+
+  window.smFundNext2_ = function () {
+    var el = $('smFundAmt');
+    var v = el ? el.value : (SM.fundDraft && SM.fundDraft.amount);
+    var n = Number(v) || 0;
+    SM.fundDraft.amount = v;
+    if (n <= 0) {
+      SM.fundErr = { title: '金額還沒填喔', body: '請點下面的常用金額，或直接輸入大於 0 的數字。' };
+      smRender_(); return;
+    }
+    SM.fundDraft.amount = String(Math.round(n));
+    SM.fundErr = '';
+    SM.view = 'fund3';
+    smRender_(); window.scrollTo(0, 0);
+  };
+
+  window.smFundPickItem_ = function (txt) {
+    if (!SM.fundDraft) return;
+    SM.fundDraft.item = txt;
+    SM.fundErr = '';
+    smRender_();
+  };
+
+  window.smFundToggleDate_ = function () {
+    var el = $('smFundItem'); if (el && SM.fundDraft) SM.fundDraft.item = el.value;
+    SM.fundEditDate = !SM.fundEditDate;
+    smRender_();
+  };
+
+  window.smFundDateChg_ = function (iso) {
+    if (SM.fundDraft && iso) SM.fundDraft.date = smIsoToSlash_(iso);
+    smRender_();
+  };
+
+  window.smFundNext3_ = function () {
+    var el = $('smFundItem');
+    var txt = String(el ? el.value : (SM.fundDraft && SM.fundDraft.item) || '').trim();
+    SM.fundDraft.item = txt;
+    if (!txt) {
+      SM.fundErr = { title: '還沒寫說明喔', body: '請寫一下這筆錢的用途，或直接點下面常用按鈕。' };
+      smRender_(); return;
+    }
+    SM.fundErr = '';
+    SM.view = 'fund4';
+    smRender_(); window.scrollTo(0, 0);
+  };
+
+  window.smFundSave_ = function () {
+    if (SM.fundBusy || !SM.fundDraft) return;
+    var d = SM.fundDraft;
+    var amt = Number(d.amount) || 0;
+    if (amt <= 0 || !d.item) return;
+    SM.fundBusy = true; SM.fundErr = '';
+    smRender_();
+    if (!S.data.fund) S.data.fund = [];
+    var entry = { date: d.date || smIsoToSlash_(smTodayIso_()), item: d.item, type: d.type === '收入' ? '收入' : '支出', amount: amt };
+    S.data.fund.push(entry);
+    api('apiSaveFund', { cls: S.cls, list: S.data.fund }).then(function () {
+      SM.fundBusy = false;
+      SM.view = 'home';
+      smRender_(); window.scrollTo(0, 0);
+      toast('記好了！班費已存檔 ✓');
+    }).catch(function (e) {
+      S.data.fund.pop();
+      SM.fundBusy = false;
+      SM.fundErr = smFriendlyErr_(e, 'save');
+      smRender_();
+    });
+  };
+
+  /* ── 團購收款 ── */
+  window.smOpenGroup_ = function (roundId) {
+    smFlushIfDirty_();
+    gbUnwatch_();
+    smClearToast_();
+    SM.gbLoading = true; SM.gbErr = ''; SM.gbCopied = false; SM.gbFilter = 'unpaid';
+    SM.view = 'gbRound';
+    smRender_(); window.scrollTo(0, 0);
+    gbLoadRounds_().then(function (rs) {
+      SM.gbLoading = false;
+      if (!rs || !rs.length) {
+        G.cur = null; G.orders = [];
+        smRender_(); return;
+      }
+      var target = (roundId && rs.some(function (x) { return x.id === roundId; })) ? roundId : rs[rs.length - 1].id;
+      G.cur = target;
+      G.unsub = gbRoundsCol_().doc(target).collection('orders').onSnapshot(function (snap) {
+        G.orders = snap.docs.map(function (d) { var o = d.data(); o._id = d.id; return o; });
+        var r = gbRound_();
+        if (r) window.G_LIST = gbCalc_(r, G.orders, gbPay_(r.id)).list;
+        if (smIsOn_() && (SM.view === 'gbRound' || SM.view === 'gbPayStu')) {
+          var a = document.activeElement;
+          if (a && a.tagName === 'INPUT' && $('simpleApp').contains(a)) return;
+          smRender_();
+        }
+      }, function () {
+        SM.gbErr = { title: '團購資料連線中斷', body: '請確認網路正常後，點「回上一步」再進來一次。' };
+        if (smIsOn_() && SM.view === 'gbRound') smRender_();
+      });
+    }).catch(function (e) {
+      SM.gbLoading = false;
+      SM.gbErr = smFriendlyErr_(e, 'load');
+      smRender_();
+    });
+  };
+
+  window.smGbSwitchRound_ = function (rid) {
+    if (!rid || rid === G.cur) return;
+    window.smOpenGroup_(rid);
+  };
+
+  window.smGbSetFilter_ = function (f) {
+    SM.gbFilter = f;
+    smRender_();
+  };
+
+  window.smGbOpenStu_ = function (idx) {
+    SM.gbStuIdx = idx;
+    SM.gbErr = '';
+    SM.view = 'gbPayStu';
+    smRender_(); window.scrollTo(0, 0);
+  };
+
+  window.smGbPayFull_ = function (idx) {
+    if (SM.gbBusy) return;
+    var r = gbRound_(); if (!r) return;
+    var t = gbCalc_(r, G.orders, gbPay_(r.id));
+    window.G_LIST = t.list;
+    var p = t.list[idx]; if (!p) return;
+    var isFull = p.due > 0 && p.paid >= p.due;
+    var newVal = isFull ? 0 : p.due;
+    SM.gbBusy = true; smRender_();
+    gbSetPaid(idx, newVal);
+    Promise.resolve(window.GB_Q).then(function () {
+      SM.gbBusy = false;
+      SM.view = 'gbRound';
+      smRender_(); window.scrollTo(0, 0);
+      toast(isFull ? (p.name + ' 已改回未收') : ('記好了！' + p.name + ' 已全收 ✓'));
+    }).catch(function (e) {
+      SM.gbBusy = false;
+      SM.gbErr = smFriendlyErr_(e, 'save');
+      smRender_();
+    });
+  };
+
+  window.smGbPayPart_ = function (idx) {
+    if (SM.gbBusy) return;
+    var el = $('smGbPartAmt');
+    var v = Math.max(0, Math.round(Number(el ? el.value : 0) || 0));
+    var r = gbRound_(); if (!r) return;
+    var t = gbCalc_(r, G.orders, gbPay_(r.id));
+    window.G_LIST = t.list;
+    var p = t.list[idx]; if (!p) return;
+    SM.gbBusy = true; smRender_();
+    gbSetPaid(idx, v);
+    Promise.resolve(window.GB_Q).then(function () {
+      SM.gbBusy = false;
+      SM.view = 'gbRound';
+      smRender_(); window.scrollTo(0, 0);
+      toast('已記下 ' + p.name + ' 實收 ' + money(v) + ' ✓');
+    }).catch(function (e) {
+      SM.gbBusy = false;
+      SM.gbErr = smFriendlyErr_(e, 'save');
+      smRender_();
+    });
+  };
+
+  window.smGbRemind_ = function () {
+    var r = gbRound_(); if (!r) return;
+    gbCopyRemind();
+    SM.gbCopied = true;
+    smRender_();
+  };
+
+  window.smGbMakeImg_ = function () {
+    var r = gbRound_(); if (!r) return;
+    try {
+      smClearToast_();
+      var cv = gbDrawImage_();
+      SM.gbImgUrl = cv.toDataURL('image/png');
+      SM.gbImgName = (r.name || '團購') + '_訂購及繳費.png';
+      SM.view = 'gbImg';
+      smRender_(); window.scrollTo(0, 0);
+    } catch (e) {
+      toast('圖片暫時做不出來，請再試一次');
+    }
+  };
+
+  /* ── 其他功能跳轉 ── */
+  window.smOtherJump_ = function (kind) {
+    if (kind === 'periods') window.smToFull_(function () { renderHome(); }, false);
+    else if (kind === 'fundReport') window.smToFull_(function () { renderFundReport(); }, false);
+    else if (kind === 'roster') window.smToFull_(function () { renderRoster(); }, false);
+    else if (kind === 'materials') window.smToFull_(function () { renderMaterials(); }, false);
+    else if (kind === 'pw') window.smToFull_(function () { renderHome(); openPwDialog(); }, false);
+    else if (kind === 'rescue') window.smToFull_(function () { renderHome(); openRescueDialog(); }, false);
+    else if (kind === 'gbAdmin') {
+      var rid = G.cur;
+      window.smToFull_(function () { if (rid) renderGroupRound(rid); else renderGroupList(); }, false);
+    }
+  };
+
+  window.smToggleDark_ = function () {
+    toggleDark();
+    smRender_();
+  };
+
+  window.smFinishRescueCode_ = function () {
+    SM.newRescueCode = '';
+    SM.view = 'home';
+    smRender_(); window.scrollTo(0, 0);
+    smFetchGbSummary_();
+  };
+
+  /* ═══════════════ 各頁渲染 ═══════════════ */
+  function smRender_() {
+    var root = $('simpleApp');
+    if (!root || !smIsOn_()) return;
+    var v = SM.view;
+    var h = '';
+
+    if (v === 'loading') {
+      h += smTopbar_('🎨 班長收費表', true);
+      if (SM.loadErr) {
+        h += smErrCard_(SM.loadErr);
+        h += '<button type="button" class="sm-btn sm-btn-main" onclick="bootData_()">🔄 重新載入</button>';
+      } else {
+        h += '<div class="sm-card" style="text-align:center;padding:36px 16px"><div style="font-size:48px">🎨</div><div style="font-weight:700;margin-top:8px">資料載入中，請稍候…</div></div>';
+      }
+      root.innerHTML = h;
+      return;
+    }
+
+    if (v === 'rescueSaved') {
+      h += smTopbar_('🆘 新的救援碼', false);
+      h += '<h2 class="sm-title">密碼已經重設好了！</h2>';
+      h += '<div class="sm-card sm-soft-red"><div style="font-weight:900;color:var(--sm-red)">請現在就抄下來或拍照！</div><div>舊的救援碼已作廢，下面這組新的只會顯示這一次。</div></div>';
+      h += '<div class="sm-card" style="text-align:center;font-size:22px;font-weight:900;letter-spacing:1px;border:2px dashed var(--sm-ochre);word-break:keep-all;overflow-wrap:break-word">' + esc(SM.newRescueCode) + '</div>';
+      h += '<button type="button" class="sm-btn sm-btn-sec" onclick="gbCopy_(' + jsq(SM.newRescueCode) + ',\'救援碼已複製\')">📋 複製新救援碼</button>';
+      h += '<button type="button" class="sm-btn sm-btn-main" onclick="smFinishRescueCode_()">✅ 我抄好了，進首頁</button>';
+      root.innerHTML = h;
+      return;
+    }
+
+    if (v === 'login') {
+      h += smTopbar_('油畫班收費表', true);
+      h += '<h2 class="sm-title">班長你好<br>請打管理密碼</h2>';
+      h += smErrCard_(SM.loginErr);
+      if (SM.room && !SM.editRoom) {
+        h += '<div class="sm-card sm-soft-vir" style="padding:12px 14px">' +
+          '<div>目前班級：<b>' + esc(SM.room) + '</b></div>' +
+          '<button type="button" class="sm-inline-link" onclick="smEditRoom_()">換別的班級暗號 ›</button>' +
+          '</div>';
+      } else {
+        h += '<input id="smRoom" class="sm-input" type="text" placeholder="請打班級暗號" value="' + esc(SM.room) + '" autocomplete="username">';
+      }
+      h += '<input id="smPw" class="sm-input" data-eye="1" type="' + (SM.showPw ? 'text' : 'password') + '" placeholder="請打管理密碼" value="' + esc(SM.pw) + '" autocomplete="current-password">';
+      h += '<button type="button" id="smPwEye" class="sm-btn sm-btn-soft" onclick="smTogglePw_(\'smPw\',\'smPwEye\')">' + (SM.showPw ? '🙈 把字藏起來' : '👁 看我打的字') + '</button>';
+      h += '<button type="button" id="smLoginBtn" class="sm-btn sm-btn-main" onclick="smDoLogin_()"' + (SM.loginBusy ? ' disabled' : '') + '>' + (SM.loginBusy ? '登入中，請稍候…' : '進入收費表') + '</button>';
+      h += '<button type="button" class="sm-link-btn" onclick="smOpenForgot_()">忘記密碼了？點這裡重設</button>';
+      h += '<a class="sm-btn sm-btn-soft" style="margin-top:auto;font-size:22px" href="../help/?v=fee" target="_blank" rel="noopener">▶ 看 2 分半教學影片</a>';
+      root.innerHTML = h;
+      var pwEl = $('smPw');
+      if (pwEl) pwEl.onkeydown = function (e) { if (e.key === 'Enter') smDoLogin_(); };
+      return;
+    }
+
+    if (v === 'forgot') {
+      h += smTopbar_('忘記密碼重設', false);
+      h += smErrCard_(SM.forgotErr);
+      h += '<h2 class="sm-title">用救援碼重設密碼</h2>';
+      h += '<div class="sm-sub">重設後，以前的帳都不會不見。</div>';
+      if (SM.room && !SM.editRoom) {
+        h += '<div class="sm-card sm-soft-vir" style="padding:12px 14px">' +
+          '<div>目前班級：<b>' + esc(SM.room) + '</b></div>' +
+          '<button type="button" class="sm-inline-link" onclick="smEditRoomForgot_()">換別的班級暗號 ›</button>' +
+          '</div>';
+      } else {
+        h += '<input id="smFgRoom" class="sm-input" type="text" placeholder="請打班級暗號" value="' + esc(SM.room) + '">';
+      }
+      h += '<input id="smCode" class="sm-input" type="text" autocapitalize="characters" placeholder="救援碼（XXXX-XXXX…）" value="' + esc(SM.forgotCode) + '">';
+      h += '<input id="smNewPw" class="sm-input" data-eye="1" type="' + (SM.showPw ? 'text' : 'password') + '" placeholder="設新密碼（至少6字）" value="' + esc(SM.forgotNewPw) + '" autocomplete="new-password">';
+      h += '<button type="button" id="smFgEye" class="sm-btn sm-btn-soft" onclick="smTogglePw_(\'smNewPw\',\'smFgEye\')">' + (SM.showPw ? '🙈 把字藏起來' : '👁 看我打的字') + '</button>';
+      h += '<button type="button" id="smFgBtn" class="sm-btn sm-btn-main" onclick="smDoForgot_()"' + (SM.forgotBusy ? ' disabled' : '') + '>' + (SM.forgotBusy ? '重設中，請稍候…' : '重設密碼並進入') + '</button>';
+      h += '<button type="button" class="sm-btn-back" onclick="smGo_(\'login\')">‹ 回上一步</button>';
+      root.innerHTML = h;
+      return;
+    }
+
+    if (!S.data) {
+      SM.view = 'loading'; smRender_(); return;
+    }
+
+    /* ── 格 ③ 首頁 ── */
+    if (v === 'home') {
+      var curP = smLatestPeriod_();
+      var ps = curP ? summary(curP.no) : null;
+      var unpaidCnt = ps ? Math.max(0, ps.due - ps.paidCnt) : 0;
+      var fs = fundStats();
+      h += smTopbar_('🎨 班長收費表', true);
+      h += '<div class="sm-cls-tabs">' + CLS_LIST.map(function (c) {
+        return '<button type="button" class="sm-cls-tab' + (c === S.cls ? ' on' : '') + '" onclick="smSwitchCls_(\'' + c + '\')">' + esc(c) + '</button>';
+      }).join('') + '</div>';
+      if (curP) {
+        var statusHtml = curP.status === '已結束'
+          ? '<b>第 ' + curP.no + ' 期（已結束）</b>・全繳 ' + ps.paidCnt + ' / ' + ps.due + ' 人'
+          : (unpaidCnt > 0
+            ? '<b>第 ' + curP.no + ' 期進行中</b>・還有 <b style="color:var(--sm-red)">' + unpaidCnt + ' 人</b> 還沒繳'
+            : (ps.due > 0 ? '<b>第 ' + curP.no + ' 期進行中</b>・🎉 大家都繳齊了！' : '<b>第 ' + curP.no + ' 期進行中</b>・目前還沒有學員'));
+        h += '<div class="sm-card sm-soft-vir" style="padding:12px 14px">' + statusHtml + '</div>';
+      } else {
+        h += '<div class="sm-card sm-soft-ochre" style="padding:12px 14px">目前還沒有開期，點下面「＋ 開新一期」開始！</div>';
+      }
+      if (curP) {
+        h += '<button type="button" class="sm-btn sm-btn-main" onclick="smOpenPeriod_(' + curP.no + ')">' +
+          '<span>💰 這期誰繳了錢</span>' +
+          '<span class="sm-btn-sub">第 ' + curP.no + ' 期・已收 ' + ps.paidCnt + ' / ' + ps.due + ' 人</span>' +
+          '</button>';
+        h += '<button type="button" class="sm-btn sm-btn-sec" onclick="smOpenReport_(' + curP.no + ')">📤 帳單傳到 LINE</button>';
+      } else {
+        h += '<button type="button" class="sm-btn sm-btn-main" onclick="smStartNewPeriod_()">' +
+          '<span>💰 這期誰繳了錢</span>' +
+          '<span class="sm-btn-sub">還沒開期，點此開第 1 期</span>' +
+          '</button>';
+        h += '<button type="button" class="sm-btn sm-btn-sec" onclick="toast(\'還沒開期，先開新一期喔\')">📤 帳單傳到 LINE</button>';
+      }
+      h += '<button type="button" class="sm-btn sm-btn-sec" onclick="smStartFund_()">' +
+        '<span>📒 班費記一筆</span>' +
+        '<span class="sm-btn-sub">目前班費剩 ' + money(fs.balance) + '</span>' +
+        '</button>';
+      var gbSub = '點這裡查看團購收款';
+      if (SM.gbSummary) {
+        if (SM.gbSummary.empty) gbSub = '目前還沒有團購';
+        else gbSub = esc(SM.gbSummary.name) + '・' + (SM.gbSummary.unpaid > 0 ? SM.gbSummary.unpaid + ' 人未收' : '已全收齊');
+      }
+      h += '<button type="button" class="sm-btn sm-btn-ochre" onclick="smOpenGroup_()">' +
+        '<span>🛒 團購收款</span>' +
+        '<span class="sm-btn-sub">' + gbSub + '</span>' +
+        '</button>';
+      h += '<div class="sm-quick-grid">' +
+        '<button type="button" class="sm-quick-chip" onclick="smStartNewPeriod_()">＋ 開新一期</button>' +
+        '<button type="button" class="sm-quick-chip" onclick="smGo_(\'other\')">⚙️ 其他功能</button>' +
+        '</div>';
+      root.innerHTML = h;
+      return;
+    }
+
+    /* ── 格 ⑤ 這期誰繳了錢（名單） ── */
+    if (v === 'period') {
+      var p = findPeriod(S.cur);
+      if (!p) { SM.view = 'home'; smRender_(); return; }
+      var rows = rowsOf(p.no);
+      rows.forEach(recalcRow);
+      var s = summary(p.no);
+      var pct = s.sumDue > 0 ? Math.min(100, Math.round(s.sumPaid / s.sumDue * 100)) : 0;
+      var items = rows.map(function (r, i) { return { r: r, i: i, st: payState(r) }; });
+      var unpaidItems = items.filter(function (x) { return x.r.total > 0 && x.st !== 'full'; });
+      var shown = SM.filter === 'all' ? items : unpaidItems;
+
+      h += smTopbar_(esc(S.cls) + '・第 ' + p.no + ' 期', false);
+      if (p.status === '已結束') {
+        h += '<div class="sm-card sm-soft-ochre">🔒 這一期已經結束鎖定，只能看不能改。</div>';
+      }
+      h += '<div class="sm-card" style="padding:12px 14px">' +
+        '<div class="sm-prog-head"><span>已收 ' + s.paidCnt + '/' + s.due + ' 人</span><span>' + money(s.sumPaid) + ' / ' + money(s.sumDue) + '</span></div>' +
+        '<div class="sm-prog-bar"><i style="width:' + pct + '%"></i></div></div>';
+      h += '<div class="sm-seg">' +
+        '<button type="button" class="sm-seg-btn' + (SM.filter !== 'all' ? ' on' : '') + '" onclick="smSetFilter_(\'unpaid\')">還沒繳 (' + unpaidItems.length + ')</button>' +
+        '<button type="button" class="sm-seg-btn' + (SM.filter === 'all' ? ' on' : '') + '" onclick="smSetFilter_(\'all\')">全部 (' + items.length + ')</button>' +
+        '</div>';
+      if (!items.length) {
+        h += '<div class="sm-card" style="text-align:center">這一期還沒有學員名單。<br><button type="button" class="sm-btn sm-btn-sec" style="margin-top:10px" onclick="smSwitchSmall_()">去小字版加入學員</button></div>';
+      } else if (!shown.length) {
+        h += '<div class="sm-card sm-soft-vir" style="text-align:center">' +
+          '<div style="font-size:26px;font-weight:900;color:var(--sm-vir-deep)">🎉 大家都繳齊了！</div>' +
+          '<div style="margin-top:6px">這一期已經沒有還沒繳的同學。</div></div>';
+        h += '<button type="button" class="sm-btn sm-btn-sec" onclick="smSetFilter_(\'all\')">看全班名單 (' + items.length + ')</button>';
+      } else {
+        shown.forEach(function (x) {
+          var r = x.r, st = x.st;
+          var clsCard = st === 'part' ? ' sm-part' : (st === 'full' ? ' sm-paid' : '');
+          var tagHtml = '', amtHtml = '';
+          if (st === 'full') {
+            tagHtml = '<span class="sm-stu-tag paid">✓ 已全繳</span>';
+            amtHtml = money(r.total) + ' ›';
+          } else if (st === 'part') {
+            var miss = [];
+            if (Number(r.fee) > 0 && !r.paidFee) miss.push('學費');
+            if (Number(r.classFee) > 0 && !r.paidClass) miss.push('班費');
+            if (r.matSubtotal > 0 && !r.paidMat) miss.push('材料');
+            tagHtml = '<span class="sm-stu-tag part">缺' + esc(miss.join('、')) + '（部分繳）</span>';
+            amtHtml = '差 ' + money(Math.max(0, r.total - paidAmount(r))) + ' ›';
+          } else if (st === 'na') {
+            tagHtml = '<span class="sm-stu-tag muted">' + esc(r.status) + '（不用繳）</span>';
+            amtHtml = '$0 ›';
+          } else {
+            tagHtml = '<span class="sm-stu-tag unpaid">還沒繳' + (r.status !== '上課' ? '（' + esc(r.status) + '）' : '') + '</span>';
+            amtHtml = money(r.total) + ' ›';
+          }
+          h += '<button type="button" class="sm-stu-item' + clsCard + '" onclick="smOpenStu_(' + x.i + ')">' +
+            '<div class="sm-stu-left"><span class="sm-stu-name">' + esc(r.name) + '</span>' + tagHtml + '</div>' +
+            '<span class="sm-stu-amt">' + amtHtml + '</span></button>';
+        });
+      }
+      h += '<button type="button" class="sm-btn-back" onclick="smGo_(\'home\')">‹ 回上一步</button>';
+      root.innerHTML = h;
+      return;
+    }
+
+    /* ── 格 ⑥ 點一個人（收款頁） ── */
+    if (v === 'stuPay') {
+      var p = findPeriod(S.cur);
+      var rows = p ? rowsOf(p.no) : [];
+      var r = rows[SM.stuIdx];
+      if (!p || !r) { SM.view = 'period'; smRender_(); return; }
+      recalcRow(r);
+      var st = payState(r);
+      var lockedPeriod = p.status === '已結束';
+      var lk = (st === 'full' && !S.payUnlock[lockKey_(r)]);
+      var re = rosterOf(r.name);
+      var rateTxt = re ? re.rate : '一般';
+
+      h += smTopbar_('第 ' + p.no + ' 期收款', false);
+      if (SM.undoneNotice) {
+        h += '<div class="sm-card sm-soft-vir" style="font-weight:700;color:var(--sm-vir-deep)">↩ 已改回來了！剛才那筆收款已取消。</div>';
+      }
+      h += '<h2 class="sm-title">' + esc(r.name) + ' 要繳多少？</h2>';
+      h += '<div class="sm-card">';
+      if (r.status !== '上課') {
+        h += '<div class="sm-kv"><span>本期狀態</span><b style="color:var(--sm-ochre-deep)">' + esc(r.status) + '</b></div>';
+      }
+      if (Number(r.fee) > 0) {
+        h += '<div class="sm-kv"><span>學費（' + esc(rateTxt) + '）' + (r.paidFee ? ' ✓' : '') + '</span><b>' + money(r.fee) + '</b></div>';
+      }
+      if (Number(r.classFee) > 0) {
+        h += '<div class="sm-kv"><span>班費' + (r.paidClass ? ' ✓' : '') + '</span><b>' + money(r.classFee) + '</b></div>';
+      }
+      Object.keys(r.mats || {}).forEach(function (k) {
+        var q = Number(r.mats[k] || 0);
+        if (q > 0) {
+          var up = (r.mp && r.mp[k] !== undefined) ? r.mp[k] : matPrice(k);
+          h += '<div class="sm-kv"><span>' + esc(k) + ' × ' + q + (r.paidMat ? ' ✓' : '') + '</span><b>' + money(q * up) + '</b></div>';
+        }
+      });
+      h += '<div class="sm-kv sm-total"><span>總共要繳</span><span>' + money(r.total) + '</span></div>';
+      if (st === 'part') {
+        h += '<div class="sm-kv" style="color:var(--sm-ochre-deep);font-weight:700"><span>目前已收 ' + money(paidAmount(r)) + '</span><span style="color:var(--sm-red)">還差 ' + money(r.total - paidAmount(r)) + '</span></div>';
+      }
+      h += '</div>';
+
+      if (lockedPeriod) {
+        h += '<div class="sm-card sm-soft-ochre">🔒 本期已結束鎖定，無法修改收款狀態。</div>';
+      } else if (r.total === 0) {
+        h += '<div class="sm-card sm-soft-vir">這位這期金額是 $0，不用收錢喔。</div>';
+        h += '<button type="button" class="sm-btn sm-btn-soft" onclick="smJumpStuCard_(' + SM.stuIdx + ')">📝 請假／改材料</button>';
+      } else if (lk) {
+        h += '<div class="sm-card sm-soft-vir" style="text-align:center">' +
+          '<div style="font-size:24px;font-weight:900;color:var(--sm-vir-deep)">🔒 這位已全繳（' + money(r.total) + '）</div>' +
+          '<div style="color:var(--sm-muted);margin-top:4px">已上鎖防止誤按，要改請先解鎖</div></div>';
+        h += '<button type="button" class="sm-btn sm-btn-ochre" onclick="smUnlockStu_(' + SM.stuIdx + ')">🔓 點一下解鎖修改</button>';
+        h += '<button type="button" class="sm-btn sm-btn-soft" onclick="smJumpStuCard_(' + SM.stuIdx + ')">📝 請假／改材料</button>';
+      } else {
+        if (st !== 'full') {
+          h += '<button type="button" class="sm-btn sm-btn-main" onclick="smPayAll_(' + SM.stuIdx + ')">' +
+            '<span>✅ 全部收到了</span>' +
+            '<span class="sm-btn-sub">記下已收 ' + money(r.total) + '</span></button>';
+        } else {
+          h += '<button type="button" class="sm-btn sm-btn-red" onclick="smPayAll_(' + SM.stuIdx + ')">↩ 全部改回未繳</button>';
+        }
+        h += '<button type="button" class="sm-btn sm-btn-sec" onclick="smOpenPartial_(' + SM.stuIdx + ')">🪙 只收一部分</button>';
+        h += '<button type="button" class="sm-btn sm-btn-soft" onclick="smJumpStuCard_(' + SM.stuIdx + ')">📝 請假／改材料</button>';
+      }
+      h += '<button type="button" class="sm-btn-back" onclick="smGo_(\'period\')">‹ 回上一步</button>';
+      root.innerHTML = h;
+      return;
+    }
+
+    /* ── 格 ⑦ 只收一部分（分項勾選） ── */
+    if (v === 'stuPartial') {
+      var p = findPeriod(S.cur);
+      var r = p ? rowsOf(p.no)[SM.stuIdx] : null;
+      if (!p || !r || !SM.partDraft) { SM.view = 'period'; smRender_(); return; }
+      recalcRow(r);
+      var pd = SM.partDraft;
+      var paidNow = (Number(r.fee) > 0 && pd.paidFee ? Number(r.fee) : 0) +
+                    (Number(r.classFee) > 0 && pd.paidClass ? Number(r.classFee) : 0) +
+                    (r.matSubtotal > 0 && pd.paidMat ? r.matSubtotal : 0);
+      var rem = Math.max(0, r.total - paidNow);
+
+      h += smTopbar_(esc(r.name) + '・分項收款', false);
+      h += '<h2 class="sm-title">收到哪幾筆？<br>點一下打勾</h2>';
+      if (Number(r.fee) > 0) {
+        h += '<button type="button" class="sm-check-card' + (pd.paidFee ? ' checked' : '') + '" onclick="smTogglePartKey_(\'paidFee\')">' +
+          '<span>' + (pd.paidFee ? '☑' : '☐') + ' 學費（給老師）</span><span>' + money(r.fee) + '</span></button>';
+      }
+      if (Number(r.classFee) > 0) {
+        h += '<button type="button" class="sm-check-card' + (pd.paidClass ? ' checked' : '') + '" onclick="smTogglePartKey_(\'paidClass\')">' +
+          '<span>' + (pd.paidClass ? '☑' : '☐') + ' 班費（進班費）</span><span>' + money(r.classFee) + '</span></button>';
+      }
+      if (r.matSubtotal > 0) {
+        h += '<button type="button" class="sm-check-card' + (pd.paidMat ? ' checked' : '') + '" onclick="smTogglePartKey_(\'paidMat\')">' +
+          '<span>' + (pd.paidMat ? '☑' : '☐') + ' 材料（' + esc(r.matText || '代購') + '）</span><span>' + money(r.matSubtotal) + '</span></button>';
+      }
+      h += '<div class="sm-card sm-soft-ochre" style="text-align:center;font-weight:700">' +
+        '已收 ' + money(paidNow) + (rem > 0 ? '・還差 <span style="color:var(--sm-red)">' + money(rem) + '</span>' : '・<span style="color:var(--sm-vir-deep)">全部收齊！</span>') +
+        '</div>';
+      h += '<button type="button" class="sm-btn sm-btn-main" onclick="smSavePartial_()">✅ 存起來</button>';
+      h += '<button type="button" class="sm-btn-back" onclick="smGo_(\'stuPay\')">‹ 回上一步</button>';
+      root.innerHTML = h;
+      return;
+    }
+
+    /* ── 格 ⑧ 收款完成＋復原 ── */
+    if (v === 'payDone') {
+      var p = findPeriod(S.cur);
+      var di = SM.doneInfo;
+      if (!p || !di) { SM.view = 'period'; smRender_(); return; }
+      var s = summary(p.no);
+      var leftCnt = Math.max(0, s.due - s.paidCnt);
+      var canUndo = !!(UNDO && UNDO.no === S.cur);
+
+      h += smTopbar_('第 ' + p.no + ' 期收款', false);
+      h += '<div class="sm-done-hero"><div class="sm-done-icon">✅</div><h2 class="sm-title">記好了！</h2></div>';
+      if (di.mode === 'full') {
+        h += '<div class="sm-card sm-soft-vir" style="text-align:center">' +
+          '<div style="font-size:24px;font-weight:900">' + esc(di.name) + ' 已全繳</div>' +
+          '<div style="font-size:28px;font-weight:900;color:var(--sm-vir-deep);margin-top:4px">' + money(di.amount) + '</div>' +
+          '<div style="color:var(--sm-muted);margin-top:4px">🔒 已自動上鎖防止誤觸</div></div>';
+      } else if (di.mode === 'part') {
+        h += '<div class="sm-card sm-soft-ochre" style="text-align:center">' +
+          '<div style="font-size:24px;font-weight:900">' + esc(di.name) + ' 已收部分</div>' +
+          '<div style="font-size:26px;font-weight:900;color:var(--sm-ochre-deep);margin-top:4px">已收 ' + money(di.paidAmt) + '</div>' +
+          '<div style="color:var(--sm-red);font-weight:700;margin-top:4px">還差 ' + money(di.remain) + '</div></div>';
+      } else {
+        h += '<div class="sm-card" style="text-align:center">' +
+          '<div style="font-size:24px;font-weight:900">' + esc(di.name) + ' 已改回未繳</div>' +
+          '<div style="color:var(--sm-muted);margin-top:4px">應繳 ' + money(di.amount) + '</div></div>';
+      }
+      h += '<button type="button" class="sm-btn sm-btn-main" onclick="smGo_(\'period\')">' +
+        '<span>繼續收下一位</span>' +
+        '<span class="sm-btn-sub">' + (leftCnt > 0 ? '這期剩 ' + leftCnt + ' 人還沒繳' : '🎉 這期全部收齊了！') + '</span></button>';
+      if (canUndo) {
+        h += '<button type="button" class="sm-btn sm-btn-red" onclick="smUndoLast_()">↩ 按錯了，改回來</button>';
+      }
+      h += '<button type="button" class="sm-btn sm-btn-soft" onclick="smGo_(\'home\')">🏠 回首頁</button>';
+      h += '<button type="button" class="sm-btn-back" onclick="smGo_(\'period\')">‹ 回上一步</button>';
+      root.innerHTML = h;
+      return;
+    }
+
+    /* ── 格 ⑨ 開新的一期（1/2） ── */
+    if (v === 'newPeriod1') {
+      var d = SM.npDraft;
+      if (!d) { window.smStartNewPeriod_(); return; }
+      var dates = smFourDates_(d.date0);
+      var activeCnt = (S.data.roster || []).filter(function (r) { return r.active; }).length;
+      var wd = smWeekday_(d.date0);
+
+      h += smTopbar_('第 1 步 / 共 2 步', false);
+      h += '<h2 class="sm-title">要開第幾期？<br>哪天開始上課？</h2>';
+      h += smErrCard_(SM.npErr);
+      h += '<div class="sm-card"><div class="sm-stepper">' +
+        '<button type="button" class="sm-step-circle" onclick="smNpStep_(-1)">−</button>' +
+        '<span class="sm-step-val">第 ' + d.no + ' 期</span>' +
+        '<button type="button" class="sm-step-circle" onclick="smNpStep_(1)">＋</button>' +
+        '</div></div>';
+      h += '<div class="sm-card">' +
+        '<div style="font-weight:700;margin-bottom:8px">第 1 次上課日' + (d.date0 ? '（' + esc(roc(smIsoToSlash_(d.date0))) + (wd ? ' 週' + wd : '') + '）' : '') + '</div>' +
+        '<input type="date" id="smNpDate" class="sm-input" value="' + esc(d.date0) + '" onchange="smNpDateChg_(this.value)">' +
+        (dates.length ? '<div style="color:var(--sm-muted);margin-top:10px">自動排好 4 週：</div><div class="sm-date-chips">' +
+          dates.map(function (dt) { return '<span class="sm-date-chip">' + esc(smShortMD_(dt)) + '</span>'; }).join('') +
+          '</div>' : '') +
+        '</div>';
+      h += '<button type="button" class="sm-check-card' + (d.copy ? ' checked' : '') + '" onclick="smNpToggleCopy_()">' +
+        '<span>' + (d.copy ? '☑' : '☐') + ' 帶入名單 ' + activeCnt + ' 位同學</span><span>' + (d.copy ? '開啟' : '不帶入') + '</span></button>';
+      h += '<button type="button" class="sm-btn sm-btn-main" onclick="smNpNext_()">下一步 ›</button>';
+      h += '<button type="button" class="sm-btn-back" onclick="smGo_(\'home\')">‹ 回上一步</button>';
+      root.innerHTML = h;
+      return;
+    }
+
+    /* ── 格 ⑩ 開新的一期（2/2 確認） ── */
+    if (v === 'newPeriod2') {
+      var d = SM.npDraft;
+      if (!d) { window.smStartNewPeriod_(); return; }
+      var dates = smFourDates_(d.date0);
+      var activeCnt = (S.data.roster || []).filter(function (r) { return r.active; }).length;
+
+      h += smTopbar_('第 2 步 / 共 2 步', false);
+      h += '<h2 class="sm-title">這樣對嗎？</h2>';
+      h += '<div class="sm-card">' +
+        '<div class="sm-kv"><span>班別</span><b>' + esc(S.cls) + '</b></div>' +
+        '<div class="sm-kv"><span>期數</span><b>第 ' + d.no + ' 期</b></div>' +
+        '<div class="sm-kv"><span>上課次數</span><b>' + dates.length + ' 次</b></div>' +
+        '<div class="sm-kv"><span>日期</span><b>' + esc(smShortMD_(dates[0]) + '～' + smShortMD_(dates[dates.length - 1])) + '</b></div>' +
+        '<div class="sm-kv"><span>自動帶入</span><b>' + (d.copy ? activeCnt + ' 位同學' : '不帶入') + '</b></div>' +
+        '</div>';
+      h += '<div class="sm-sub">有停課或個別請假，開好後都還可以再改。</div>';
+      h += '<button type="button" class="sm-btn sm-btn-main" onclick="smNpConfirm_()">✅ 對，開新的一期</button>';
+      h += '<button type="button" class="sm-btn sm-btn-soft" onclick="smGo_(\'newPeriod1\')">✏️ 不對，回去改</button>';
+      h += '<button type="button" class="sm-btn-back" onclick="smGo_(\'newPeriod1\')">‹ 回上一步</button>';
+      root.innerHTML = h;
+      return;
+    }
+
+    /* ── 格 ⑪ 把帳傳 LINE（選方式） ── */
+    if (v === 'report') {
+      var p = findPeriod(S.cur);
+      if (!p) { SM.view = 'home'; smRender_(); return; }
+      var rows = rowsOf(p.no);
+      rows.forEach(recalcRow);
+      var s = summary(p.no);
+      var unpaidCnt = Math.max(0, s.due - s.paidCnt);
+
+      h += smTopbar_(esc(S.cls) + '・第 ' + p.no + ' 期', false);
+      h += '<h2 class="sm-title">要把這期的帳<br>怎麼傳給大家？</h2>';
+      h += '<button type="button" class="sm-check-card' + (S.showPay ? ' checked' : '') + '" onclick="smToggleShowPay_()">' +
+        '<span>' + (S.showPay ? '☑' : '☐') + ' 寫上誰繳了錢</span><span>' + (S.showPay ? '開啟' : '關閉') + '</span></button>';
+      h += '<button type="button" class="sm-btn sm-btn-main" onclick="smMakeReportImg_()">' +
+        '<span>🖼 做成圖片傳 LINE</span>' +
+        '<span class="sm-btn-sub">手機直式大字，貼群組最清楚</span></button>';
+      h += '<button type="button" class="sm-btn sm-btn-sec" onclick="smCopyPeriodRemind_()">' +
+        '<span>📝 複製催繳文字</span>' +
+        '<span class="sm-btn-sub">' + (unpaidCnt > 0 ? '列出還沒繳的 ' + unpaidCnt + ' 位，直接貼 LINE' : '大家都繳齊了，複製通知貼 LINE') + '</span></button>';
+      if (SM.reportCopiedText) {
+        h += '<div class="sm-card sm-soft-vir">' +
+          '<div style="font-weight:900;color:var(--sm-vir-deep)">✅ 文字已複製！直接去 LINE 貼上：</div>' +
+          '<pre class="sm-pre">' + esc(SM.reportCopiedText) + '</pre></div>';
+      }
+      h += '<div class="sm-card sm-soft-ochre">總計 ' + money(s.sumDue) + '・已收 ' + money(s.sumPaid) + '・未收 ' + money(Math.max(0, s.sumDue - s.sumPaid)) + '</div>';
+      h += '<button type="button" class="sm-btn-back" onclick="smGo_(\'home\')">‹ 回上一步</button>';
+      root.innerHTML = h;
+      return;
+    }
+
+    /* ── 格 ⑫ 明細圖做好了 ── */
+    if (v === 'reportImg') {
+      var p = findPeriod(S.cur);
+      if (!p || !SM.reportImgUrl) { SM.view = 'report'; smRender_(); return; }
+      var dlName = S.cls + '第' + p.no + '期收費明細.jpg';
+
+      h += smTopbar_('第 ' + p.no + ' 期明細圖', false);
+      h += '<div class="sm-card sm-soft-vir">' +
+        '<b>✅ 圖片做好了！</b><br>' +
+        '① 手指<b>長按下面圖片</b><br>' +
+        '② 點「儲存圖片」<br>' +
+        '③ 去 LINE 傳給大家</div>';
+      h += '<img class="sm-img-preview" src="' + SM.reportImgUrl + '" alt="收費明細圖">';
+      h += '<a class="sm-btn sm-btn-sec" href="' + SM.reportImgUrl + '" download="' + esc(dlName) + '">⬇ 下載圖片</a>';
+      h += '<button type="button" class="sm-btn sm-btn-soft" onclick="smGo_(\'home\')">🏠 回首頁</button>';
+      h += '<button type="button" class="sm-btn-back" onclick="smGo_(\'report\')">‹ 回上一步</button>';
+      root.innerHTML = h;
+      return;
+    }
+
+    /* ── 格 ⑬ 班費記一筆（1/3 類型） ── */
+    if (v === 'fund1') {
+      if (!SM.fundDraft) { window.smStartFund_(); return; }
+      var fs = fundStats();
+      var isOut = SM.fundDraft.type !== '收入';
+
+      h += smTopbar_('第 1 步 / 共 3 步', false);
+      h += '<div class="sm-card sm-soft-ochre" style="text-align:center">' +
+        '<div>目前班費剩餘</div>' +
+        '<div style="font-size:34px;font-weight:900;color:' + (fs.balance < 0 ? 'var(--sm-red)' : 'var(--sm-ochre-deep)') + '">' + money(fs.balance) + '</div></div>';
+      h += '<h2 class="sm-title">這筆是花錢，<br>還是進帳？</h2>';
+      h += '<button type="button" class="sm-choice-card' + (isOut ? ' on-red' : '') + '" onclick="smFundType_(\'支出\')">' +
+        '<span class="sm-choice-big">📤 支出（花掉）</span>' +
+        '<span class="sm-choice-desc">買茶水、點心、畫室用品</span></button>';
+      h += '<button type="button" class="sm-choice-card' + (!isOut ? ' on-vir' : '') + '" onclick="smFundType_(\'收入\')">' +
+        '<span class="sm-choice-big">📥 收入（進帳）</span>' +
+        '<span class="sm-choice-desc">老師捐助、同學贊助</span></button>';
+      h += '<button type="button" class="sm-btn sm-btn-main" onclick="smGo_(\'fund2\')">下一步 ›</button>';
+      h += '<button type="button" class="sm-link-btn" onclick="smOtherJump_(\'fundReport\')">去看班費明細表 ›</button>';
+      h += '<button type="button" class="sm-btn-back" onclick="smGo_(\'home\')">‹ 回上一步</button>';
+      root.innerHTML = h;
+      return;
+    }
+
+    /* ── 格 ⑭ 班費記一筆（2/3 金額） ── */
+    if (v === 'fund2') {
+      var fd = SM.fundDraft;
+      if (!fd) { window.smStartFund_(); return; }
+      var isOut = fd.type !== '收入';
+      var chips = isOut ? [50, 100, 250, 500] : [100, 200, 500, 1000];
+
+      h += smTopbar_('第 2 步 / 共 3 步', false);
+      h += '<h2 class="sm-title">' + (isOut ? '支出多少錢？' : '收入多少錢？') + '</h2>';
+      h += smErrCard_(SM.fundErr);
+      h += '<div class="sm-amt-wrap"><span class="sm-dollar">$</span>' +
+        '<input id="smFundAmt" type="number" inputmode="numeric" placeholder="0" value="' + esc(fd.amount) + '"></div>';
+      h += '<div class="sm-sub">點下面常用金額，或直接打字：</div>';
+      h += '<div class="sm-quick-grid">' + chips.map(function (n) {
+        return '<button type="button" class="sm-quick-chip' + (String(fd.amount) === String(n) ? ' sel' : '') + '" onclick="smFundPickAmt_(' + n + ')">' + money(n) + '</button>';
+      }).join('') + '</div>';
+      h += '<button type="button" class="sm-btn sm-btn-main" onclick="smFundNext2_()">下一步 ›</button>';
+      h += '<button type="button" class="sm-btn-back" onclick="smGo_(\'fund1\')">‹ 回上一步</button>';
+      root.innerHTML = h;
+      return;
+    }
+
+    /* ── 格 ⑮ 班費記一筆（3/3 說明） ── */
+    if (v === 'fund3') {
+      var fd = SM.fundDraft;
+      if (!fd) { window.smStartFund_(); return; }
+      var isOut = fd.type !== '收入';
+      var chips = isOut ? ['買茶水', '買點心', '畫室用品', '清潔用品'] : ['老師捐助', '同學贊助', '結餘退回', '其他進帳'];
+      var isToday = fd.date === smIsoToSlash_(smTodayIso_());
+
+      h += smTopbar_('第 3 步 / 共 3 步', false);
+      h += '<h2 class="sm-title">' + (isOut ? '買了什麼？<br>寫一下說明' : '這筆收入是什麼？<br>寫一下說明') + '</h2>';
+      h += smErrCard_(SM.fundErr);
+      h += '<input id="smFundItem" type="text" class="sm-input" placeholder="' + (isOut ? '例：買茶水' : '例：老師捐助') + '" value="' + esc(fd.item) + '">';
+      h += '<div class="sm-sub">不想打字，直接點常用的：</div>';
+      h += '<div class="sm-quick-grid">' + chips.map(function (txt) {
+        return '<button type="button" class="sm-quick-chip' + (fd.item === txt ? ' sel' : '') + '" onclick="smFundPickItem_(' + jsq(txt) + ')">' + esc(txt) + '</button>';
+      }).join('') + '</div>';
+      h += '<div class="sm-card" style="padding:10px 14px">' +
+        '<div>日期：<b>' + esc(roc(fd.date)) + (isToday ? '（今天）' : '') + '</b></div>' +
+        (SM.fundEditDate
+          ? '<input type="date" class="sm-input" style="margin-top:8px" value="' + esc(smSlashToIso_(fd.date)) + '" onchange="smFundDateChg_(this.value)">'
+          : '<button type="button" class="sm-inline-link" onclick="smFundToggleDate_()">要改日期點這裡 ›</button>') +
+        '</div>';
+      h += '<button type="button" class="sm-btn sm-btn-main" onclick="smFundNext3_()">下一步 ›</button>';
+      h += '<button type="button" class="sm-btn-back" onclick="smGo_(\'fund2\')">‹ 回上一步</button>';
+      root.innerHTML = h;
+      return;
+    }
+
+    /* ── 格 ⑯ 班費記一筆（確認） ── */
+    if (v === 'fund4') {
+      var fd = SM.fundDraft;
+      if (!fd) { window.smStartFund_(); return; }
+      var isOut = fd.type !== '收入';
+      var amt = Number(fd.amount) || 0;
+      var fs = fundStats();
+      var afterBal = fs.balance + (isOut ? -amt : amt);
+
+      h += smTopbar_('最後確認', false);
+      h += '<h2 class="sm-title">這樣對嗎？</h2>';
+      h += smErrCard_(SM.fundErr);
+      h += '<div class="sm-card">' +
+        '<div class="sm-kv"><span>日期</span><b>' + esc(roc(fd.date)) + '</b></div>' +
+        '<div class="sm-kv"><span>類型</span><b style="color:' + (isOut ? 'var(--sm-red)' : 'var(--sm-vir-deep)') + '">' + (isOut ? '支出（花掉）' : '收入（進帳）') + '</b></div>' +
+        '<div class="sm-kv"><span>說明</span><b>' + esc(fd.item) + '</b></div>' +
+        '<div class="sm-kv"><span>金額</span><b style="color:' + (isOut ? 'var(--sm-red)' : 'var(--sm-vir-deep)') + '">' + (isOut ? '− ' : '+ ') + money(amt) + '</b></div>' +
+        '<div class="sm-kv sm-total"><span>記完後剩餘</span><span>' + money(afterBal) + '</span></div>' +
+        '</div>';
+      h += '<button type="button" class="sm-btn sm-btn-main" onclick="smFundSave_()"' + (SM.fundBusy ? ' disabled' : '') + '>' + (SM.fundBusy ? '存檔中，請稍候…' : '✅ 對，記下來') + '</button>';
+      h += '<button type="button" class="sm-btn sm-btn-soft" onclick="smGo_(\'fund3\')">✏️ 不對，回去改</button>';
+      h += '<button type="button" class="sm-btn-back" onclick="smGo_(\'fund3\')">‹ 回上一步</button>';
+      root.innerHTML = h;
+      return;
+    }
+
+    /* ── 格 ⑰ 團購收款（名單） ── */
+    if (v === 'gbRound') {
+      var r = gbRound_();
+      h += smTopbar_(r ? ('🛒 ' + esc(r.name)) : '🛒 團購收款', false);
+      h += smErrCard_(SM.gbErr);
+      if (SM.gbLoading) {
+        h += '<div class="sm-card" style="text-align:center;padding:30px 14px">團購資料載入中…</div>';
+        h += '<button type="button" class="sm-btn-back" onclick="smGo_(\'home\')">‹ 回上一步</button>';
+        root.innerHTML = h; return;
+      }
+      if (!r) {
+        h += '<div class="sm-card" style="text-align:center">目前還沒有任何一批團購喔！</div>';
+        h += '<button type="button" class="sm-btn sm-btn-main" onclick="smOtherJump_(\'gbAdmin\')">⚙️ 開新團（小字版）</button>';
+        h += '<button type="button" class="sm-btn-back" onclick="smGo_(\'home\')">‹ 回上一步</button>';
+        root.innerHTML = h; return;
+      }
+      if (G.rounds && G.rounds.length > 1) {
+        h += '<select class="sm-select" aria-label="選擇團購批次" onchange="smGbSwitchRound_(this.value)">' +
+          G.rounds.slice().reverse().map(function (rd) {
+            return '<option value="' + esc(rd.id) + '"' + (rd.id === r.id ? ' selected' : '') + '>' + esc(rd.name) + (rd.closed ? '（已結單）' : '') + '</option>';
+          }).join('') + '</select>';
+      }
+      var pay = gbPay_(r.id);
+      var t = gbCalc_(r, G.orders, pay);
+      window.G_LIST = t.list;
+      var adv = pay.advance, diff = adv - t.paid;
+      h += '<div class="sm-card sm-soft-ochre" style="padding:12px 14px">' +
+        '<div style="font-weight:700">已收 ' + money(t.paid) + ' / 應收 ' + money(t.due) + '</div>' +
+        (adv > 0
+          ? (diff > 0
+            ? '<div style="color:var(--sm-red);font-weight:700;margin-top:4px">班長墊付還差 ' + money(diff) + ' 回本</div>'
+            : '<div style="color:var(--sm-vir-deep);font-weight:700;margin-top:4px">班長墊付已回本' + (diff < 0 ? '（多收 ' + money(-diff) + '）' : '！') + '</div>')
+          : '<div style="color:var(--sm-muted);margin-top:4px">全收 ' + t.full + ' / ' + t.cnt + ' 人・共 ' + t.pieces + (r.kind === 'mat' ? ' 件' : ' 片') + '</div>') +
+        '</div>';
+
+      var items = t.list.map(function (p, i) { return { p: p, i: i }; });
+      var unpaidItems = items.filter(function (x) { return x.p.due - x.p.paid > 0; });
+      var shown = (SM.gbFilter === 'all' || !unpaidItems.length) ? items : unpaidItems;
+
+      if (items.length) {
+        h += '<div class="sm-seg">' +
+          '<button type="button" class="sm-seg-btn' + (SM.gbFilter !== 'all' && unpaidItems.length ? ' on' : '') + '" onclick="smGbSetFilter_(\'unpaid\')">還沒收 (' + unpaidItems.length + ')</button>' +
+          '<button type="button" class="sm-seg-btn' + (SM.gbFilter === 'all' || !unpaidItems.length ? ' on' : '') + '" onclick="smGbSetFilter_(\'all\')">全部 (' + items.length + ')</button>' +
+          '</div>';
+      }
+      if (!items.length) {
+        h += '<div class="sm-card" style="text-align:center">這批還沒有同學登記喔。</div>';
+      } else {
+        shown.forEach(function (x) {
+          var p = x.p;
+          var st = p.paid <= 0 ? 'none' : (p.paid >= p.due && p.due > 0 ? 'full' : 'part');
+          var clsCard = st === 'part' ? ' sm-part' : (st === 'full' ? ' sm-paid' : '');
+          var tagHtml = st === 'full'
+            ? '<span class="sm-stu-tag paid">✓ 已收齊（' + esc(gbItemsTxt_(p)) + '）</span>'
+            : (st === 'part'
+              ? '<span class="sm-stu-tag part">已收 ' + money(p.paid) + '（部分）</span>'
+              : '<span class="sm-stu-tag unpaid">' + esc(gbItemsTxt_(p)) + '</span>');
+          var amtHtml = st === 'part' ? ('差 ' + money(Math.max(0, p.due - p.paid)) + ' ›') : (money(p.due) + ' ›');
+          h += '<button type="button" class="sm-stu-item' + clsCard + '" onclick="smGbOpenStu_(' + x.i + ')">' +
+            '<div class="sm-stu-left"><span class="sm-stu-name">' + esc(p.name) + '</span>' + tagHtml + '</div>' +
+            '<span class="sm-stu-amt">' + amtHtml + '</span></button>';
+        });
+      }
+      h += '<button type="button" class="sm-btn sm-btn-main" onclick="smGbRemind_()">📋 複製催繳文字</button>';
+      if (SM.gbCopied) {
+        h += '<div class="sm-card sm-soft-vir" style="font-weight:700;color:var(--sm-vir-deep)">✅ 收款提醒已複製，直接去 LINE 貼上！</div>';
+      }
+      h += '<button type="button" class="sm-btn sm-btn-sec" onclick="smGbMakeImg_()">🖼 做成圖片傳 LINE</button>';
+      h += '<button type="button" class="sm-link-btn" onclick="smOtherJump_(\'gbAdmin\')">⚙️ 開新團／設單價（小字版）</button>';
+      h += '<button type="button" class="sm-btn-back" onclick="smGo_(\'home\')">‹ 回上一步</button>';
+      root.innerHTML = h;
+      return;
+    }
+
+    /* ── 格 ⑱ 團購收款（收一人） ── */
+    if (v === 'gbPayStu') {
+      var r = gbRound_();
+      if (!r) { SM.view = 'gbRound'; smRender_(); return; }
+      var t = gbCalc_(r, G.orders, gbPay_(r.id));
+      window.G_LIST = t.list;
+      var p = t.list[SM.gbStuIdx];
+      if (!p) { SM.view = 'gbRound'; smRender_(); return; }
+      var isFull = p.due > 0 && p.paid >= p.due;
+
+      h += smTopbar_(esc(r.name), false);
+      h += smErrCard_(SM.gbErr);
+      h += '<h2 class="sm-title">' + esc(p.name) + ' 團購要繳</h2>';
+      h += '<div class="sm-card">';
+      Object.keys(p.items).sort(gbSizeSort_).forEach(function (sz) {
+        var q = p.items[sz], pr = Number(r.prices[sz]) || 0;
+        h += '<div class="sm-kv"><span>' + esc(sz) + ' × ' + q + '</span><b>' + (pr > 0 ? money(q * pr) : '價錢待定') + '</b></div>';
+      });
+      if (p.ship > 0) {
+        h += '<div class="sm-kv"><span>分攤運費</span><b>' + money(p.ship) + '</b></div>';
+      }
+      h += '<div class="sm-kv sm-total"><span>應收總計</span><span>' + money(p.due) + '</span></div>';
+      if (p.paid > 0) {
+        h += '<div class="sm-kv" style="color:var(--sm-vir-deep);font-weight:700"><span>目前已收</span><span>' + money(p.paid) + '</span></div>';
+      }
+      h += '</div>';
+
+      if (isFull) {
+        h += '<button type="button" class="sm-btn sm-btn-red" onclick="smGbPayFull_(' + SM.gbStuIdx + ')"' + (SM.gbBusy ? ' disabled' : '') + '>' + (SM.gbBusy ? '儲存中…' : '↩ 改回未收') + '</button>';
+      } else {
+        h += '<button type="button" class="sm-btn sm-btn-main" onclick="smGbPayFull_(' + SM.gbStuIdx + ')"' + (SM.gbBusy ? ' disabled' : '') + '>' + (SM.gbBusy ? '儲存中…' : '✅ 全收到了（' + money(p.due) + '）') + '</button>';
+      }
+      h += '<div class="sm-card">' +
+        '<div style="font-weight:700;margin-bottom:8px">只收一部分？填實收金額：</div>' +
+        '<div class="sm-part-row">' +
+        '<div class="sm-amt-wrap"><span class="sm-dollar">$</span>' +
+        '<input id="smGbPartAmt" type="number" inputmode="numeric" placeholder="0" value="' + (p.paid || '') + '"></div>' +
+        '<button type="button" class="sm-btn sm-btn-sec" onclick="smGbPayPart_(' + SM.gbStuIdx + ')"' + (SM.gbBusy ? ' disabled' : '') + '>儲存</button>' +
+        '</div></div>';
+      h += '<button type="button" class="sm-btn-back" onclick="smGo_(\'gbRound\')">‹ 回上一步</button>';
+      root.innerHTML = h;
+      return;
+    }
+
+    /* ── 團購圖片做好了 ── */
+    if (v === 'gbImg') {
+      if (!SM.gbImgUrl) { SM.view = 'gbRound'; smRender_(); return; }
+      h += smTopbar_('團購明細圖', false);
+      h += '<div class="sm-card sm-soft-vir">' +
+        '<b>✅ 圖片做好了！</b><br>' +
+        '① 手指<b>長按下面圖片</b><br>' +
+        '② 點「儲存圖片」<br>' +
+        '③ 去 LINE 傳給大家</div>';
+      h += '<img class="sm-img-preview" src="' + SM.gbImgUrl + '" alt="團購明細圖">';
+      h += '<a class="sm-btn sm-btn-sec" href="' + SM.gbImgUrl + '" download="' + esc(SM.gbImgName || '團購明細.png') + '">⬇ 下載圖片</a>';
+      h += '<button type="button" class="sm-btn sm-btn-soft" onclick="smGo_(\'home\')">🏠 回首頁</button>';
+      h += '<button type="button" class="sm-btn-back" onclick="smGo_(\'gbRound\')">‹ 回上一步</button>';
+      root.innerHTML = h;
+      return;
+    }
+
+    /* ── 格 ⑲ ⚙️ 其他功能 ── */
+    if (v === 'other') {
+      h += smTopbar_('⚙️ 其他功能', false);
+      h += '<div class="sm-sub">不常用的放這裡，點了會開小字版：</div>';
+      h += '<button type="button" class="sm-menu-item" onclick="smOtherJump_(\'periods\')"><span>📅 看過去期數／鎖定</span><span>›</span></button>';
+      h += '<button type="button" class="sm-menu-item" onclick="smOtherJump_(\'fundReport\')"><span>📄 班費明細（傳 LINE）</span><span>›</span></button>';
+      h += '<button type="button" class="sm-menu-item" onclick="smOtherJump_(\'roster\')"><span>👥 學員名單（新增、優惠）</span><span>›</span></button>';
+      h += '<button type="button" class="sm-menu-item" onclick="smOtherJump_(\'materials\')"><span>🧰 材料庫與預設學費</span><span>›</span></button>';
+      h += '<button type="button" class="sm-menu-item" onclick="smOtherJump_(\'pw\')"><span>🔑 改管理密碼</span><span>›</span></button>';
+      h += '<button type="button" class="sm-menu-item" onclick="smOtherJump_(\'rescue\')"><span>🆘 備份救援碼</span><span>›</span></button>';
+      h += '<div class="sm-quick-grid">' +
+        '<button type="button" class="sm-quick-chip" onclick="smToggleDark_()">' + (isDark_() ? '☀️ 淺色畫面' : '🌙 深色畫面') + '</button>' +
+        '<button type="button" class="sm-quick-chip" style="color:var(--sm-red)" onclick="feeLogout_()">🚪 登出</button>' +
+        '</div>';
+      h += '<button type="button" class="sm-btn-back" onclick="smGo_(\'home\')">‹ 回上一步</button>';
+      root.innerHTML = h;
+      return;
+    }
+  }
+
+  /* ═══════════════ 包裝原函式（只加不改） ═══════════════ */
+  /* 存檔快照隔離：避免 flushSave 非同步送出期間使用者連續點選造成 FEE.base 與遠端不同步 */
+  var origApiSm_ = api;
+  api = function (fn, payload) {
+    if (fn === 'apiSavePeriod' && payload && payload.rows) {
+      var liveRows = payload.rows;
+      var snap = JSON.parse(JSON.stringify(liveRows));
+      var snapBy = {};
+      snap.forEach(function (r) { snapBy[r.name] = JSON.stringify(r); });
+      var p2 = Object.assign({}, payload, { rows: snap });
+      return origApiSm_(fn, p2).then(function (res) {
+        var liveBy = {};
+        liveRows.forEach(function (r) { liveBy[r.name] = r; });
+        snap.forEach(function (sr) {
+          var lr = liveBy[sr.name];
+          if (!lr) {
+            liveRows.push(JSON.parse(JSON.stringify(sr)));
+          } else if (JSON.stringify(lr) === snapBy[sr.name] && JSON.stringify(sr) !== snapBy[sr.name]) {
+            Object.keys(lr).forEach(function (k) { delete lr[k]; });
+            Object.assign(lr, JSON.parse(JSON.stringify(sr)));
+          }
+        });
+        return res;
+      });
+    }
+    return origApiSm_(fn, payload);
+  };
+
+  var origBootData = bootData_;
+  bootData_ = function () {
+    if (smIsOn_()) {
+      SM.view = 'loading';
+      SM.loadErr = '';
+      smShow_();
+      api('apiLoad').then(function (data) {
+        S.all = data.classes;
+        S.sheetUrl = data.sheetUrl || '';
+        if (!S.all[S.cls]) S.cls = CLS_LIST[0];
+        S.data = S.all[S.cls];
+        $('loading').style.display = 'none';
+        SM.view = SM.newRescueCode ? 'rescueSaved' : 'home';
+        SM.gbSummary = null;
+        origRenderHome();
+        smInjectBanner_($('view'));
+        smShow_();
+        if (SM.view === 'home') smFetchGbSummary_();
+        freezeOldPrices_();
+      }).catch(function (e) {
+        SM.loadErr = smFriendlyErr_(e, 'load');
+        smShow_();
+      });
+    } else {
+      origBootData();
+    }
+  };
+
+  var origRenderHome = renderHome;
+  renderHome = function () {
+    origRenderHome();
+    smInjectBanner_($('view'));
+    if (smIsOn_() && FEE && FEE.key && S.data) {
+      if (SM.view === 'login' || SM.view === 'forgot' || SM.view === 'loading') SM.view = 'home';
+      smShow_();
+    }
+  };
+
+  var origRenderPeriod = renderPeriod;
+  renderPeriod = function () {
+    origRenderPeriod();
+    smInjectBanner_($('view'));
+    if (smIsOn_() && (SM.view === 'period' || SM.view === 'stuPay' || SM.view === 'stuPartial' || SM.view === 'payDone')) {
+      smRender_();
+    }
+  };
+
+  ['renderReport', 'renderFund', 'renderFundReport', 'renderMaterials', 'renderRoster', 'gbDrawRound_'].forEach(function (fnName) {
+    var orig = window[fnName];
+    if (typeof orig === 'function') {
+      window[fnName] = function () {
+        var r = orig.apply(this, arguments);
+        smInjectBanner_($('view'));
+        return r;
+      };
+    }
+  });
+
+  var viewEl = $('view');
+  if (viewEl && typeof MutationObserver !== 'undefined') {
+    new MutationObserver(function () {
+      if (!smIsOn_() && viewEl.children.length > 0 && !viewEl.querySelector('.sm-back-banner')) {
+        smInjectBanner_(viewEl);
+      }
+    }).observe(viewEl, { childList: true });
+  }
+
+  /* ── 初始啟動 ── */
+  if (smIsOn_()) {
+    SM.view = 'login';
+    smShow_();
+  } else {
+    var gate = $('feegate');
+    if (gate && gate.firstChild) smInjectBanner_(gate.firstChild);
+  }
+})();
+</script>
+<!--/SIMPLE-MODE-->
 </body>
 </html>
