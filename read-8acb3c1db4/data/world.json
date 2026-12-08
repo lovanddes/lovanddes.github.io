@@ -1,91 +1,89 @@
 {
- "date": "2026-12-08",
- "one_line": "AI走向互通與百億太空募資，歐盟與美中各築經貿壁壘",
+ "date": "2026-12-09",
+ "one_line": "AI修圖分層與立法升溫，德國極右掌邦政與美預算戰牽動全球",
  "sections": [
   {
    "name": "科技新知",
    "items": [
     {
-     "title": "科技四巨頭結盟，推AI代理人互通",
+     "title": "Google推新AI修圖模型支援圖層",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "微軟、OpenAI、輝達與筆記軟體 Notion 在 12 月 7 日宣布成立新聯盟，推動讓不同平台的「AI 代理人」（能自動執行多步驟任務的 AI 助理）彼此互通。未來用戶切換不同 AI 工具時，不必重新訓練或重建工作流程，就能直接搬移知識庫、指令與外掛技能；不過對話紀錄與個人隱私資料仍會留在原平台。"
+       "text": "Google 於 12 月 8 日發表新一代 AI 圖像生成與編輯模型 Nano Banana 3，最大亮點是支援「非破壞性圖層編輯」（像 Photoshop 一樣把前景、背景與物件分層拆開，單獨移動或修改而不影響其他部分）。該模型也內建一鍵去背、最高 8K 解析度放大與精準色碼控制，並同步整合進 Gemini、Google Docs 與簡報等服務。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "目前各家 AI 助理各自為政，企業與上班族常被單一平台綁死。一旦共通標準成形，就像手機換機不必重頭設定一樣，能大幅降低導入 AI 的轉換成本。"
+       "text": "過去 AI 修圖常一改就整張走樣，分層功能讓一般上班族做簡報或海報時更能微調細節，不用再從頭抽卡。所有產出圖片也都會嵌入隱形數位浮水印 SynthID，方便辨識是否為 AI 製作。"
       }
      ],
      "sources": [
-      "https://qz.com/nvidia-openai-microsoft-consortium-ai-agents-120726",
-      "https://thenextweb.com/news/ai-agent-data-consortium-nvidia-openai-microsoft-notion-bloomberg"
+      "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
      ]
     },
     {
-     "title": "英國砸近1.5億鎊，預購本土AI晶片",
+     "title": "Nothing推AI筆記耳機可錄音",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "英國政府宣布投入 1.468 億英鎊（約新台幣 60 億元），以「預先市場承諾」方式（政府先下單採購，讓新創有穩定客戶），支持 Fractile、OLIX 與 Lumai 三家本土 AI 晶片新創。這三家公司主攻用光訊號傳輸或記憶體整合運算的省電架構，試圖打破傳統繪圖處理器（GPU）的市場壟斷，硬體將用於英國國家超級電腦計畫。"
+       "text": "英國消費電子品牌 Nothing 發表首款 AI 生產力裝置「Nothing Ear (note)」，定價 199 美元（約新台幣 6,400 元），預計 12 月 15 日開放預購。它的鋁合金充電盒外型像復古錄音帶，內建實體錄音鍵與最遠可收音 5 公尺的麥克風，能離線儲存長達 53 小時的會議或通話音檔。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "全球 AI 算力高度依賴輝達等少數美商，各國政府正透過採購扶植替代方案。對台灣半導體與光通訊供應鏈來說，這類新興節能架構也代表未來的潛在訂單方向。"
+       "text": "錄音內容會同步到手機與電腦 App 自動轉成逐字稿、重點摘要與待辦事項，省去上班族會後整理筆記的時間。品牌執行長裴宇指出，把 AI 筆記功能做進每天都會帶出門的耳機盒裡，比額外配戴胸針或吊墜更符合日常習慣。"
       }
      ],
      "sources": [
-      "https://www.gov.uk/government/news/british-ai-hardware-pioneers-backed-with-over-140-million-in-further-support-for-industries-of-the-future"
+      "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/"
      ]
     },
     {
-     "title": "藍源首輪外部募資破百億美元",
+     "title": "美追加起訴25億美元輝達晶片走私案",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "貝佐斯創辦的太空公司藍源（Blue Origin）宣布完成首度外部 A 輪募資，金額超過 100 億美元，公司估值一舉突破 1,400 億美元。除了貝佐斯與投資機構 Coatue 領投外，亞馬遜、輝達與 OpenAI 等科技巨頭也參與投資，資金將用於加速大型火箭 New Glenn 量產與低軌衛星網路部署。"
+       "text": "美國司法部 12 月 8 日公布追加起訴書，將中國籍商人邵書偉（Shuwei \"Sam\" Shao）列為被告，指控他協助新加坡雲端業者 Megaspeed 繞過美國出口管制，將總值約 25 億美元的高階輝達（Nvidia）AI 伺服器晶片轉運至中國。檢方指出，涉案人士還包括今年 3 月已被起訴的美超微（Supermicro）共同創辦人廖益賢與台灣總經理張瑞昌，他們涉嫌透過日本空殼公司與假機器掩護實際出貨。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "藍源過去二十多年幾乎全靠貝佐斯自掏腰包，如今引進 AI 與雲端巨頭資金，顯示低軌衛星通訊與太空運輸正成為科技大廠搶佔的下一塊基礎建設戰場。"
+       "text": "這是美國檢方首度在起訴書中正式點名 Megaspeed 涉入晶片走私，且案情牽涉台灣伺服器供應鏈高層，顯示美方對 AI 晶片流向的追查力道持續升高。輝達與 Megaspeed 本身目前皆未被列為刑事被告。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
-      "https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a"
+      "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
      ]
     },
     {
-     "title": "特斯拉SpaceX合併談判破局",
+     "title": "Canva推整合AI助理省九成成本",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "電動車大廠特斯拉與太空公司 SpaceX 向美國證券交易委員會申報，正式中止今年 10 月啟動的合併談判，並解散雙方的獨立董事特別委員會。儘管執行長馬斯克先前支持整併兩家公司在 AI 與機器人領域的資源，但雙方對各自估值與換股比例始終無法達成共識。"
+       "text": "線上設計平台 Canva 於 12 月 8 日推出全新整合式 AI 助理「Cora」，把過去分散在簡報、文件、網站與圖表中的 AI 工具合而為一。使用者只要用口語或文字描述需求，Cora 就能跨格式完成設計並保留完整可編輯性。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "消息公布後特斯拉股價早盤一度重挫約一成。合併破局意味著投資人短期內仍得分別評估兩家公司的風險，而台灣許多電動車與低軌衛星概念股的連動題材也隨之降溫。"
+       "text": "Canva 今年稍早曾因 AI 功能用量暴增導致運算成本失控，一度暫停部分功能並裁員 22%，這次改用自家設計與排版模型後，宣稱可壓低超過九成的 AI 營運成本。對常做簡報與社群圖卡的台灣上班族來說，未來操作會更流暢，也較不易因平台虧損而面臨漲價或功能縮水。"
       }
      ],
      "sources": [
-      "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
-      "https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-fb1347340c470afd53d7fb31bbbf9428"
+      "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
      ]
     },
     {
-     "title": "Suno擬推新標籤，區分人機共創音樂",
+     "title": "微軟籲美國會明年中前立法管高風險AI",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "AI 音樂生成平台 Suno 宣布計畫推出新的作品分級標籤系統，用來區分「只下簡單指令就全自動生成的低門檻歌曲」與「有人類深度編曲或創作參與的音樂」。這項作法旨在回應音樂產業與串流平台對大量低品質 AI 歌曲洗版的反彈。"
+       "text": "微軟（Microsoft）總裁史密斯（Brad Smith）發表公開倡議，呼籲美國國會在 2027 年 7 月前通過具約束力的跨黨派 AI 安全法案，不能再只靠科技業自律。他建議授權政府機構對最前沿、具備高風險的 AI 模型進行強制安全測試，甚至有權延後或禁止其上市，並要求雲端業者對高階算力客戶實施「認識你的客戶」（KYC，類似銀行開戶的實名與背景審查）。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "隨著平台開始對全 AI 音樂祭出分潤限制，未來「人類參與度」將直接影響創作者能否在串流平台上架與賺取版稅，台灣音樂與影音創作者使用 AI 工具時也需留意標示規範。"
+       "text": "微軟罕見主動要求政府出手管制，反映業界對自主 AI 代理人失控及資安漏洞的焦慮正在升溫。一旦美國建立強制審查與雲端算力追蹤制度，全球企業採購與使用 AI 雲端服務的合規門檻都可能跟著提高。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+      "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith"
      ]
     }
    ]
@@ -94,51 +92,52 @@
    "name": "國際趨勢",
    "items": [
     {
-     "title": "歐盟擬推貿易防衛，降835項對中依賴",
+     "title": "德國極右派首奪邦總理大位震驚政壇",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "根據外媒取得的草案文件，歐盟執委會準備在 12 月 9 日正式公布名為「DiversifyEU」的經濟安全方案，鎖定 835 項歐洲缺乏本土替代品的關鍵產品（佔歐盟總進口約 16%，其中近半高度依賴中國）。首波將針對電動車與風電所需的永久磁鐵、太陽能逆變器研擬關稅、配額與出口限制，並擬設「緊急開關」機制讓執委會無須成員國投票即可快速反制經濟脅迫。"
+       "text": "德國極右翼政黨「德國另類選擇黨」（AfD）的齊格蒙德（Ulrich Siegmund），於 12 月 8 日在薩克森-安哈特邦議會第二輪投票中以 44 票當選邦總理，寫下二戰後德國首度由極右派執掌地方邦政府的紀錄。由於得票數比該黨席次多出 5 票，顯示有其他政黨議員倒戈支持，德國總理梅爾茨形容這是政壇的「重大轉折點」。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "清單後續還涵蓋半導體、鋰電池與化學品等項目，若歐盟明年起擴大設限與審查，與歐洲有生意往來的台灣製造與綠能出口商，需提前留意原產地與供應鏈合規要求。"
+       "text": "地方邦政府在德國握有教育、警政與聯邦參議院的關鍵影響力，極右派首次跨過執政紅線，將深刻左右未來幾個月德國與歐盟的移民、能源及對中經貿政策走向。"
       }
      ],
      "sources": [
-      "https://agenceurope.eu/en/bulletin/article/13997/24/diversifyeu-we-are-changing-our-approach-to-competition-and-trade-defence-says-commissioner-sejourne"
+      "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
      ]
     },
     {
-     "title": "中國連25月買黃金，儲備躍居全球第三",
+     "title": "中國前11月順差1.16兆美元創高",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "根據中國人民銀行最新數據與路透社依世界黃金協會資料推算，中國在 11 月再度增持約 19.9 公噸黃金，寫下連續 25 個月買進紀錄，官方黃金儲備總量達約 2,455 公噸。這波持續掃貨已讓中國超越法國與義大利，成為全球官方黃金儲備第三大的國家，僅次於美國、德國及國際貨幣基金組織。"
+       "text": "中國海關 12 月 8 日公布最新數據，今年前 11 個月中國累計貿易順差（出口總額減去進口總額）已達 1.16 兆美元，幾乎篤定打破去年寫下的全年歷史紀錄。其中 11 月出口年增高達 30.2%，主要受全球對半導體等高科技與 AI 基礎設施產品的強勁需求帶動。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "各國央行持續「去美元化」、分散外匯儲備風險，讓金價長線仍具支撐力；台灣投資人與民眾購買黃金避險或配置資產時，也將持續面對高檔波動的環境。"
+       "text": "在中國內需消費與房市依然疲弱的情況下，大量商品持續湧向海外市場，勢必進一步激化美國與歐盟對中國產能過剩的關稅與貿易摩擦。台灣作為全球科技供應鏈關鍵一環，也將持續面臨美歐與中國兩大市場之間的選邊與關稅轉單效應。"
       }
      ],
      "sources": [
-      "https://www.mining.com/web/china-set-to-become-third-largest-country-holder-of-official-gold-reserves/"
+      "https://edition.cnn.com/2026/12/07/economy/china-record-trade-surplus-intl-hnk"
      ]
     },
     {
-     "title": "美禁南非出席佛州G20，外交裂痕擴大",
+     "title": "川普警告政府若關門將停援烏並撤軍",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國川普政府正式禁止南非總統拉瑪佛沙及高層官員出席即將於 12 月 14 至 15 日在佛州舉行的二十國集團（G20）領袖峰會。美方先前已因南非境內白人農民待遇爭議（南非政府否認相關指控）杯葛去年的約翰尼斯堡峰會，雙方隨後又在輪值主席國交接禮儀上爆發衝突，導致這個非洲唯一成員國被排除在本次峰會之外。"
+       "text": "美國聯邦政府預算大限逼近，總統川普公開警告，若國會未能通過撥款法案導致政府關門，美國將被迫停止所有對外援助（包含對烏克蘭的軍援與情報分享），並從歐洲、亞洲與非洲等地撤回部分美軍。據華爾街日報與金融時報等外媒披露，國防部長赫格塞斯已擬妥一份尚未簽署的備忘錄草案，準備在關門時啟動相關撤軍與停援程序。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "G20 是全球協調貿易、債務與氣候政策的重要平台，如今連成員國都被拒於門外，顯示多邊國際機制正加速碎片化，未來全球經貿談判恐更難達成共識。"
+       "text": "雖然這項威脅帶有向國會施壓的談判意味，但把美國海外駐軍與盟友安全直接綁定國內預算僵局，已讓歐洲與印太盟邦高度緊張，未來幾週的美國國會攻防將直接牽動全球地緣安全。"
       }
      ],
      "sources": [
-      "https://apnews.com/article/trump-g20-summit-south-africa-afrikaners-01daffc399d35b84013693ef652ecc4d"
+      "https://www.theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding",
+      "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a"
      ]
     }
    ]
