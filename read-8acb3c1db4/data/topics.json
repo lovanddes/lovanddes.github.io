@@ -1,40 +1,20 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "one_line": "",
  "sections": [
   {
    "name": "今天的看點",
    "items": [
     {
-     "title": "IG與FB留言區個人化排序",
+     "title": "網銀OTP退場舊手機要搖一搖",
      "body": [
       {
        "label": "為什麼熱:",
-       "text": "Meta 證實 Instagram 與 Facebook 已對貼文留言區導入 AI 個人化排序，系統會依個人過去的站內互動與偏好決定你先看到哪些留言。不同人點進同一篇熱門貼文，看到的「網友風向」與語氣可能截然不同，且介面沒有一鍵永久關閉個人化排序的總開關，引發社群對平行世界與資訊繭房的熱議。"
+       "text": "金管會近期拍板，網銀與行動銀行「非約定轉帳」的簡訊 OTP 驗證將於 2027 年第 1 季底逐步退場，改採生物辨識或雙因子驗證以防堵木馬攔截簡訊盜轉。針對沒有生物辨識的舊款手機，銀行公會研議保留簡訊並要求收到後限時「搖動手機」或按音量鍵確認交易意圖，新防詐機制引發網友熱議。"
       },
       {
        "label": "新跪的角度:",
-       "text": "我也是那個以為自己在看「大家怎麼說」，結果只是滑進演算法幫我挑好的那一排留言的人。"
-      },
-      {
-       "label": "建議欄目:",
-       "text": "【水母半夜跟我說的話】"
-      }
-     ],
-     "sources": [
-      "https://www.storm.mg/article/11188571"
-     ]
-    },
-    {
-     "title": "盤中零股提前9點同步開盤",
-     "body": [
-      {
-       "label": "為什麼熱:",
-       "text": "台股盤中零股交易新制於 12 月 7 日正式上路，委託時間提前至上午 8:30、首次撮合從 9:10 提前到 9:00 與整股同步開盤，並新增開盤前試算波動過大延後 2 分鐘的暫緩機制。不料上路首日就碰上台股盤中與收盤重挫逾 2,077 點，早起盯盤的小資零股族一開盤就直面震盪。"
-      },
-      {
-       "label": "新跪的角度:",
-       "text": "我也是那個為了九點同步買零股提早坐進辦公室，結果一開盤就想把手機蓋起來的人。"
+       "text": "我連轉個三百塊吃飯錢都得先刷臉或對著舊手機搖一搖，站在櫃檯前像在幫自己的存款搖珍奶。"
       },
       {
        "label": "建議欄目:",
@@ -42,21 +22,42 @@
       }
      ],
      "sources": [
-      "https://inews.setn.com/news/1950666",
-      "https://www.sinotrade.com.tw/richclub/hotstock/%E9%9B%B6%E8%82%A1%E4%BA%A4%E6%98%93%E6%99%82%E9%96%93%E6%94%B9%E4%BA%86-12%E6%9C%887%E6%97%A5%E7%9B%A4%E4%B8%AD%E9%9B%B6%E8%82%A1%E6%96%B0%E5%88%B6%E4%B8%8A%E8%B7%AF-9%E9%BB%9E%E9%96%8B%E7%9B%A4-8%E9%BB%9E%E5%8D%8A%E5%8F%AF%E4%B8%8B%E5%96%AE-%E8%82%A1%E5%B8%82%E8%A9%B1%E9%A1%8C-6a878f46dd9d380afdadf620",
-      "https://www.sinotrade.com.tw/richclub/hotstock/%E5%8A%A0%E6%AC%8A%E6%8C%87%E6%95%B8%E9%87%8D%E6%8C%AB-2-077-%E9%BB%9E-%E5%89%B5%E6%AD%B7%E5%8F%B2%E7%AC%AC-4-%E5%A4%A7%E8%B7%8C%E9%BB%9E-%E8%82%A1%E7%81%BD-3-%E5%A4%A7%E6%BD%9B%E5%9C%A8%E5%8E%9F%E5%9B%A0-%E9%87%8D%E7%81%BD%E5%8D%80%E8%88%87%E9%81%BF%E9%A2%A8%E6%B8%AF%E4%B8%80%E6%AC%A1%E7%9C%8B-%E8%82%A1%E5%B8%82%E8%A9%B1%E9%A1%8C-6a59d521ec9e6be57f897a0e"
+      "https://www.bnext.com.tw/article/93393/fsc-sms-otp-phase-out-non-designated-transfer",
+      "https://money.udn.com/money/story/5613/9925842",
+      "https://hao.cnyes.com/post/282257"
      ]
     },
     {
-     "title": "AI造6億筆假個資反制駭客",
+     "title": "串流今起全面下架純AI歌曲",
      "body": [
       {
        "label": "為什麼熱:",
-       "text": "日本媒體藝術家半田壯玄於 12 月初引發科技圈話題，他用 AI 生成高達 6 億筆虛構個資，並架設刻意留有漏洞的 WordPress 網站引誘駭客竊取，藉此「污染」黑市資料庫、稀釋外流真個資的市場價值，讓網友直呼是另類以毒攻毒。"
+       "text": "音樂串流平台 TIDAL 宣布自 2026 年 12 月 9 日起全面封殺並刪除 100% 由 AI 生成的純 AI 歌曲，預計清理約 2,700 萬至 2,900 萬首曲目。平台統計顯示，新規前 90 天內送交的新歌有高達 43% 是純 AI 生成，卻有 96% 在三個月內完全零播放，引發創作者與科技圈討論。"
       },
       {
        "label": "新跪的角度:",
-       "text": "我也是那個真個資早就不知外流幾輪，突然覺得自己在駭客眼裡連「真貨」都不算的人。"
+       "text": "我看著那九成六沒人聽的純 AI 歌，忽然想起自己叫水母生出來的十頁報告，連我自己都不想點開第二遍。"
+      },
+      {
+       "label": "建議欄目:",
+       "text": "【水母半夜跟我說的話】"
+      }
+     ],
+     "sources": [
+      "https://tech.udn.com/tech/story/123158/9918620",
+      "https://unwire.hk/2026/11/28/tidal-ai-music-ban-royalties/mobile-music/"
+     ]
+    },
+    {
+     "title": "Nothing推AI筆記耳機",
+     "body": [
+      {
+       "label": "為什麼熱:",
+       "text": "英國科技品牌 Nothing 於 2026 年 12 月 8 日正式發表首款 AI 原生硬體「Nothing Ear (note)」，美國定價 199 美元，結合無線耳機與無螢幕隨身錄音裝置，主打「Be present. It's noted.」全時會議記錄與摘要功能。產品在發表前後於科技媒體與職場社群掀起「開會專注與 AI 代勞」的討論。"
+      },
+      {
+       "label": "新跪的角度:",
+       "text": "我本來以為買了能自動記筆記的 AI 耳機就能專心開會，結果戴上之後只是更安心地放空。"
       },
       {
        "label": "建議欄目:",
@@ -64,7 +65,9 @@
       }
      ],
      "sources": [
-      "https://infosecu.technews.tw/2026/12/07/ai-generates-fake-personal-information/"
+      "https://tech.udn.com/tech/story/123152/9893824",
+      "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+      "https://9to5google.com/2026/12/08/nothing-ear-note-and-essential-pair-high-quality-earbuds-with-an-ai-pin-like-device-starts-at-199/"
      ]
     }
    ]
