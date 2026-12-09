@@ -1,89 +1,88 @@
 {
- "date": "2026-12-09",
- "one_line": "AI修圖分層與立法升溫，德國極右掌邦政與美預算戰牽動全球",
+ "date": "2026-12-10",
+ "one_line": "聯準會逆勢升息抗通膨，AI投資轉向散熱與商業驗證。",
  "sections": [
   {
    "name": "科技新知",
    "items": [
     {
-     "title": "Google推新AI修圖模型支援圖層",
+     "title": "三星砸145億美元併美商冷卻廠",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "Google 於 12 月 8 日發表新一代 AI 圖像生成與編輯模型 Nano Banana 3，最大亮點是支援「非破壞性圖層編輯」（像 Photoshop 一樣把前景、背景與物件分層拆開，單獨移動或修改而不影響其他部分）。該模型也內建一鍵去背、最高 8K 解析度放大與精準色碼控制，並同步整合進 Gemini、Google Docs 與簡報等服務。"
+       "text": "三星電子宣布以約145億美元現金收購美國資料中心冷卻系統商Modexus Solutions（前身為Modine Manufacturing），創下三星史上及南韓企業海外併購最高紀錄。Modexus專攻AI機房與高密度晶片所需的氣冷與液冷散熱設備，交易預計2027年中完成。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "過去 AI 修圖常一改就整張走樣，分層功能讓一般上班族做簡報或海報時更能微調細節，不用再從頭抽卡。所有產出圖片也都會嵌入隱形數位浮水印 SynthID，方便辨識是否為 AI 製作。"
+       "text": "AI晶片算力越高發熱越驚人，散熱已成機房擴建瓶頸。台灣有多家伺服器散熱與液冷供應鏈大廠，三星大舉補齊北美冷卻版圖後，全球AI基礎建設的散熱搶單戰將更激烈。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+      "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
      ]
     },
     {
-     "title": "Nothing推AI筆記耳機可錄音",
+     "title": "AI算力用量暴增但企業支出持平",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "英國消費電子品牌 Nothing 發表首款 AI 生產力裝置「Nothing Ear (note)」，定價 199 美元（約新台幣 6,400 元），預計 12 月 15 日開放預購。它的鋁合金充電盒外型像復古錄音帶，內建實體錄音鍵與最遠可收音 5 公尺的麥克風，能離線儲存長達 53 小時的會議或通話音檔。"
+       "text": "避險基金Citadel Securities與企業支出平台Ramp發布最新研究指出，自7月底以來企業使用AI的「詞元」（token，AI處理文字與運算的計費單位）用量大增89%，但整體花費幾乎持平。主因是模型商激烈殺價競爭，使單價暴跌47%，且企業導入滿18個月後支出增速明顯放緩。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "錄音內容會同步到手機與電腦 App 自動轉成逐字稿、重點摘要與待辦事項，省去上班族會後整理筆記的時間。品牌執行長裴宇指出，把 AI 筆記功能做進每天都會帶出門的耳機盒裡，比額外配戴胸針或吊墜更符合日常習慣。"
+       "text": "過去科技業押注「傑文斯悖論」（效率提高、價格變便宜反而會讓總花費暴增），才敢砸數千億美元蓋機房。這份數據顯示便宜AI未必能換來等比例營收，將考驗輝達、台積電等上游硬體與雲端巨頭的長期獲利預期。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/"
+      "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
      ]
     },
     {
-     "title": "美追加起訴25億美元輝達晶片走私案",
+     "title": "Anthropic禁AI破解加密",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國司法部 12 月 8 日公布追加起訴書，將中國籍商人邵書偉（Shuwei \"Sam\" Shao）列為被告，指控他協助新加坡雲端業者 Megaspeed 繞過美國出口管制，將總值約 25 億美元的高階輝達（Nvidia）AI 伺服器晶片轉運至中國。檢方指出，涉案人士還包括今年 3 月已被起訴的美超微（Supermicro）共同創辦人廖益賢與台灣總經理張瑞昌，他們涉嫌透過日本空殼公司與假機器掩護實際出貨。"
+       "text": "AI新創Anthropic宣布更新使用政策並強化安全過濾，全面禁止用戶利用旗下Claude模型開發破解主流網路加密技術的方法，或解開背後的數學難題。這項禁令連參與官方資安驗證計畫的研究人員也一併適用，起因是近期未公開模型接連在網路安全架構中發現潛在數學漏洞。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這是美國檢方首度在起訴書中正式點名 Megaspeed 涉入晶片走私，且案情牽涉台灣伺服器供應鏈高層，顯示美方對 AI 晶片流向的追查力道持續升高。輝達與 Megaspeed 本身目前皆未被列為刑事被告。"
+       "text": "網路銀行、信用卡與日常通訊全靠加密演算法保護。AI破解能力進步太快，迫使業者與各國加速轉向「後量子加密」（連量子電腦與高階AI都難破解的新一代加密標準），未來企業與網站的資安升級成本勢必增加。"
       }
      ],
      "sources": [
-      "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+      "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
      ]
     },
     {
-     "title": "Canva推整合AI助理省九成成本",
+     "title": "Rivian推Uber專用自駕車",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "線上設計平台 Canva 於 12 月 8 日推出全新整合式 AI 助理「Cora」，把過去分散在簡報、文件、網站與圖表中的 AI 工具合而為一。使用者只要用口語或文字描述需求，Cora 就能跨格式完成設計並保留完整可編輯性。"
+       "text": "電動車廠Rivian在年度AI日發表專為Uber叫車平台打造的無人駕駛計程車「D2」，預計2028年起在舊金山與邁阿密上路。D2以即將推出的R2休旅車為基礎，拿掉手套箱與門邊置物格以防乘客掉東西，並內建車室攝影機，行程結束會自動掃描提醒乘客帶走手機或錢包。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "Canva 今年稍早曾因 AI 功能用量暴增導致運算成本失控，一度暫停部分功能並裁員 22%，這次改用自家設計與排版模型後，宣稱可壓低超過九成的 AI 營運成本。對常做簡報與社群圖卡的台灣上班族來說，未來操作會更流暢，也較不易因平台虧損而面臨漲價或功能縮水。"
+       "text": "自駕車正從技術展示走向商業營運，Uber選擇與Rivian深度綁定並再注資2.5億美元，顯示共乘平台正積極建立不依賴人類司機、也能對抗特斯拉Robotaxi的自駕車隊。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+      "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/"
      ]
     },
     {
-     "title": "微軟籲美國會明年中前立法管高風險AI",
+     "title": "AI代理搜尋引擎Exa募五億美元",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "微軟（Microsoft）總裁史密斯（Brad Smith）發表公開倡議，呼籲美國國會在 2027 年 7 月前通過具約束力的跨黨派 AI 安全法案，不能再只靠科技業自律。他建議授權政府機構對最前沿、具備高風險的 AI 模型進行強制安全測試，甚至有權延後或禁止其上市，並要求雲端業者對高階算力客戶實施「認識你的客戶」（KYC，類似銀行開戶的實名與背景審查）。"
+       "text": "專門為AI程式打造的搜尋引擎新創Exa Labs完成5億美元D輪募資，估值衝上70億美元，短短七個月翻了近三倍。不同於給人類看的Google搜尋，Exa提供API介面（讓軟體自動抓取資料的數位通道），讓AI代理能即時查詢網頁、航班動態與財報等專業數據，年化營收已破1億美元。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "微軟罕見主動要求政府出手管制，反映業界對自主 AI 代理人失控及資安漏洞的焦慮正在升溫。一旦美國建立強制審查與雲端算力追蹤制度，全球企業採購與使用 AI 雲端服務的合規門檻都可能跟著提高。"
+       "text": "未來幫你訂機票、查資料的將是AI代理而不是你自己點網頁，這代表「給AI看的網路基礎建設」正在成形，傳統搜尋引擎與網站流量生態也將迎來劇變。"
       }
      ],
      "sources": [
-      "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith"
+      "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
      ]
     }
    ]
@@ -92,52 +91,52 @@
    "name": "國際趨勢",
    "items": [
     {
-     "title": "德國極右派首奪邦總理大位震驚政壇",
+     "title": "聯準會頂住白宮壓力升息一碼",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "德國極右翼政黨「德國另類選擇黨」（AfD）的齊格蒙德（Ulrich Siegmund），於 12 月 8 日在薩克森-安哈特邦議會第二輪投票中以 44 票當選邦總理，寫下二戰後德國首度由極右派執掌地方邦政府的紀錄。由於得票數比該黨席次多出 5 票，顯示有其他政黨議員倒戈支持，德國總理梅爾茨形容這是政壇的「重大轉折點」。"
+       "text": "美國聯準會（Fed）在主席華許（Kevin Warsh）主持下以12比0無異議通過升息1碼（0.25個百分點），將基準利率調升至4.00%至4.25%區間，這是今年第二次升息。儘管川普政府與白宮幕僚會前公開施壓要求降息，聯準會仍因通膨頑強、油價與關稅推升物價壓力而決定緊縮，並暗示2027年可能再升息兩碼。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "地方邦政府在德國握有教育、警政與聯邦參議院的關鍵影響力，極右派首次跨過執政紅線，將深刻左右未來幾個月德國與歐盟的移民、能源及對中經貿政策走向。"
+       "text": "美國利率不降反升，代表全球借錢成本維持高檔、美元走強壓力仍在，對台灣的房貸利率期待、台股外資動向與新台幣匯率都會帶來直接牽動。"
       }
      ],
      "sources": [
-      "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
+      "https://www.opb.org/article/2026/12/09/federal-reserve-raises-interest-rate-despite-trump-pressure/",
+      "https://www.ft.com/content/15c39cff-b87a-4f08-8e9f-67baf2901f96?syn-25a6b1a6=1"
      ]
     },
     {
-     "title": "中國前11月順差1.16兆美元創高",
+     "title": "數位歐元擬設個人上限三千歐元",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "中國海關 12 月 8 日公布最新數據，今年前 11 個月中國累計貿易順差（出口總額減去進口總額）已達 1.16 兆美元，幾乎篤定打破去年寫下的全年歷史紀錄。其中 11 月出口年增高達 30.2%，主要受全球對半導體等高科技與 AI 基礎設施產品的強勁需求帶動。"
+       "text": "歐洲央行總裁拉加德在金融時報活動上宣布，未來「數位歐元」（由央行直接發行的官方電子貨幣）個人帳戶持有上限將設在約3,000歐元（約新台幣10.5萬元）。設定上限是為了安撫商業銀行，避免民眾一窩蜂把存款轉進央行數位錢包，導致銀行體系鬧錢荒。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "在中國內需消費與房市依然疲弱的情況下，大量商品持續湧向海外市場，勢必進一步激化美國與歐盟對中國產能過剩的關稅與貿易摩擦。台灣作為全球科技供應鏈關鍵一環，也將持續面臨美歐與中國兩大市場之間的選邊與關稅轉單效應。"
+       "text": "各國央行推數位貨幣時都面臨「既要方便支付、又不能搶走銀行存款」的兩難，歐盟開出3,000歐元這個具體數字，將成為全球（包括台灣央行研究數位新台幣）的重要參考標竿。"
       }
      ],
      "sources": [
-      "https://edition.cnn.com/2026/12/07/economy/china-record-trade-surplus-intl-hnk"
+      "https://live.euronext.com/en/financial-news/ecbs-lagarde-says-digital-euro-accounts-will-be-capped-eu3000"
      ]
     },
     {
-     "title": "川普警告政府若關門將停援烏並撤軍",
+     "title": "美資管巨頭首掌歐洲逾三成資產",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國聯邦政府預算大限逼近，總統川普公開警告，若國會未能通過撥款法案導致政府關門，美國將被迫停止所有對外援助（包含對烏克蘭的軍援與情報分享），並從歐洲、亞洲與非洲等地撤回部分美軍。據華爾街日報與金融時報等外媒披露，國防部長赫格塞斯已擬妥一份尚未簽署的備忘錄草案，準備在關門時啟動相關撤軍與停援程序。"
+       "text": "路透社引述最新數據指出，華爾街資產管理公司目前已掌管歐洲18.2兆美元投資市場中超過三分之一（約6.2兆美元）的資產，創下歷史首見。光是全球最大資管公司貝萊德（BlackRock）在歐洲管理的資產就達2.3兆美元，規模比歐洲前三本土巨頭加起來還大，今年美商併購歐洲資管業金額也創新高。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "雖然這項威脅帶有向國會施壓的談判意味，但把美國海外駐軍與盟友安全直接綁定國內預算僵局，已讓歐洲與印太盟邦高度緊張，未來幾週的美國國會攻防將直接牽動全球地緣安全。"
+       "text": "這反映歐洲資本市場與本土金融業正加速被美國華爾街吸納，對跨國投資人與歐洲企業而言，未來資金定價權與投資決策將更高度集中到美國大型機構手中。"
       }
      ],
      "sources": [
-      "https://www.theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding",
-      "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a"
+      "https://www.investing.com/news/stock-market-news/us-giants-eat-further-into-europes-investment-market-5076832"
      ]
     }
    ]
