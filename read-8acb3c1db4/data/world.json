@@ -1,88 +1,91 @@
 {
- "date": "2026-12-10",
- "one_line": "聯準會逆勢升息抗通膨，AI投資轉向散熱與商業驗證。",
+ "date": "2026-12-11",
+ "one_line": "輝達改推租賃防走私，聯準會鬆綁銀行規定、以色列正式變天。",
  "sections": [
   {
    "name": "科技新知",
    "items": [
     {
-     "title": "三星砸145億美元併美商冷卻廠",
+     "title": "輝達擬改租不賣防高階晶片走私",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "三星電子宣布以約145億美元現金收購美國資料中心冷卻系統商Modexus Solutions（前身為Modine Manufacturing），創下三星史上及南韓企業海外併購最高紀錄。Modexus專攻AI機房與高密度晶片所需的氣冷與液冷散熱設備，交易預計2027年中完成。"
+       "text": "輝達執行長黃仁勳在美國國會秘密聽證會宣布，針對美國科技巨頭以外的海外區域雲端業者，未來將改為提供完整運算系統並保留硬體所有權，不再單純賣斷高階人工智慧（AI）晶片，新制將從下一代 Vera Rubin 架構開始實施。此外，非美系雲端業者也必須安裝輝達的「機隊智慧」（Fleet Intelligence，用來遠端追蹤晶片位置與運作狀態的監控軟體），並向美國政府揭露最終用戶身分。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "AI晶片算力越高發熱越驚人，散熱已成機房擴建瓶頸。台灣有多家伺服器散熱與液冷供應鏈大廠，三星大舉補齊北美冷卻版圖後，全球AI基礎建設的散熱搶單戰將更激烈。"
+       "text": "這項商業模式大轉彎旨在堵住中間商轉賣與走私晶片到中國的漏洞。台灣作為輝達最重要的晶片製造與伺服器組裝基地，未來高階系統的出貨與客戶稽核流程都可能隨之調整。"
       }
      ],
      "sources": [
-      "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth"
+      "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1"
      ]
     },
     {
-     "title": "AI算力用量暴增但企業支出持平",
+     "title": "DeepSeek傳赴上海科創板上市",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "避險基金Citadel Securities與企業支出平台Ramp發布最新研究指出，自7月底以來企業使用AI的「詞元」（token，AI處理文字與運算的計費單位）用量大增89%，但整體花費幾乎持平。主因是模型商激烈殺價競爭，使單價暴跌47%，且企業導入滿18個月後支出增速明顯放緩。"
+       "text": "據路透社引述消息人士報導，中國人工智慧新創 DeepSeek 計畫在上海科創板（類似美國那斯達克的科技股市場）申請首次公開募股（IPO），目標估值高達約 2,500 億美元。報導指出，該公司目標在 2027 年 2 月初提交正式上市文件，並期待透過快速審查機制於 2027 年中掛牌，不過估值與時程仍可能隨市場與監管情況變動。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "過去科技業押注「傑文斯悖論」（效率提高、價格變便宜反而會讓總花費暴增），才敢砸數千億美元蓋機房。這份數據顯示便宜AI未必能換來等比例營收，將考驗輝達、台積電等上游硬體與雲端巨頭的長期獲利預期。"
+       "text": "若以 2,500 億美元掛牌，將比該公司今年十月私人募資時的約 900 億美元估值暴增近三倍。在美國持續收緊晶片出口管制的背景下，這顯示中國正全力透過本土資本市場為自主 AI 研發輸血。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
+      "https://www.investing.com/news/stock-market-news/deepseek-eyes-250-billion-valuation-for-planned-shanghai-ipo-reuters-reports-5079795"
      ]
     },
     {
-     "title": "Anthropic禁AI破解加密",
+     "title": "微軟緊急修補IIS伺服器零日漏洞",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "AI新創Anthropic宣布更新使用政策並強化安全過濾，全面禁止用戶利用旗下Claude模型開發破解主流網路加密技術的方法，或解開背後的數學難題。這項禁令連參與官方資安驗證計畫的研究人員也一併適用，起因是近期未公開模型接連在網路安全架構中發現潛在數學漏洞。"
+       "text": "微軟發布計畫外的緊急安全更新，修補旗下網頁伺服器軟體 IIS 的重大漏洞（編號 CVE-2026-105519）。這是一個「零日漏洞」（指官方還來不及修補，就已經被駭客搶先利用的系統弱點），未經授權的攻擊者可藉此遠端繞過網站權限控管，甚至執行惡意程式。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "網路銀行、信用卡與日常通訊全靠加密演算法保護。AI破解能力進步太快，迫使業者與各國加速轉向「後量子加密」（連量子電腦與高階AI都難破解的新一代加密標準），未來企業與網站的資安升級成本勢必增加。"
+       "text": "由於駭客已經開始在網路上實際利用這項漏洞發動攻擊，且系統更新後必須重新開機才會生效，台灣採用微軟伺服器的企業與網站維運人員需立即檢查並套用修補程式，以免機密資料外洩。"
       }
      ],
      "sources": [
-      "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+      "https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519",
+      "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
      ]
     },
     {
-     "title": "Rivian推Uber專用自駕車",
+     "title": "美FCC擬擴大禁售中製電子產品",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "電動車廠Rivian在年度AI日發表專為Uber叫車平台打造的無人駕駛計程車「D2」，預計2028年起在舊金山與邁阿密上路。D2以即將推出的R2休旅車為基礎，拿掉手套箱與門邊置物格以防乘客掉東西，並內建車室攝影機，行程結束會自動掃描提醒乘客帶走手機或錢包。"
+       "text": "美國聯邦通訊委員會（FCC，負責監管通訊與電子設備進口的機構）主席卡爾表示，將在 2027 至 2028 年進一步擴大國安「受管制清單」（Covered List，列入清單的設備將無法取得美國上市許可），封鎖更多外國製電子產品類別。近年這份清單已從華為等電信大廠，擴大到外國製無人機、消費型無線路由器、掃地機器人與太陽能逆變器，目標是在五到十年內徹底擺脫對中國電子零組件的依賴。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "自駕車正從技術展示走向商業營運，Uber選擇與Rivian深度綁定並再注資2.5億美元，顯示共乘平台正積極建立不依賴人類司機、也能對抗特斯拉Robotaxi的自駕車隊。"
+       "text": "這意味著美國市場對電子產品的「去中化」審查將越來越嚴格。對於生產網通設備、電源與機器人零組件的台灣廠商來說，既是轉單機會，也得確保供應鏈完全符合美國的產地規範。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/"
+      "https://gizmodo.com/the-bans-of-chinese-tech-will-continue-until-american-technology-improves-2000851524",
+      "https://broadbandbreakfast.com/carr-says-fcc-aims-to-expand-national-security-restrictions-on-technology/"
      ]
     },
     {
-     "title": "AI代理搜尋引擎Exa募五億美元",
+     "title": "NASA羅曼望遠鏡傳回首波影像",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "專門為AI程式打造的搜尋引擎新創Exa Labs完成5億美元D輪募資，估值衝上70億美元，短短七個月翻了近三倍。不同於給人類看的Google搜尋，Exa提供API介面（讓軟體自動抓取資料的數位通道），讓AI代理能即時查詢網頁、航班動態與財報等專業數據，年化營收已破1億美元。"
+       "text": "美國太空總署（NASA）今年八月發射的「羅曼太空望遠鏡」（Nancy Grace Roman Space Telescope）已抵達距離地球約 150 萬公里的軌道，並正式傳回第一批試車觀測影像。這批影像朝銀河系中心拍攝了數億顆恆星，展現其比哈伯望遠鏡寬廣許多的深空觀測能力，未來將用來尋找太陽系外行星與研究暗能量。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "未來幫你訂機票、查資料的將是AI代理而不是你自己點網頁，這代表「給AI看的網路基礎建設」正在成形，傳統搜尋引擎與網站流量生態也將迎來劇變。"
+       "text": "羅曼望遠鏡進入運作階段象徵人類探索宇宙的視野再次升級，其龐大的天文觀測數據也將成為全球天文學界與 AI 資料分析技術的重要測試場。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+      "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/"
      ]
     }
    ]
@@ -91,52 +94,52 @@
    "name": "國際趨勢",
    "items": [
     {
-     "title": "聯準會頂住白宮壓力升息一碼",
+     "title": "聯準會拍板放寬華爾街大行資本規定",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國聯準會（Fed）在主席華許（Kevin Warsh）主持下以12比0無異議通過升息1碼（0.25個百分點），將基準利率調升至4.00%至4.25%區間，這是今年第二次升息。儘管川普政府與白宮幕僚會前公開施壓要求降息，聯準會仍因通膨頑強、油價與關稅推升物價壓力而決定緊縮，並暗示2027年可能再升息兩碼。"
+       "text": "美國聯準會（Fed）聯同聯邦存款保險公司等監管機構，以 4 比 3 的票數正式通過新版銀行資本規定，預計從 2028 年起將高盛、摩根士丹利與花旗等大型銀行的核心資本要求平均調降約 4.1%。這項決議出現罕見的黨派分歧，聯準會內三名民主黨籍理事全數投下反對票，警告放寬規定恐削弱金融體系抗風險能力。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "美國利率不降反升，代表全球借錢成本維持高檔、美元走強壓力仍在，對台灣的房貸利率期待、台股外資動向與新台幣匯率都會帶來直接牽動。"
+       "text": "降低「資本適足規定」（銀行必須保留以吸收虧損的自有資金門檻）將釋出大量資金，讓華爾街大行更有餘裕放貸、發放股利或買回庫藏股，但也為未來幾年全球金融穩定埋下變數。"
       }
      ],
      "sources": [
-      "https://www.opb.org/article/2026/12/09/federal-reserve-raises-interest-rate-despite-trump-pressure/",
-      "https://www.ft.com/content/15c39cff-b87a-4f08-8e9f-67baf2901f96?syn-25a6b1a6=1"
+      "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
      ]
     },
     {
-     "title": "數位歐元擬設個人上限三千歐元",
+     "title": "以色列國會通過信任案，艾森科特上台",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "歐洲央行總裁拉加德在金融時報活動上宣布，未來「數位歐元」（由央行直接發行的官方電子貨幣）個人帳戶持有上限將設在約3,000歐元（約新台幣10.5萬元）。設定上限是為了安撫商業銀行，避免民眾一窩蜂把存款轉進央行數位錢包，導致銀行體系鬧錢荒。"
+       "text": "英國金融時報報導，以色列前參謀總長艾森科特（Gadi Eisenkot）領導的五黨聯盟在國會贏得信任投票，正式組成新政府，結束前總理納坦雅胡長期的執政局面。新內閣在經歷數週政治協商後取得國會多數席次支持，接下來將接手處理國內經濟、安全與外交政策。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "各國央行推數位貨幣時都面臨「既要方便支付、又不能搶走銀行存款」的兩難，歐盟開出3,000歐元這個具體數字，將成為全球（包括台灣央行研究數位新台幣）的重要參考標竿。"
+       "text": "以色列政權更迭將直接牽動中東停火談判、區域衝突走向以及美以關係，進而影響未來幾個月的國際油價與航運安全。"
       }
      ],
      "sources": [
-      "https://live.euronext.com/en/financial-news/ecbs-lagarde-says-digital-euro-accounts-will-be-capped-eu3000"
+      "https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1"
      ]
     },
     {
-     "title": "美資管巨頭首掌歐洲逾三成資產",
+     "title": "Honda撤換社長，電動車失利急轉彎",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "路透社引述最新數據指出，華爾街資產管理公司目前已掌管歐洲18.2兆美元投資市場中超過三分之一（約6.2兆美元）的資產，創下歷史首見。光是全球最大資管公司貝萊德（BlackRock）在歐洲管理的資產就達2.3兆美元，規模比歐洲前三本土巨頭加起來還大，今年美商併購歐洲資管業金額也創新高。"
+       "text": "日本汽車大廠本田（Honda）宣布高層異動，由現年 49 歲、負責軟體定義汽車與自駕技術的轉型長志賀真仁（Mahito Shikama）出任新社長兼執行長，預計 2027 年 4 月上任，現任社長三部敏宏則轉任董事長。本田近年因電動車轉型不順創下歷史性營業虧損，加上在中國市場面臨本土車廠激烈競爭，新社長上任後將把重心拉回具競爭力的油電混合車，並加速軟體開發與組織敏捷化。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這反映歐洲資本市場與本土金融業正加速被美國華爾街吸納，對跨國投資人與歐洲企業而言，未來資金定價權與投資決策將更高度集中到美國大型機構手中。"
+       "text": "日系車廠龍頭放慢純電腳步、重新押注油電車與車用軟體，反映全球電動車市場進入修正期，也將影響台灣汽車電子與電動車零組件供應鏈的接單方向。"
       }
      ],
      "sources": [
-      "https://www.investing.com/news/stock-market-news/us-giants-eat-further-into-europes-investment-market-5076832"
+      "https://global.honda/en/newsroom/news/2026/c261210beng.html",
+      "https://stockanalysis.com/news/honda-replaces-ceo-mibe-with-shikama/"
      ]
     }
    ]
