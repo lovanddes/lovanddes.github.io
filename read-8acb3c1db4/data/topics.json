@@ -1,20 +1,20 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "one_line": "",
  "sections": [
   {
    "name": "今天的看點",
    "items": [
     {
-     "title": "Google台灣年度熱搜榜揭曉",
+     "title": "台灣App榜冠亞軍是AI與短劇",
      "body": [
       {
        "label": "為什麼熱:",
-       "text": "Google 於 12 月 9 日公布 2026 台灣年度搜尋排行榜，AI 工具「Gemini」從去年第 5 名躍升至總榜第 2 名（僅次於世界盃），黃仁勳是總榜唯一上榜人物。同時，「快速竄升『意思』關鍵字」榜首為迷因數字「67」，因蔡英文在 Threads 留言爆紅的日文縮寫「YBSG」則名列第 4。"
+       "text": "蘋果 12 月 10 日公布 2026 年度台灣 App Store 免費下載榜，《Google Gemini》奪下 iPhone 與 iPad 雙料冠軍、《ChatGPT》排第三，夾在兩大 AI 之間奪得亞軍的卻是中國短劇平台《紅果短劇》（《NetShort》也擠進第六）。榜單引發社群討論，台灣人手機裡下載最多的幾乎就是 AI 工具與快節奏短劇。"
       },
       {
        "label": "新跪的角度:",
-       "text": "我也是那個一邊天天開著 Gemini 硬撐工作、一邊連「67」和「YBSG」是什麼意思都要偷偷上網查的人"
+       "text": "我也是那個手機首頁裝了 Gemini 和 ChatGPT 假裝上進，最後點開最久的卻是短劇的人"
       },
       {
        "label": "建議欄目:",
@@ -22,21 +22,20 @@
       }
      ],
      "sources": [
-      "https://www.cna.com.tw/news/ait/202612090085.aspx",
-      "https://udn.com/news/story/7266/9930862",
-      "https://stock.ltn.com.tw/article/k4un0nzsh8ag"
+      "https://www.storm.mg/lifestyle/11189702",
+      "https://today.line.me/tw/v3/article/yzOqyEv"
      ]
     },
     {
-     "title": "12月破30度還在開冷氣",
+     "title": "好樂迪遭駭網友怕歌單被看光",
      "body": [
       {
        "label": "為什麼熱:",
-       "text": "進入 12 月中旬，台灣多地卻出現突破 30 度的高溫，引發 Threads 網友熱議「冬天消失」，不少人自嘲今年買的大衣與毛衣「比股票套牢還慘」，還有人擔心繳完夏天電費又要再繳一次。這波暖熱天氣直到 12 月 9 日至 10 日鋒面與東北季風南下後，北台灣才轉為濕涼有雨。"
+       "text": "連鎖 KTV 好樂迪 12 月 9 日傍晚發布重訊，證實部分內部資訊系統遭駭客入侵，已斷網隔離，門市營運正常且初步未發現會員個資外洩。消息在 PTT 股板引發歪樓熱議，網友紛紛笑稱最怕「一個人去唱歌的秘密曝光」或「唱到一半被駭客切歌」。"
       },
       {
        "label": "新跪的角度:",
-       "text": "我也是那個趁雙十一買了厚外套卻在十二月開冷氣、看著衣櫃裡沒剪吊牌的冬裝覺得自己最不會算時機的人"
+       "text": "我也是那個比起信用卡被盜刷，更怕一個人去 KTV 點了什麼老歌被駭客看見的人"
       },
       {
        "label": "建議欄目:",
@@ -44,21 +43,20 @@
       }
      ],
      "sources": [
-      "https://www.knews.com.tw/news/B0BD3A6E4C8E1A44F93ABB2A9A0A202C",
-      "https://www.setn.com/news/1951663",
-      "https://udn.com/news/story/120912/9930447"
+      "https://udn.com/news/story/12806/9930671",
+      "https://news.cnyes.com/news/id/6686475"
      ]
     },
     {
-     "title": "Canva推AI助理Cora",
+     "title": "AI派自己訪談50萬人談AI",
      "body": [
       {
        "label": "為什麼熱:",
-       "text": "Canva 於台灣時間 12 月 8 日發表新一代 AI 助理「Cora」，把過去分散的多個 AI 代理收斂成單一助理，能跨平台協助製作簡報、海報、網站、試算表與影片。Canva 今年 4 月曾因 AI 運算成本暴增暫停部分功能，這次透過整合自研與外部模型將交付成本壓低逾九成，重新向免費與付費用戶全面開放。"
+       "text": "Anthropic 於 12 月 10 日公布大型研究《Your thoughts on AI》，由旗下 Claude 內建訪談工具訪問全球近 50 萬名用戶，其中包含台灣 3,614 位受訪者。報告顯示人們最想保護不被取代的是「工作、人際友情、藝術」，而台灣等高收入地區最常許願的是「更安全的 AI」。"
       },
       {
        "label": "新跪的角度:",
-       "text": "我也是那個聽說連做簡報都有了全能 AI 助理、打開畫面卻還是只敢套公版改字的人"
+       "text": "我也是那個被 AI 問「你對我有什麼想法」時，下意識先對它說好話、怕它記仇的人"
       },
       {
        "label": "建議欄目:",
@@ -66,8 +64,8 @@
       }
      ],
      "sources": [
-      "https://news.vocofm.com/%E7%94%A2%E6%A5%AD%E7%A7%91%E6%8A%80/217441/",
-      "https://techorange.com/2026/12/10/samsung-ai-cooling-acquisition-taiwan-drone-exports/"
+      "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+      "https://penchan.co/en/ai/anthropic-thoughts-on-ai/"
      ]
     }
    ]
