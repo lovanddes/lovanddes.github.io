@@ -1,62 +1,20 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "one_line": "",
  "sections": [
   {
    "name": "今天的看點",
    "items": [
     {
-     "title": "台灣App榜冠亞軍是AI與短劇",
+     "title": "每天工作用AI的人只有6%",
      "body": [
       {
        "label": "為什麼熱:",
-       "text": "蘋果 12 月 10 日公布 2026 年度台灣 App Store 免費下載榜，《Google Gemini》奪下 iPhone 與 iPad 雙料冠軍、《ChatGPT》排第三，夾在兩大 AI 之間奪得亞軍的卻是中國短劇平台《紅果短劇》（《NetShort》也擠進第六）。榜單引發社群討論，台灣人手機裡下載最多的幾乎就是 AI 工具與快節奏短劇。"
+       "text": "OECD 聯合 Google 與益普索於 2026 年 12 月 11 日發布跨國調查（涵蓋 62 國、逾 7 萬名受訪者），指出雖然多數國家有六成至七成五的成年人接觸過生成式 AI，但每天在工作上使用 AI 的其實只有 6%。在有工作的受訪者中，也僅有約 20% 將 AI 用於核心工作任務，顯示職場導入與市場期待仍有落差。"
       },
       {
        "label": "新跪的角度:",
-       "text": "我也是那個手機首頁裝了 Gemini 和 ChatGPT 假裝上進，最後點開最久的卻是短劇的人"
-      },
-      {
-       "label": "建議欄目:",
-       "text": "【頭上的龍蝦又重了】"
-      }
-     ],
-     "sources": [
-      "https://www.storm.mg/lifestyle/11189702",
-      "https://today.line.me/tw/v3/article/yzOqyEv"
-     ]
-    },
-    {
-     "title": "好樂迪遭駭網友怕歌單被看光",
-     "body": [
-      {
-       "label": "為什麼熱:",
-       "text": "連鎖 KTV 好樂迪 12 月 9 日傍晚發布重訊，證實部分內部資訊系統遭駭客入侵，已斷網隔離，門市營運正常且初步未發現會員個資外洩。消息在 PTT 股板引發歪樓熱議，網友紛紛笑稱最怕「一個人去唱歌的秘密曝光」或「唱到一半被駭客切歌」。"
-      },
-      {
-       "label": "新跪的角度:",
-       "text": "我也是那個比起信用卡被盜刷，更怕一個人去 KTV 點了什麼老歌被駭客看見的人"
-      },
-      {
-       "label": "建議欄目:",
-       "text": "【欸唉新跪的生存週報】"
-      }
-     ],
-     "sources": [
-      "https://udn.com/news/story/12806/9930671",
-      "https://news.cnyes.com/news/id/6686475"
-     ]
-    },
-    {
-     "title": "AI派自己訪談50萬人談AI",
-     "body": [
-      {
-       "label": "為什麼熱:",
-       "text": "Anthropic 於 12 月 10 日公布大型研究《Your thoughts on AI》，由旗下 Claude 內建訪談工具訪問全球近 50 萬名用戶，其中包含台灣 3,614 位受訪者。報告顯示人們最想保護不被取代的是「工作、人際友情、藝術」，而台灣等高收入地區最常許願的是「更安全的 AI」。"
-      },
-      {
-       "label": "新跪的角度:",
-       "text": "我也是那個被 AI 問「你對我有什麼想法」時，下意識先對它說好話、怕它記仇的人"
+       "text": "我也是那個看到每天在工作上用 AI 的人只有 6%，一邊鬆了一口氣、一邊又懷疑自己是不是連這 6% 都算不上的人。"
       },
       {
        "label": "建議欄目:",
@@ -64,8 +22,51 @@
       }
      ],
      "sources": [
-      "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
-      "https://penchan.co/en/ai/anthropic-thoughts-on-ai/"
+      "https://finance.biggo.com.tw/news/2d647999-bc69-4cd3-be95-81e2a04298d5",
+      "https://today.line.me/tw/v3/article/RB29o5z?view=topic&referral=AI"
+     ]
+    },
+    {
+     "title": "台股重挫2065點PTT當機",
+     "body": [
+      {
+       "label": "為什麼熱:",
+       "text": "2026 年 12 月 11 日台股受聯準會利率路徑偏鷹、通膨數據高於預期及海外 AI 資料中心融資疑慮等因素衝擊，終場大跌 2,065.73 點、收在 36,814.39 點，創下史上收盤第六大跌點。大量股民同時湧入 PTT 討論，導致網站一度塞車登入困難，不少網友苦笑「連不上 PTT 才是真正的利空」。"
+      },
+      {
+       "label": "新跪的角度:",
+       "text": "我也是那個盤中看到綠成一片不敢開看盤 App，結果點進 PTT 卻連不上去、反而莫名有點安心的人。"
+      },
+      {
+       "label": "建議欄目:",
+       "text": "【欸唉新跪的生存週報】"
+      }
+     ],
+     "sources": [
+      "https://www.cna.com.tw/news/afe/202612110124.aspx",
+      "https://www.cmoney.tw/forum/article/191194228"
+     ]
+    },
+    {
+     "title": "AI模型可連續跑超過24小時",
+     "body": [
+      {
+       "label": "為什麼熱:",
+       "text": "OpenAI 於美國時間 2026 年 12 月 11 日發表新一代旗艦模型 GPT-6.3 Astra，在 Codex 與 API 中導入「持久推理模式」，設定好規則後可連續自主運作超過 24 小時進行除錯與優化，並支援原生影音聯合編碼。同時外界也高度關注其強大自主與推理能力對數位加密防線帶來的潛在資安風險。"
+      },
+      {
+       "label": "新跪的角度:",
+       "text": "我也是那個聽說 AI 已經可以連續跑超過 24 小時不休息，低頭看了一眼自己早上十點就開始想午睡的人。"
+      },
+      {
+       "label": "建議欄目:",
+       "text": "【頭上的龍蝦又重了】"
+      }
+     ],
+     "sources": [
+      "https://www.cna.com.tw/news/ait/202612120007.aspx",
+      "https://ai.ettoday.net/news/3287423",
+      "https://udn.com/news/story/6811/9935530"
      ]
     }
    ]
