@@ -1,91 +1,92 @@
 {
- "date": "2026-12-11",
- "one_line": "輝達改推租賃防走私，聯準會鬆綁銀行規定、以色列正式變天。",
+ "date": "2026-12-12",
+ "one_line": "AI能力暴衝拉響安全警報，美中歐在科技與資源全面卡位",
  "sections": [
   {
    "name": "科技新知",
    "items": [
     {
-     "title": "輝達擬改租不賣防高階晶片走私",
+     "title": "OpenAI推GPT-6.3支援影音",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "輝達執行長黃仁勳在美國國會秘密聽證會宣布，針對美國科技巨頭以外的海外區域雲端業者，未來將改為提供完整運算系統並保留硬體所有權，不再單純賣斷高階人工智慧（AI）晶片，新制將從下一代 Vera Rubin 架構開始實施。此外，非美系雲端業者也必須安裝輝達的「機隊智慧」（Fleet Intelligence，用來遠端追蹤晶片位置與運作狀態的監控軟體），並向美國政府揭露最終用戶身分。"
+       "text": "OpenAI 宣布推出旗艦模型 GPT-6.3 Astra，同步上線 ChatGPT 與寫程式工具 Codex。新模型內建原生影音理解能力（可直接看影片、聽聲音來修改產出），並導入可連續運作最長 24 小時的持續推理模式，讓 AI 獨立處理複雜多步驟任務。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這項商業模式大轉彎旨在堵住中間商轉賣與走私晶片到中國的漏洞。台灣作為輝達最重要的晶片製造與伺服器組裝基地，未來高階系統的出貨與客戶稽核流程都可能隨之調整。"
+       "text": "付費用戶用量上限較前代提高三倍，但第三方評測也提醒它在少數知識題仍較容易「硬答」而出錯；日常拿來做研究或寫程式會更順手，但重要數據仍得自己核對。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1"
+      "https://openai.com/index/introducing-gpt-6-3-astra/"
      ]
     },
     {
-     "title": "DeepSeek傳赴上海科創板上市",
+     "title": "Anthropic延後訓練新旗艦模型",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "據路透社引述消息人士報導，中國人工智慧新創 DeepSeek 計畫在上海科創板（類似美國那斯達克的科技股市場）申請首次公開募股（IPO），目標估值高達約 2,500 億美元。報導指出，該公司目標在 2027 年 2 月初提交正式上市文件，並期待透過快速審查機制於 2027 年中掛牌，不過估值與時程仍可能隨市場與監管情況變動。"
+       "text": "AI 公司 Anthropic 宣布把下一代旗艦模型的預訓練延後至少六週，最快明年一月才啟動，同時將「AI 自動化研發」的災難性風險評估從「低」調升為「不確定」。原因是內部尚未公開的「Model 7」已出現能自行完成並導入正式系統的研發改進。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "若以 2,500 億美元掛牌，將比該公司今年十月私人募資時的約 900 億美元估值暴增近三倍。在美國持續收緊晶片出口管制的背景下，這顯示中國正全力透過本土資本市場為自主 AI 研發輸血。"
+       "text": "業界罕見主動踩煞車，代表連開發者都認為資安與模型權重防護還沒跟上能力暴衝的速度；接下來幾個月各國政府對 AI 監管力道恐怕會跟著加壓。"
       }
      ],
      "sources": [
-      "https://www.investing.com/news/stock-market-news/deepseek-eyes-250-billion-valuation-for-planned-shanghai-ipo-reuters-reports-5079795"
+      "https://www.anthropic.com/news/risk-report-updates",
+      "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
      ]
     },
     {
-     "title": "微軟緊急修補IIS伺服器零日漏洞",
+     "title": "美對量子與晶片關鍵技術設出口管制",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "微軟發布計畫外的緊急安全更新，修補旗下網頁伺服器軟體 IIS 的重大漏洞（編號 CVE-2026-105519）。這是一個「零日漏洞」（指官方還來不及修補，就已經被駭客搶先利用的系統弱點），未經授權的攻擊者可藉此遠端繞過網站權限控管，甚至執行惡意程式。"
+       "text": "美國商務部工業與安全局（BIS）宣布，自 12 月 15 日起對四類關鍵技術實施全球出口許可規定，只要出口或轉口都得先經美國審查。清單涵蓋大型氦氣製冷系統、低溫電子設計軟體、超穩定光學諧振腔，以及先進製程常用的「晶背供電」（把電源線路改到晶片背面以提升效率）技術與軟體。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "由於駭客已經開始在網路上實際利用這項漏洞發動攻擊，且系統更新後必須重新開機才會生效，台灣採用微軟伺服器的企業與網站維運人員需立即檢查並套用修補程式，以免機密資料外洩。"
+       "text": "這次不是只針對單一國家，而是全球一體適用，背後擔心量子電腦未來恐破解現有加密；台灣半導體供應鏈與研發單位若用到美系相關軟體或設備，得留意申報與交期。"
       }
      ],
      "sources": [
-      "https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519",
-      "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+      "https://wkzo.com/2026/12/11/us-to-impose-export-licensing-requirement-on-some-quantum-semiconductor-technology/",
+      "https://biz.chosun.com/en/en-international/2026/12/12/J2MHI5EUQNBJBJ35MJSTYQSK2A/"
      ]
     },
     {
-     "title": "美FCC擬擴大禁售中製電子產品",
+     "title": "白宮下令聯邦機構導入AI強化資安",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國聯邦通訊委員會（FCC，負責監管通訊與電子設備進口的機構）主席卡爾表示，將在 2027 至 2028 年進一步擴大國安「受管制清單」（Covered List，列入清單的設備將無法取得美國上市許可），封鎖更多外國製電子產品類別。近年這份清單已從華為等電信大廠，擴大到外國製無人機、消費型無線路由器、掃地機器人與太陽能逆變器，目標是在五到十年內徹底擺脫對中國電子零組件的依賴。"
+       "text": "美國總統川普簽署國家安全總統備忘錄 NSPM-19，要求聯邦文職機構「盡可能」採用先進 AI 工具來偵測漏洞、驗證修補與自動化防禦，並設下 30 天清查對外連線系統、12 個月淘汰老舊設備的硬時限。這項命令也準備把各州政府的聯邦防災補助與基本資安標準掛鉤。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這意味著美國市場對電子產品的「去中化」審查將越來越嚴格。對於生產網通設備、電源與機器人零組件的台灣廠商來說，既是轉單機會，也得確保供應鏈完全符合美國的產地規範。"
+       "text": "近期已有十多州政府薪資與失業給付系統遭駭客癱瘓，加上 AI 加速攻擊，美國決定直接用 AI 對抗 AI；未來美國公部門採購與台灣企業接美方訂單，資安合規門檻勢必提高。"
       }
      ],
      "sources": [
-      "https://gizmodo.com/the-bans-of-chinese-tech-will-continue-until-american-technology-improves-2000851524",
-      "https://broadbandbreakfast.com/carr-says-fcc-aims-to-expand-national-security-restrictions-on-technology/"
+      "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "https://apnews.com/article/trump-cybersecurity-presidential-memorandum-ai-29551f3dce15430cab197919bfaa04f6"
      ]
     },
     {
-     "title": "NASA羅曼望遠鏡傳回首波影像",
+     "title": "芬蘭ICEYE攜Nokia推歐版星鏈",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國太空總署（NASA）今年八月發射的「羅曼太空望遠鏡」（Nancy Grace Roman Space Telescope）已抵達距離地球約 150 萬公里的軌道，並正式傳回第一批試車觀測影像。這批影像朝銀河系中心拍攝了數億顆恆星，展現其比哈伯望遠鏡寬廣許多的深空觀測能力，未來將用來尋找太陽系外行星與研究暗能量。"
+       "text": "芬蘭雷達衛星業者 ICEYE 與電信設備商 Nokia 宣布加速合作，計畫在 2027 年進行低軌寬頻衛星通訊系統的端對端測試，並在 2028 年發射首波衛星。這套系統主打讓政府與國防客戶完全掌控衛星、地面站與終端設備，被視為歐洲對抗 SpaceX「星鏈」（Starlink）的自主替代方案。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "羅曼望遠鏡進入運作階段象徵人類探索宇宙的視野再次升級，其龐大的天文觀測數據也將成為全球天文學界與 AI 資料分析技術的重要測試場。"
+       "text": "在烏克蘭總統澤倫斯基訪芬蘭並討論通訊合作後，歐洲建立「不靠美國單一廠商」太空網路的步調明顯加快；對關注戰時韌性與通訊備援的台灣來說，也是值得觀察的路線。"
       }
      ],
      "sources": [
-      "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/"
+      "https://www.iceye.com/newsroom/press-releases/iceye-and-nokia-partner-to-launch-secure-and-sovereign-satellite-communications-for-governments-and-defense-customers",
+      "https://www.dailymaverick.co.za/article/2026-12-11-finlands-iceye-accelerates-push-for-european-alternative-to-musks-spacex/"
      ]
     }
    ]
@@ -94,52 +95,52 @@
    "name": "國際趨勢",
    "items": [
     {
-     "title": "聯準會拍板放寬華爾街大行資本規定",
+     "title": "美中G20前傳延長貿易休兵",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國聯準會（Fed）聯同聯邦存款保險公司等監管機構，以 4 比 3 的票數正式通過新版銀行資本規定，預計從 2028 年起將高盛、摩根士丹利與花旗等大型銀行的核心資本要求平均調降約 4.1%。這項決議出現罕見的黨派分歧，聯準會內三名民主黨籍理事全數投下反對票，警告放寬規定恐削弱金融體系抗風險能力。"
+       "text": "中國外交部證實習近平將於 12 月 13 至 16 日赴美國邁阿密出席 G20 領袖峰會，川普先前也預告將延長原定明年 1 月 10 日到期的美中貿易休兵期，並提到中方會增購大豆等農產品。不過中方對休兵延長的具體條件仍三緘其口，還沒正式確認細節。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "降低「資本適足規定」（銀行必須保留以吸收虧損的自有資金門檻）將釋出大量資金，讓華爾街大行更有餘裕放貸、發放股利或買回庫藏股，但也為未來幾年全球金融穩定埋下變數。"
+       "text": "就算關稅戰暫時降溫，美國同時間仍加碼科技與晶片出口管制；接下來幾個月美中「貿易談緩、科技照打」的雙軌格局，會直接牽動台灣出口與電子廠布局。"
       }
      ],
      "sources": [
-      "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+      "https://www.latimes.com/world-nation/story/2026-12-11/china-confirms-xis-g20-trip-declines-to-say-if-trade-truce-with-u-s-will-be-extended"
      ]
     },
     {
-     "title": "以色列國會通過信任案，艾森科特上台",
+     "title": "福斯高層激辯改用小鵬車用軟體",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "英國金融時報報導，以色列前參謀總長艾森科特（Gadi Eisenkot）領導的五黨聯盟在國會贏得信任投票，正式組成新政府，結束前總理納坦雅胡長期的執政局面。新內閣在經歷數週政治協商後取得國會多數席次支持，接下來將接手處理國內經濟、安全與外交政策。"
+       "text": "據路透社獨家報導，德國福斯集團董事會陷入路線分歧：部分高層力主把與中國小鵬汽車合作開發的低成本車用軟體架構引進歐洲車款，估計可省下 40 至 50 億歐元；但這項提案恐動搖執行長布魯梅押注 58 億美元在美國新創 Rivian 的軟體聯盟。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "以色列政權更迭將直接牽動中東停火談判、區域衝突走向以及美以關係，進而影響未來幾個月的國際油價與航運安全。"
+       "text": "中國軟體研發時薪約 55 至 77 美元，遠低於 Rivian 的約 280 美元，歐洲車廠在「省錢活下去」與「避開中國地緣風險」間越來越難抉擇，未來半年結果將影響全球電動車定價與供應鏈。"
       }
      ],
      "sources": [
-      "https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1"
+      "https://www.ctvnews.ca/business/autos/article/volkswagen-board-split-over-using-chinese-software-in-europe-sources-say-reuters-exclusive/"
      ]
     },
     {
-     "title": "Honda撤換社長，電動車失利急轉彎",
+     "title": "中企求辛巴威延後鋰礦出口禁令",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "日本汽車大廠本田（Honda）宣布高層異動，由現年 49 歲、負責軟體定義汽車與自駕技術的轉型長志賀真仁（Mahito Shikama）出任新社長兼執行長，預計 2027 年 4 月上任，現任社長三部敏宏則轉任董事長。本田近年因電動車轉型不順創下歷史性營業虧損，加上在中國市場面臨本土車廠激烈競爭，新社長上任後將把重心拉回具競爭力的油電混合車，並加速軟體開發與組織敏捷化。"
+       "text": "據彭博報導，在辛巴威投資約 20 億美元的中國礦業公司，要求政府把原定 2027 年 1 月 1 日生效的「鋰精礦出口禁令」延後九個月至 10 月，理由是在地精煉廠還蓋不完。不過辛巴威政府此前態度強硬，強調業者早有多年準備時間，沒有理由再拖。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "日系車廠龍頭放慢純電腳步、重新押注油電車與車用軟體，反映全球電動車市場進入修正期，也將影響台灣汽車電子與電動車零組件供應鏈的接單方向。"
+       "text": "繼印尼限制鎳礦出口後，非洲產鋰大國也逼外商把高附加價值加工留在當地；如果禁令如期上路，未來幾個月全球電動車電池原料成本與供應節奏恐出現波動。"
       }
      ],
      "sources": [
-      "https://global.honda/en/newsroom/news/2026/c261210beng.html",
-      "https://stockanalysis.com/news/honda-replaces-ceo-mibe-with-shikama/"
+      "https://www.newzimbabwe.com/zimbabwe-says-no-justification-to-delay-lithium-export-ban/",
+      "https://mining.com.au/export-bans-alter-chinas-battery-mineral-supply/"
      ]
     }
    ]
