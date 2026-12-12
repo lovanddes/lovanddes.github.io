@@ -1,92 +1,73 @@
 {
- "date": "2026-12-12",
- "one_line": "AI能力暴衝拉響安全警報，美中歐在科技與資源全面卡位",
+ "date": "2026-12-13",
+ "one_line": "資安事件連環爆，美越貿易與日圓保衛戰牽動明年供應鏈。",
  "sections": [
   {
    "name": "科技新知",
    "items": [
     {
-     "title": "OpenAI推GPT-6.3支援影音",
+     "title": "Google傳暫停合作AI標註新創",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "OpenAI 宣布推出旗艦模型 GPT-6.3 Astra，同步上線 ChatGPT 與寫程式工具 Codex。新模型內建原生影音理解能力（可直接看影片、聽聲音來修改產出），並導入可連續運作最長 24 小時的持續推理模式，讓 AI 獨立處理複雜多步驟任務。"
+       "text": "據《Forbes》與《TechCrunch》報導，Google 疑似已暫停與 AI 訓練數據標註新創 Mercor（專門媒合各領域專家協助訓練與微調 AI 模型的公司）的合作，Google 對此拒絕置評，目前尚未獲得官方證實。先前美國業界出現質疑，指部分美國數據商提供專家資料給中國 AI 實驗室；不過報導引述消息人士說法指出，Google 此次暫停合作與 Mercor 的中國業務無關。Mercor 執行長則否認協助中國業者「蒸餾」（用現有頂尖模型的輸出結果來訓練另一套小模型）美國模型，並稱中國營收占比不到 1%，將逐步收掉相關業務。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "付費用戶用量上限較前代提高三倍，但第三方評測也提醒它在少數知識題仍較容易「硬答」而出錯；日常拿來做研究或寫程式會更順手，但重要數據仍得自己核對。"
+       "text": "這起事件凸顯 AI 軍備競賽的戰場已從晶片延伸到「訓練數據供應鏈」，未來美國科技巨頭挑選合作夥伴與審查資安合規只會越來越嚴格，也會牽動全球 AI 新創的接單版圖。"
       }
      ],
      "sources": [
-      "https://openai.com/index/introducing-gpt-6-3-astra/"
+      "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
      ]
     },
     {
-     "title": "Anthropic延後訓練新旗艦模型",
+     "title": "歐洲廉航資安外洩，57萬乘客受波及",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "AI 公司 Anthropic 宣布把下一代旗艦模型的預訓練延後至少六週，最快明年一月才啟動，同時將「AI 自動化研發」的災難性風險評估從「低」調升為「不確定」。原因是內部尚未公開的「Model 7」已出現能自行完成並導入正式系統的研發改進。"
+       "text": "英國倫敦的第三方金流平台 APEXX Global（替企業處理線上刷卡收款的服務商）發生資安事件，波及歐洲兩大廉航 Ryanair 與 Jet2，合計逾 57 萬名乘客受影響。Ryanair 表示約 50 萬名旅客的姓名、聯絡方式與訂位代碼外洩，但自家系統未遭駭、信用卡號也未被存取；Jet2 則有約 7.5 萬人個資受影響，其中 23 人的付款資料被存取。另一家廉航 Wizz Air 也另案揭露部分帳戶的電子郵件與密碼雜湊值（加密後的亂碼）遭未授權存取，目前已通知用戶改密碼。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "業界罕見主動踩煞車，代表連開發者都認為資安與模型權重防護還沒跟上能力暴衝的速度；接下來幾個月各國政府對 AI 監管力道恐怕會跟著加壓。"
+       "text": "這幾家都是國人去歐洲自由行常搭的區域廉航，最近若曾訂票或收到自稱航空公司的補刷卡、退款通知，務必提高警覺防範釣魚詐騙，並檢查是否共用相同密碼。"
       }
      ],
      "sources": [
-      "https://www.anthropic.com/news/risk-report-updates",
-      "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+      "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers"
      ]
     },
     {
-     "title": "美對量子與晶片關鍵技術設出口管制",
+     "title": "OpenAI神秘新硬體延到明年發表",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國商務部工業與安全局（BIS）宣布，自 12 月 15 日起對四類關鍵技術實施全球出口許可規定，只要出口或轉口都得先經美國審查。清單涵蓋大型氦氣製冷系統、低溫電子設計軟體、超穩定光學諧振腔，以及先進製程常用的「晶背供電」（把電源線路改到晶片背面以提升效率）技術與軟體。"
+       "text": "據《Fortune》報導，OpenAI 已取消原本打算在 2026 年內搶先亮相消費級 AI 硬體的計畫，將這款與前蘋果設計長 Jony Ive 合作的產品改至 2027 年才對外發表。執行長 Sam Altman 在媒體通話中坦言接下來可能會出現外洩消息，並呼籲記者「先留點驚喜」。這款裝置的商業開賣時程原本就訂在 2027 年，據報可能是一款沒有螢幕、主打 AI 代理人（能自動替人處理多步驟任務的 AI 軟體）互動的隨身或居家裝置。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這次不是只針對單一國家，而是全球一體適用，背後擔心量子電腦未來恐破解現有加密；台灣半導體供應鏈與研發單位若用到美系相關軟體或設備，得留意申報與交期。"
+       "text": "智慧手機之後的下一個 AI 殺手級硬體是誰，一直是科技圈與台灣電子代工鏈關注的焦點；發表時程往後延，也代表無螢幕 AI 裝置在體驗與量產上仍有門檻。"
       }
      ],
      "sources": [
-      "https://wkzo.com/2026/12/11/us-to-impose-export-licensing-requirement-on-some-quantum-semiconductor-technology/",
-      "https://biz.chosun.com/en/en-international/2026/12/12/J2MHI5EUQNBJBJ35MJSTYQSK2A/"
+      "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
      ]
     },
     {
-     "title": "白宮下令聯邦機構導入AI強化資安",
+     "title": "全球最大數位天文相機智利啟用",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國總統川普簽署國家安全總統備忘錄 NSPM-19，要求聯邦文職機構「盡可能」採用先進 AI 工具來偵測漏洞、驗證修補與自動化防禦，並設下 30 天清查對外連線系統、12 個月淘汰老舊設備的硬時限。這項命令也準備把各州政府的聯邦防災補助與基本資安標準掛鉤。"
+       "text": "由美國國家科學基金會（NSF）與能源部共同打造的薇拉・魯賓天文台（Vera C. Rubin Observatory），於 12 月 11 日在智利帕穹山正式舉行啟用典禮。這座天文台搭載全球最大的 32 億畫素數位天文相機（相當於數百支高階手機鏡頭合體），將執行為期十年的南半球星空「時空遺產巡天」（LSST，反覆高速拍攝整個夜空來追蹤天體變化）。官方指出，前期測試與初期觀測資料已協助科學家發現將近 5 萬顆新小行星。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "近期已有十多州政府薪資與失業給付系統遭駭客癱瘓，加上 AI 加速攻擊，美國決定直接用 AI 對抗 AI；未來美國公部門採購與台灣企業接美方訂單，資安合規門檻勢必提高。"
+       "text": "未來十年它每天將即時推播大量宇宙異動警報，不只可能加速解開暗物質與暗能量之謎，也能更早偵測可能靠近地球的小行星，提升行星防禦能力。"
       }
      ],
      "sources": [
-      "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
-      "https://apnews.com/article/trump-cybersecurity-presidential-memorandum-ai-29551f3dce15430cab197919bfaa04f6"
-     ]
-    },
-    {
-     "title": "芬蘭ICEYE攜Nokia推歐版星鏈",
-     "body": [
-      {
-       "label": "發生什麼:",
-       "text": "芬蘭雷達衛星業者 ICEYE 與電信設備商 Nokia 宣布加速合作，計畫在 2027 年進行低軌寬頻衛星通訊系統的端對端測試，並在 2028 年發射首波衛星。這套系統主打讓政府與國防客戶完全掌控衛星、地面站與終端設備，被視為歐洲對抗 SpaceX「星鏈」（Starlink）的自主替代方案。"
-      },
-      {
-       "label": "為什麼值得知道:",
-       "text": "在烏克蘭總統澤倫斯基訪芬蘭並討論通訊合作後，歐洲建立「不靠美國單一廠商」太空網路的步調明顯加快；對關注戰時韌性與通訊備援的台灣來說，也是值得觀察的路線。"
-      }
-     ],
-     "sources": [
-      "https://www.iceye.com/newsroom/press-releases/iceye-and-nokia-partner-to-launch-secure-and-sovereign-satellite-communications-for-governments-and-defense-customers",
-      "https://www.dailymaverick.co.za/article/2026-12-11-finlands-iceye-accelerates-push-for-european-alternative-to-musks-spacex/"
+      "https://www.nsf.gov/news/doe-nsf-mark-inauguration-vera-c-rubin-observatory-chile",
+      "https://www.bnl.gov/newsroom/news.php?a=122864"
      ]
     }
    ]
@@ -95,52 +76,53 @@
    "name": "國際趨勢",
    "items": [
     {
-     "title": "美中G20前傳延長貿易休兵",
+     "title": "川普擬於G20簽署美越貿易協定",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "中國外交部證實習近平將於 12 月 13 至 16 日赴美國邁阿密出席 G20 領袖峰會，川普先前也預告將延長原定明年 1 月 10 日到期的美中貿易休兵期，並提到中方會增購大豆等農產品。不過中方對休兵延長的具體條件仍三緘其口，還沒正式確認細節。"
+       "text": "據《路透社》等外電報導，美國總統川普預計在佛羅里達州邁阿密舉行的 G20（二十國集團）領袖峰會期間，與越南國家主席蘇林簽署美越雙邊貿易協定。白宮官員也透露，美國與印度的貿易談判進展順利，有機會在峰會期間宣布實質完成。另一方面，外界關注川普與中國國家主席習近平的晚宴，預期將以討論延長既有貿易關稅休兵為主。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "就算關稅戰暫時降溫，美國同時間仍加碼科技與晶片出口管制；接下來幾個月美中「貿易談緩、科技照打」的雙軌格局，會直接牽動台灣出口與電子廠布局。"
+       "text": "越南與印度都是台商近年推動「中國加一」、分散製造基地的關鍵據點，美越協定與美印談判一旦落袋，接下來幾個月的關稅與原產地規則將直接影響台灣電子與傳產供應鏈布局。"
       }
      ],
      "sources": [
-      "https://www.latimes.com/world-nation/story/2026-12-11/china-confirms-xis-g20-trip-declines-to-say-if-trade-truce-with-u-s-will-be-extended"
+      "https://www.business-standard.com/world-news/trump-to-host-xi-erdogan-and-other-leaders-at-g20-summit-in-miami-126121201064_1.html",
+      "https://vov.vn/en/politics/diplomacy/g20-summit-offers-fresh-impetus-for-vietnam-us-cooperation-post1357830.vov"
      ]
     },
     {
-     "title": "福斯高層激辯改用小鵬車用軟體",
+     "title": "日圓逼近161，日方警告出手干預",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "據路透社獨家報導，德國福斯集團董事會陷入路線分歧：部分高層力主把與中國小鵬汽車合作開發的低成本車用軟體架構引進歐洲車款，估計可省下 40 至 50 億歐元；但這項提案恐動搖執行長布魯梅押注 58 億美元在美國新創 Rivian 的軟體聯盟。"
+       "text": "在美國聯準會（Fed）維持偏鷹派立場、美元轉強的壓力下，日圓兌美元匯率再度貶向 161 價位，逼近先前曾觸發政府干預的警戒區。日本財務大臣與財務官接連發出強硬口頭警告，表示若匯市出現過度劇烈波動，將毫不猶豫採取「果斷行動」。同時市場高度預期，日本銀行（日本央行）將於 12 月 17 至 18 日的利率決策會議升息一碼至 1.5%，若成真將是 37 年來首度在一年內升息三次。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "中國軟體研發時薪約 55 至 77 美元，遠低於 Rivian 的約 280 美元，歐洲車廠在「省錢活下去」與「避開中國地緣風險」間越來越難抉擇，未來半年結果將影響全球電動車定價與供應鏈。"
+       "text": "對計畫農曆年赴日旅遊或持有日圓資產的台灣人來說，未來一週日銀會議與日本政府是否真的進場阻貶，將決定換匯甜蜜點是否反轉，也會牽動亞洲股匯市波動。"
       }
      ],
      "sources": [
-      "https://www.ctvnews.ca/business/autos/article/volkswagen-board-split-over-using-chinese-software-in-europe-sources-say-reuters-exclusive/"
+      "https://www.japantimes.co.jp/business/2026/12/12/markets/yen-levels-intervention-risk/",
+      "https://www.nippon.com/en/articles/-/58799"
      ]
     },
     {
-     "title": "中企求辛巴威延後鋰礦出口禁令",
+     "title": "塞爾維亞炸藥廠連環爆，不排除破壞",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "據彭博報導，在辛巴威投資約 20 億美元的中國礦業公司，要求政府把原定 2027 年 1 月 1 日生效的「鋰精礦出口禁令」延後九個月至 10 月，理由是在地精煉廠還蓋不完。不過辛巴威政府此前態度強硬，強調業者早有多年準備時間，沒有理由再拖。"
+       "text": "塞爾維亞首都貝爾格勒西南方約 25 公里的國營炸藥廠「第一火花」（Prva Iskra）凌晨發生一連串猛烈爆炸，造成至少 11 人死亡、逾 1,700 人就醫，當地政府宣布全國哀悼三天並緊急疏散周邊居民。這場連環爆威力強大到在地震儀上測出相當於規模 2.8 的震動，廠房多處夷為平地。塞爾維亞國防官員表示事故原因仍在調查，但目前「不排除人為破壞」的可能性。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "繼印尼限制鎳礦出口後，非洲產鋰大國也逼外商把高附加價值加工留在當地；如果禁令如期上路，未來幾個月全球電動車電池原料成本與供應節奏恐出現波動。"
+       "text": "塞爾維亞是巴爾幹半島重要的軍工與彈藥生產國，國營炸藥廠重創加上官方鬆口不排除破壞，恐為歐洲軍工供應與區域安全局勢增添新的變數。"
       }
      ],
      "sources": [
-      "https://www.newzimbabwe.com/zimbabwe-says-no-justification-to-delay-lithium-export-ban/",
-      "https://mining.com.au/export-bans-alter-chinas-battery-mineral-supply/"
+      "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications"
      ]
     }
    ]
