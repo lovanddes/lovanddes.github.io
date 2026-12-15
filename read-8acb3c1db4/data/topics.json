@@ -1,40 +1,20 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "one_line": "",
  "sections": [
   {
    "name": "今天的看點",
    "items": [
     {
-     "title": "主管用AI遭逾四成員工質疑",
+     "title": "台灣生成式AI使用率首度過半",
      "body": [
       {
        "label": "為什麼熱:",
-       "text": "2026 年 12 月 15 日台灣媒體引述美國線上計算工具平台 Omni Calculator 針對 913 名在職員工的調查，顯示有 42% 員工認為過度依賴 AI 的主管看起來能力較差，在 Z 世代中比例更達 58%。調查也指出 52% 的人能分辨出主管訊息由 AI 生成，且有 68% 覺得欠缺人情味、36% 因此降低對主管判斷力的信任。"
+       "text": "TWNIC《2026台灣網路報告》於12月15日發布，顯示台灣民眾近3個月使用生成式AI的比率達52.45%，首度突破五成。報告同時指出，84.08%的使用者會利用AI減少思考心力，但不同學歷與付費訂閱比例仍存在明顯落差，並引發年輕世代的效益焦慮與中年族群的落後焦慮討論。"
       },
       {
        "label": "新跪的角度:",
-       "text": "我也是那個一邊在心裡嫌主管回信一股 AI 味，一邊轉頭也叫水母先幫我潤飾週報的人。"
-      },
-      {
-       "label": "建議欄目:",
-       "text": "【水母半夜跟我說的話】"
-      }
-     ],
-     "sources": [
-      "https://n.yam.com/Article/20261215941728"
-     ]
-    },
-    {
-     "title": "南韓推全民免費AI免Token",
-     "body": [
-      {
-       "label": "為什麼熱:",
-       "text": "南韓政府於 2026 年 12 月 14 日公開國家級免費服務「AI for All」，並於 12 月 15 日上線試用，結合 SK Telecom、Kakao 與 KT 提供全體國民無 Token 上限的免費 AI 服務。民眾不用另外付月費，透過電話、簡訊或通訊軟體就能讓 AI 幫忙查福利、訂車票或申請文件，引發台灣科技圈與上班族對比自身 AI 訂閱費的討論。"
-      },
-      {
-       "label": "新跪的角度:",
-       "text": "我也是那個每個月看著帳單上的 AI 訂閱費心痛，卻還是連免費額度都捨不得用完的人。"
+       "text": "我也是那個終於擠進過半數行列、嘴上說常用 AI 省一點想字力氣，半夜卻還是擔心自己其實沒跟上的人。"
       },
       {
        "label": "建議欄目:",
@@ -42,20 +22,20 @@
       }
      ],
      "sources": [
-      "https://udn.com/news/story/6811/9940044",
-      "https://www.techbang.com/posts/132785-south-korea-national-sovereign-ai-plan"
+      "https://twnic.tw/blog/contents.php?id=314&lang=zh-tw",
+      "https://udn.com/news/story/7240/9942277"
      ]
     },
     {
-     "title": "記憶體重挫PTT喊崩三小",
+     "title": "Gemini代理登場卻獨漏台灣",
      "body": [
       {
        "label": "為什麼熱:",
-       "text": "2026 年 12 月 14 日台股記憶體族群逆勢走弱，南亞科跌逾 5%、華邦電與旺宏也重挫約 4% 至 5%，加上外資與研調機構對記憶體超級週期是否見頂出現多空分歧，引發投資人恐慌。PTT 八卦板當天出現「記憶體是在崩三小」爆文，網友苦笑「AI 自己優化，不需要記憶體了」，反映市場對 AI 題材與實際股價落差的焦慮。"
+       "text": "Google於台灣時間12月15日正式推出個人版Gemini Agent，主打單一連續對話、每日早晨簡報與跨App背景代辦任務。然而首波免費開放地區僅包含美國、加拿大、澳洲與南韓，台灣未列入首波名單、預計2027年初才擴大支援，引發台灣用戶關注與討論。"
       },
       {
        "label": "新跪的角度:",
-       "text": "我也是那個昨天才聽人家說 AI 很缺記憶體，今天就低頭盯著手機裡綠油油的畫面發呆的人。"
+       "text": "我也是那個看到新功能「台灣暫未開放」時，嘴上跟著大家喊可惜、心裡卻偷偷鬆了一口氣的人。"
       },
       {
        "label": "建議欄目:",
@@ -63,9 +43,30 @@
       }
      ],
      "sources": [
-      "https://disp.cc/b/Gossiping/inQb",
-      "https://www.ftnn.com.tw/news/605020",
-      "https://www.businesstoday.com.tw/article/category/183008/post/202612130010/"
+      "https://www.bnext.com.tw/article/93502/google-gemini-agent-proactive-assistant",
+      "https://seo.whoops.com.tw/google-personal-gemini-agent/"
+     ]
+    },
+    {
+     "title": "Meta與Muse全球大當機",
+     "body": [
+      {
+       "label": "為什麼熱:",
+       "text": "12月14日中午Meta旗下Facebook、Instagram、Threads與個人AI代理應用Muse發生約2至3小時的全球性大當機，台灣與多國用戶均受影響。許多用戶回報剛在台開放不久的Muse卡在連線或暖機畫面無法回應，15日仍有不少上班族討論社群與AI任務同時中斷的衝擊。"
+      },
+      {
+       "label": "新跪的角度:",
+       "text": "我也是那個滑不動社群、連剛請來的 AI 助理都在轉圈圈時，才發現自己連午休發呆都快不會的人。"
+      },
+      {
+       "label": "建議欄目:",
+       "text": "【水母半夜跟我說的話】"
+      }
+     ],
+     "sources": [
+      "https://www.managertoday.com.tw/articles/view/73589",
+      "https://today.line.me/tw/v3/article/8njVp3K",
+      "https://finance.biggo.com/news/ce3bd236-f3c4-4563-a77e-efb17d82bc71"
      ]
     }
    ]
