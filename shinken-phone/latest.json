@@ -2,11 +2,11 @@
   "format": "shinken-phone-update",
   "version": 1,
   "android": {
-    "versionCode": 69,
-    "versionName": "1.1.66",
-    "url": "https://lovanddes.github.io/shinken-phone/update/shinken-phone-1.1.66.apk",
-    "sha256": "2fc5ccbeb4a53724fad0a66e1e70a414cd6458f60961855c81788289111e808a",
-    "notes": "歡迎頁(設為預設電話 App 那頁)的說明文字顏色加深,跟標題一致,長輩比較看得清楚",
-    "date": "2026-12-06"
+    "versionCode": 70,
+    "versionName": "1.1.67",
+    "url": "https://lovanddes.github.io/shinken-phone/update/shinken-phone-1.1.67.apk",
+    "sha256": "f3c51a0d74c05c599d9f4fe0aefb8c731e651b6ced7837adb421260ffda76d53",
+    "notes": "通話記錄、聯絡人、撥號畫面可以直接把號碼加入黑名單,加入後會跳出「已加入黑名單:號碼」提示",
+    "date": "2026-12-16"
   }
 }
