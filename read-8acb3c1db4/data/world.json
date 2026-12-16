@@ -1,88 +1,92 @@
 {
- "date": "2026-12-16",
- "one_line": "輝達傳停供中國合規晶片，澳洲賣金與G20貿易結盟牽動全球市場",
+ "date": "2026-12-17",
+ "one_line": "AI自研與監管角力升溫，G20裂痕與波斯灣對峙牽動全球政經",
  "sections": [
   {
    "name": "科技新知",
    "items": [
     {
-     "title": "Google推免費主動式AI個人助理",
+     "title": "SpaceX傳攜手博通自研AI晶片",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "Google 12 月 14 日宣布大幅改版 Gemini 應用程式，在 iOS、Android 與網頁版推出免費的「AI 個人助理（Agent，指能自主規劃並跨軟體執行多步驟任務的智慧系統）」分頁，首波於美、加、澳、韓上線。這項功能整合了 Gmail、日曆與雲端硬碟，能在背景虛擬機自動處理網頁雜務、提供晨間簡報，甚至能幫用戶打電話給商家與透過 Google Pay 結帳。"
+       "text": "據路透社引述知情人士報導，馬斯克旗下的太空公司 SpaceX 正與晶片設計大廠博通（Broadcom）合作開發自研 AI 晶片，最快 2028 年中量產，不過設計定案可能延至 2029 年。報導指出，這款晶片預計交由台積電代工，而非馬斯克體系在德州的自建晶圓廠。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這代表生成式 AI 正從「陪你聊天」正式跨入「幫你跑腿」的日常階段，未來台灣上線後，上班族每天整理信件與排程的時間可望大幅縮減。"
+       "text": "這代表繼 Google、Meta 等科技巨頭後，連太空與衛星網路業者也想擺脫對輝達（Nvidia）的依賴；若消息屬實，台積電先進製程（用來製造高階運算晶片的精密工藝）的長線訂單將再添大客戶。"
       }
      ],
      "sources": [
-      "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+      "https://live.euronext.com/en/financial-news/exclusive-spacex-developing-house-ai-chip-broadcom-sources-say",
+      "https://www.investing.com/news/stock-market-news/spacex-partners-with-broadcom-to-develop-custom-ai-chip-reuters-reports-5091145"
      ]
     },
     {
-     "title": "歐盟成員國投票放行特斯拉輔助駕駛",
+     "title": "Adobe修圖軟體可一鍵關閉AI",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "歐盟成員國 12 月 15 日在布魯塞爾投票通過，批准特斯拉（Tesla）的進階輔助駕駛系統在全歐盟 27 國上市，待歐盟執委會正式公告後即可透過雲端更新推出。為了取得德國與法國等大國同意，特斯拉將原本容易引發誤解的「全自動輔助駕駛（FSD）」更名為「特斯拉輔助駕駛（Tesla Assisted Driving）」，並將系統超速容許上限鎖在速限的 10% 內及強化駕駛監控。"
+       "text": "Adobe 宣布在 Photoshop 與 Lightroom 桌面及網頁版新增總開關，讓用戶在設定中直接關閉「生成式 AI（能自動畫出新畫面或填補背景的人工智慧）」功能，明年起也將陸續擴大至 Illustrator 與 Premiere Pro。關閉後，自動填圖與擴圖按鈕會反灰停用，但原本的智慧選取與去背遮罩仍可正常使用。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "歐洲向來對自駕安全與行銷用詞把關極嚴，這次過關為各車廠智慧駕駛進軍歐洲立下明確規範，也將加速全球電動車輔助駕駛功能的法規標準化。"
+       "text": "先前許多攝影師與媒體機構（如《紐約時報》）擔心修圖軟體默默加入 AI 改動會影響新聞可信度與版權認定，這次讓創作人能自己決定要不要讓 AI 介入日常工作。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
+      "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch/"
      ]
     },
     {
-     "title": "輝達傳暫停多款合規AI晶片出貨中國",
+     "title": "三大AI平台聯手瓦解俄軍假徵兵網",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "據外媒《TechCrunch》引述《路透社》報導，輝達（Nvidia）在 12 月 15 日傳出已暫停向中國出貨 L20、RTX Pro 5000 與 6000D 等多款 AI 晶片，並取消原定本月交付給字節跳動、阿里巴巴與騰訊的新款 RTX Pro 5500 訂單。雖然這些產品在技術上都符合現行美國出口管制，但華府與國會近期正針對高階晶片疑似透過管道流向受限中企展開嚴格調查。"
+       "text": "AI 公司 Anthropic、OpenAI 與 Meta 聯手公布調查，他們聯手封鎖了一批由莫斯科軟體公司掩護的帳號，這組至少 52 人的團隊專門利用聊天機器人與社群廣告招募外國人赴俄。該集團鎖定非洲與拉丁美洲約 20 個低收入國家的求職者，以高額簽約金與司機、水電工等高薪平民職缺為餌，實則將人騙往烏克蘭前線作戰。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "即使符合美國法規的「降規版」晶片（專為避開出口禁令而調降算力的版本）也開始面臨出貨急剎，顯示美中科技圍堵正進一步收緊，台灣半導體與伺服器供應鏈接下來的訂單配置與合規風險都將升高。"
+       "text": "這是罕見由多家競爭中的 AI 業者同步出手打擊跨國假徵才與戰場詐騙的案例，也顯示詐騙與情報單位正大量用 AI 翻譯與自動化話術進行跨語言誘騙。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+      "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
      ]
     },
     {
-     "title": "美國壽險巨頭大都會人壽證實遭駭洩密",
+     "title": "歐盟法院撤銷輝達案審查，仍保監管權",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國壽險與金融巨頭大都會人壽（MetLife）12 月 15 日證實，該公司用於管理雇主團體醫療與牙科保險的美國福利入口網站於 11 月遭到駭客入侵，導致平台內的客戶與員工資料外洩。大都會人壽在發現異常後已緊急將受影響系統下線處理並通報執法單位，目前尚未發現外洩資料遭盜用，也預期不會對財務造成重大衝擊。"
+       "text": "歐盟普通法院裁定，歐盟執委會當初受理義大利請求、對輝達（Nvidia）7 億美元併購以色列新創 Run:ai 案啟動審查的程序無效，原因是義大利主管機關錯過了 15 個工作天的法定期限。不過法院同時明確背書，歐盟與各國監管機構未來仍有權審查營收未達門檻的「殺手級併購（大企業買下規模還小但具潛力的新創，以消除未來競爭）」。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "近期金融與保險業接連傳出遭 AI 輔助的自動化網攻鎖定，這類平台往往存有大量個資、醫療與付款紀錄，也提醒一般民眾與企業對保險理賠平台應提高資安警覺與帳密保護。"
+       "text": "雖然這筆早已過關的併購案不受影響，但判決替科技巨頭併購 AI 新創劃下新紅線：就算被買的公司營收還很小，只要主管機關在期限內出手，一樣逃不過歐洲的反壟斷審查。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/"
+      "https://curia.europa.eu/site/jcms/p1_1000091168",
+      "https://live.euronext.com/en/financial-news/eu-has-right-vet-small-deals-was-too-late-nvidia-case-court-says"
      ]
     },
     {
-     "title": "SpaceX擬停飛舊船，太空現載具荒",
+     "title": "美四州告美中AI業者，求停高風險模型",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "外媒 12 月 14 日引述《Ars Technica》調查報導指出，美國太空總署（NASA）先前已把多項私人太空人任務核發給 Axiom Space 與 Voyager 等民營公司，但這兩家業者至今仍未與 SpaceX 簽妥「乘龍號（Crew Dragon，目前美國唯一現役載人前往國際太空站的商業飛船）」運輸合約。主因是 SpaceX 計畫最快在 2028 年逐步汰除乘龍號、全力轉向研發下一代星艦（Starship），而波音星際客機又遲遲未能全面商轉。"
+       "text": "美國肯塔基、新罕布夏、新墨西哥與羅德島四州檢察總長在聯邦法院聯手提告，將 OpenAI、Anthropic、Google、Meta、SpaceX，以及中國的阿里巴巴、DeepSeek 等九家美中 AI 企業列為被告。他們不求償罰金，而是要求法院發出禁制令，在建立獨立第三方安全驗證前，暫停訓練與釋出「高風險前沿模型（目前能力最強、仍在探索極限的新一代 AI 系統）」。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "民間太空旅遊與軌道實驗正要起飛，卻卡在載具青黃不接的瓶頸，未來一兩年商業太空站與微重力生技實驗的時程恐怕都會受到拖延。"
+       "text": "這是美國地方政府首度把未受驗證的高階 AI 研發比喻為「超危險活動」並訴諸法院喊卡，未來幾個月若法院受理或開庭，可能直接牽動美中大廠新模型的發布時程。"
       }
      ],
      "sources": [
-      "https://gizmodo.com/the-space-industry-has-a-looming-problem-not-enough-rides-for-astronauts-2000852827"
+      "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+      "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
      ]
     }
    ]
@@ -91,51 +95,52 @@
    "name": "國際趨勢",
    "items": [
     {
-     "title": "澳洲央行近三十年首度拋售36噸黃金",
+     "title": "G20宣言缺巴西，氣候承諾首歸零",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "澳洲央行（RBA）12 月 15 日罕見揭露，已在 9 月底至 12 月初悄悄賣出約 36 公噸黃金，佔其總黃金儲備近半，這是該行自 1997 年以來首度賣金，套現約 72 億澳元（約新台幣 1,500 億元）並全數轉為外匯儲備（由央行持有的外國貨幣資產，方便危機時迅速調度）。副總裁肯特解釋，近年金價飆漲讓黃金在儲備中的佔比膨脹到 22%，流動性與波動風險過高，因此決定設定 10% 的新配置上限。"
+       "text": "在美國佛州舉行的 G20 領袖峰會落幕，白宮發布的《多拉爾宣言》打破歷來全體共識慣例，成為唯一沒有巴西簽署的聯合聲明。巴西總統魯拉痛批這份文件是 18 年來首度隻字不提氣候變遷與能源轉型，且巴西外交部也反對美方將供應鏈勞動條文當成單邊課徵關稅的理由。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "各國央行前幾年大舉買金避險，如今澳洲率先因「漲太多、怕危機時不好變現」而獲利了結，可能帶動其他央行重新檢視黃金與美元等外匯的配置比例，牽動未來幾個月的國際金價走勢。"
+       "text": "全球最大經濟體與主要新興國家在氣候與貿易規則上公開決裂，意味著接下來幾個月的跨國減碳合作與關稅談判將更難取得多邊共識，企業面臨的各國規範會更分歧。"
       }
      ],
      "sources": [
-      "https://www.rba.gov.au/speeches/2026/sp-ag-2026-12-15.html"
+      "https://www.climatechangenews.com/2026/12/16/lula-slams-us-led-g20-summit-for-ignoring-climate-change-as-risks-rise/"
      ]
     },
     {
-     "title": "加巴墨G20場邊結盟抗衡美國關稅",
+     "title": "伊朗軍方下令分階段突圍美軍海上封鎖",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "在美國佛州舉行的 20 國集團（G20）峰會場邊，加拿大總理卡尼、巴西總統魯拉與墨西哥總統薛恩鮑姆 12 月 15 日宣布啟動三邊合作架構，將擴大貿易投資、強化「關鍵礦產（指電動車電池與晶片製造不可或缺的稀土、鋰、鎳等原料）」供應鏈韌性，並重申支持世界貿易組織（WTO）的多邊規則。面對美國威脅明年 1 月起對加拿大汽車課徵 50% 關稅，卡尼也強硬表態絕不會為了保護美國汽車業而簽署不利加國的協議。"
+       "text": "伊朗最高國家安全委員會秘書雷扎伊（Mohsen Rezaei）公開表示，伊朗武裝部隊已接獲正式命令，將依照預定時程分階段打破美國實施的「海上封鎖（派軍艦攔截進出港口的船隻，藉此切斷原油出口與貿易）」。伊朗軍方高層也警告，若美軍艦艇在波斯灣與荷姆茲海峽一帶逼近過近，不排除發動先制打擊。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "美國的關稅大棒正迫使原本各自談判的貿易夥伴抱團取暖，北美與拉美供應鏈若出現重組與關稅報復，將直接影響台灣汽車零組件與電子業在美洲的設廠與出貨成本。"
+       "text": "這項命令讓美伊對峙從經濟圍堵升高到直接軍事摩擦的邊緣，未來幾個月若波斯灣航運受阻，全球油價、海運保費與能源進口國的通膨壓力都可能再度升溫。"
       }
      ],
      "sources": [
-      "https://www.cbc.ca/news/politics/carney-canada-brazil-mexico-g20-9.7462546"
+      "https://www.arabnews.com/middle-east/iranian-army-official-warns-of-attacks-on-us-ships-enforcing-blockade-3016708"
      ]
     },
     {
-     "title": "供過於求蓋過戰火，油價跌至四個月低點",
+     "title": "英擬改BBC收費，後年起家戶普徵",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "據《路透社》報導，儘管中東荷姆茲海峽仍有航運遇襲風險，國際油價 12 月 15 日依然下挫約 2% 並創下四個月新低，「布蘭特原油（Brent crude，全球最重要的國際油價基準）」跌向每桶 82.86 美元，西德州原油也跌近 75.81 美元。市場人士指出，投資人更擔心全球經濟成長放緩以及 2027 年可能出現的原油供過於求，壓過了地緣衝突帶來的短期斷供焦慮。"
+       "text": "英國政府宣布改革公共廣播公司 BBC 的財源制度，預計 2028 年起廢除現行每年 180 英鎊的「電視執照費」，改為無論家裡有沒有看電視或用 BBC 串流，所有家庭一律每年繳納 150 英鎊的「國家媒體費」。政府同時規劃為低收入與無數位設備家庭提供 100 英鎊的基本方案與補助。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "油價走弱有助於在未來幾個月替全球通膨降溫、減輕各國央行的升息壓力，對高度仰賴能源進口的台灣來說，也有助於舒緩發電成本與民生油價負擔。"
+       "text": "隨著串流平台普及，越來越多年輕家庭不看傳統電視而免繳執照費，英國選擇改採「全民分攤」救公共媒體，這個做法也將成為各國討論數位時代公廣財源的重要參考。"
       }
      ],
      "sources": [
-      "https://www.globalbankingandfinance.com/oil-prices-fall-four-month-low-demand-worries-outweigh/"
+      "https://www.theguardian.com/media/2026/dec/16/bbc-calculates-better-off-new-funding-plans-licence-fee",
+      "https://live.euronext.com/en/financial-news/britain-replace-bbc-licence-ps150-household-levy-2028"
      ]
     }
    ]
