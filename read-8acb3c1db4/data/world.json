@@ -1,92 +1,91 @@
 {
- "date": "2026-12-17",
- "one_line": "AI自研與監管角力升溫，G20裂痕與波斯灣對峙牽動全球政經",
+ "date": "2026-12-18",
+ "one_line": "AI基建與晶片管制持續升溫，全球政經與央行政策出現新分歧。",
  "sections": [
   {
    "name": "科技新知",
    "items": [
     {
-     "title": "SpaceX傳攜手博通自研AI晶片",
+     "title": "美光砸250億美元赴紐約建封裝廠",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "據路透社引述知情人士報導，馬斯克旗下的太空公司 SpaceX 正與晶片設計大廠博通（Broadcom）合作開發自研 AI 晶片，最快 2028 年中量產，不過設計定案可能延至 2029 年。報導指出，這款晶片預計交由台積電代工，而非馬斯克體系在德州的自建晶圓廠。"
+       "text": "記憶體大廠美光（Micron）於12月17日宣布，將投資250億美元在美國紐約州馬西（Marcy）興建該公司在美首座先進封裝廠，專門生產用於AI伺服器的高頻寬記憶體（HBM，一種把多顆記憶體晶片垂直堆疊以加快傳輸速度的技術）。新廠預計2031年全面量產，美光同時與碳化矽大廠Wolfspeed達成協議，租用鄰近無塵室於2028年先啟動研發與試產線。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這代表繼 Google、Meta 等科技巨頭後，連太空與衛星網路業者也想擺脫對輝達（Nvidia）的依賴；若消息屬實，台積電先進製程（用來製造高階運算晶片的精密工藝）的長線訂單將再添大客戶。"
+       "text": "目前全球AI晶片的高頻寬記憶體先進封裝高度仰賴亞洲供應鏈，台灣更是核心重鎮；美光在美國打造從晶圓到封裝的一條龍產線，代表美國半導體在地化正從前端製造延伸至關鍵封裝環節。"
       }
      ],
      "sources": [
-      "https://live.euronext.com/en/financial-news/exclusive-spacex-developing-house-ai-chip-broadcom-sources-say",
-      "https://www.investing.com/news/stock-market-news/spacex-partners-with-broadcom-to-develop-custom-ai-chip-reuters-reports-5091145"
+      "https://www.globenewswire.com/news-release/2026/12/17/3423625/14450/en/micron-to-invest-25-billion-in-marcy-new-york-for-its-first-u-s-advanced-packaging-site-for-high-bandwidth-memory.html",
+      "https://esd.ny.gov/esd-media-center/press-releases/micron-doubles-down-new-york-governor-hochul-announces-micron"
      ]
     },
     {
-     "title": "Adobe修圖軟體可一鍵關閉AI",
+     "title": "美預告AI晶片將強制內建遠端鎖死",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "Adobe 宣布在 Photoshop 與 Lightroom 桌面及網頁版新增總開關，讓用戶在設定中直接關閉「生成式 AI（能自動畫出新畫面或填補背景的人工智慧）」功能，明年起也將陸續擴大至 Illustrator 與 Premiere Pro。關閉後，自動填圖與擴圖按鈕會反灰停用，但原本的智慧選取與去背遮罩仍可正常使用。"
+       "text": "美國商務部長盧特尼克（Howard Lutnick）12月17日在參議院聽證會上表示，商務部正草擬新規，預計未來幾週到一個月內公布，要求輝達等晶片業者在受出口管制的AI晶片中內建「位置驗證軟體」與遠端鎖死（kill switch）機制。這項技術類似GPS定位控管，一旦晶片被走私進入中國，系統就會自動鎖死使其報廢。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "先前許多攝影師與媒體機構（如《紐約時報》）擔心修圖軟體默默加入 AI 改動會影響新聞可信度與版權認定，這次讓創作人能自己決定要不要讓 AI 介入日常工作。"
+       "text": "輝達過去曾公開反對在晶片內建遠端開關，如今美國政府擬直接立法強制執行，不僅可能改變高階晶片的軟硬體設計標準，也將讓台灣與亞洲的伺服器代工及物流體系面臨更嚴格的合規查核。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch/"
+      "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
      ]
     },
     {
-     "title": "三大AI平台聯手瓦解俄軍假徵兵網",
+     "title": "Anthropic傳舉債買輝達晶片",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "AI 公司 Anthropic、OpenAI 與 Meta 聯手公布調查，他們聯手封鎖了一批由莫斯科軟體公司掩護的帳號，這組至少 52 人的團隊專門利用聊天機器人與社群廣告招募外國人赴俄。該集團鎖定非洲與拉丁美洲約 20 個低收入國家的求職者，以高額簽約金與司機、水電工等高薪平民職缺為餌，實則將人騙往烏克蘭前線作戰。"
+       "text": "據報導，AI新創Anthropic正與高盛、阿波羅全球管理及黑石集團等華爾街機構進行早期談判，計畫籌措約170億美元的資產擔保貸款（以買來的實體晶片作為抵押品的借款），專門用來採購輝達AI晶片以擴充算力。這筆交易尚未最終拍板，若成局將是輝達今年稍早推出5000億美元AI基建融資平台後的首宗大型落地案。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這是罕見由多家競爭中的 AI 業者同步出手打擊跨國假徵才與戰場詐騙的案例，也顯示詐騙與情報單位正大量用 AI 翻譯與自動化話術進行跨語言誘騙。"
+       "text": "過去AI公司買晶片多靠創投或科技巨頭注資，如今開始走向華爾街大額舉債並以晶片本身作擔保，顯示AI軍備競賽已進入高度金融槓桿化的新階段，但也引發市場對未來算力折舊風險的關注。"
       }
      ],
      "sources": [
-      "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+      "https://qz.com/how-anthropic-got-to-a-17-billion-loan-for-nvidia-chips-a-timeline"
      ]
     },
     {
-     "title": "歐盟法院撤銷輝達案審查，仍保監管權",
+     "title": "Mistral推兩款開源AI新模型",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "歐盟普通法院裁定，歐盟執委會當初受理義大利請求、對輝達（Nvidia）7 億美元併購以色列新創 Run:ai 案啟動審查的程序無效，原因是義大利主管機關錯過了 15 個工作天的法定期限。不過法院同時明確背書，歐盟與各國監管機構未來仍有權審查營收未達門檻的「殺手級併購（大企業買下規模還小但具潛力的新創，以消除未來競爭）」。"
+       "text": "法國AI新創Mistral於12月17日發表兩款全新開源權重模型（開放模型參數供企業下載部署）Mistral Flash 5與Mistral Nano，均與輝達合作從頭訓練並支援高達100萬字元的超長上下文處理。其中體積較小的Nano模型只需單顆輝達H100晶片即可運行，大型的Flash 5則主打效能可比肩中國DeepSeek的模型，且大幅壓低企業使用成本。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "雖然這筆早已過關的併購案不受影響，但判決替科技巨頭併購 AI 新創劃下新紅線：就算被買的公司營收還很小，只要主管機關在期限內出手，一樣逃不過歐洲的反壟斷審查。"
+       "text": "在中國開源AI模型以低價搶市之際，歐洲代表性AI公司選擇攜手輝達推出高效能低價模型，讓台灣企業在導入在地化AI時，除了美中兩大陣營外多了一個高性價比的歐洲選項。"
       }
      ],
      "sources": [
-      "https://curia.europa.eu/site/jcms/p1_1000091168",
-      "https://live.euronext.com/en/financial-news/eu-has-right-vet-small-deals-was-too-late-nvidia-case-court-says"
+      "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "https://mistral.ai/news/mistral-5/"
      ]
     },
     {
-     "title": "美四州告美中AI業者，求停高風險模型",
+     "title": "核融合新創轉攻癌症療法獲募資",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國肯塔基、新罕布夏、新墨西哥與羅德島四州檢察總長在聯邦法院聯手提告，將 OpenAI、Anthropic、Google、Meta、SpaceX，以及中國的阿里巴巴、DeepSeek 等九家美中 AI 企業列為被告。他們不求償罰金，而是要求法院發出禁制令，在建立獨立第三方安全驗證前，暫停訓練與釋出「高風險前沿模型（目前能力最強、仍在探索極限的新一代 AI 系統）」。"
+       "text": "核融合新創Marathon Fusion於12月17日宣布完成2500萬美元A輪募資，將把研發重心先轉向醫療領域，開發小型核融合裝置來生產醫用放射性同位素「錒-225」（Actinium-225，一種能精準殺死癌細胞、目前全球極度短缺的靶向抗癌藥物原料）。該公司表示，將先靠醫療同位素的商業營收作為過渡，再逐步實現大型核融合發電廠的長期目標。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這是美國地方政府首度把未受驗證的高階 AI 研發比喻為「超危險活動」並訴諸法院喊卡，未來幾個月若法院受理或開庭，可能直接牽動美中大廠新模型的發布時程。"
+       "text": "商用核融合發電往往需耗時十數年才能獲利，這家新創示範了如何先切入高單價的精準抗癌醫療市場來支撐技術研發，也讓核融合技術有機會比預期更早走進一般人的醫療生活。"
       }
      ],
      "sources": [
-      "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
-      "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
+      "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/"
      ]
     }
    ]
@@ -95,52 +94,37 @@
    "name": "國際趨勢",
    "items": [
     {
-     "title": "G20宣言缺巴西，氣候承諾首歸零",
+     "title": "菲律賓副總統薩拉彈劾成立遭免職",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "在美國佛州舉行的 G20 領袖峰會落幕，白宮發布的《多拉爾宣言》打破歷來全體共識慣例，成為唯一沒有巴西簽署的聯合聲明。巴西總統魯拉痛批這份文件是 18 年來首度隻字不提氣候變遷與能源轉型，且巴西外交部也反對美方將供應鏈勞動條文當成單邊課徵關稅的理由。"
+       "text": "菲律賓參議院於12月17日以15票贊成、4票反對，裁定副總統薩拉．杜特蒂（Sara Duterte）在累積不明財產與背棄公眾信任案中彈劾罪名成立，不僅立即解除其副總統職務，更永久剝奪她未來擔任任何公職的資格。這場彈劾案源自她與現任總統小馬可仕的政治決裂，判決也宣告她無緣角逐2028年總統大選。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "全球最大經濟體與主要新興國家在氣候與貿易規則上公開決裂，意味著接下來幾個月的跨國減碳合作與關稅談判將更難取得多邊共識，企業面臨的各國規範會更分歧。"
+       "text": "菲律賓是台灣南方重要鄰國且位處南海戰略要衝，立場較親美的小馬可仕陣營透過此次判決重挫立場較親中的杜特蒂家族勢力，將牽動未來幾年菲國政局與印太區域的安全態勢。"
       }
      ],
      "sources": [
-      "https://www.climatechangenews.com/2026/12/16/lula-slams-us-led-g20-summit-for-ignoring-climate-change-as-risks-rise/"
+      "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth",
+      "https://www.independent.co.uk/asia/southeast-asia/philippines-sara-duterte-impeached-guilty-verdict-b3104341.html"
      ]
     },
     {
-     "title": "伊朗軍方下令分階段突圍美軍海上封鎖",
+     "title": "英國央行意外凍漲，與歐央分道揚鑣",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "伊朗最高國家安全委員會秘書雷扎伊（Mohsen Rezaei）公開表示，伊朗武裝部隊已接獲正式命令，將依照預定時程分階段打破美國實施的「海上封鎖（派軍艦攔截進出港口的船隻，藉此切斷原油出口與貿易）」。伊朗軍方高層也警告，若美軍艦艇在波斯灣與荷姆茲海峽一帶逼近過近，不排除發動先制打擊。"
+       "text": "英國央行（BoE）於12月17日以5比4的微弱票數差距，意外宣布維持基準利率在4.0%不變，打破市場原先普遍預期將連續升息的看法；儘管英國通膨仍達3.6%，央行仍決定先觀察近期能源價格回落後的數據再作打算。同日稍早，歐洲央行（ECB）則如預期升息1碼至2.75%，顯示歐英兩大央行在年底抗通膨步調上出現分歧。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這項命令讓美伊對峙從經濟圍堵升高到直接軍事摩擦的邊緣，未來幾個月若波斯灣航運受阻，全球油價、海運保費與能源進口國的通膨壓力都可能再度升溫。"
+       "text": "利率走向直接影響匯率與企業融資成本，英國央行意外按兵不動導致英鎊走軟，投資人接下來幾個月須密切留意歐美英各國利率落差對全球資金流動與台灣股匯市的影響。"
       }
      ],
      "sources": [
-      "https://www.arabnews.com/middle-east/iranian-army-official-warns-of-attacks-on-us-ships-enforcing-blockade-3016708"
-     ]
-    },
-    {
-     "title": "英擬改BBC收費，後年起家戶普徵",
-     "body": [
-      {
-       "label": "發生什麼:",
-       "text": "英國政府宣布改革公共廣播公司 BBC 的財源制度，預計 2028 年起廢除現行每年 180 英鎊的「電視執照費」，改為無論家裡有沒有看電視或用 BBC 串流，所有家庭一律每年繳納 150 英鎊的「國家媒體費」。政府同時規劃為低收入與無數位設備家庭提供 100 英鎊的基本方案與補助。"
-      },
-      {
-       "label": "為什麼值得知道:",
-       "text": "隨著串流平台普及，越來越多年輕家庭不看傳統電視而免繳執照費，英國選擇改採「全民分攤」救公共媒體，這個做法也將成為各國討論數位時代公廣財源的重要參考。"
-      }
-     ],
-     "sources": [
-      "https://www.theguardian.com/media/2026/dec/16/bbc-calculates-better-off-new-funding-plans-licence-fee",
-      "https://live.euronext.com/en/financial-news/britain-replace-bbc-licence-ps150-household-levy-2028"
+      "https://global.morningstar.com/en-gb/economy/bank-england-delivers-surprise-interest-rate-hold",
+      "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
      ]
     }
    ]
