@@ -2,11 +2,11 @@
   "format": "shinken-phone-update",
   "version": 1,
   "android": {
-    "versionCode": 71,
-    "versionName": "1.1.68",
-    "url": "https://lovanddes.github.io/shinken-phone/update/shinken-phone-1.1.68.apk",
-    "sha256": "2a196f005dc15dfdd164d6801170f5e2053de0aaa341584c475243b3040aad89",
-    "notes": "黑名單頁整頁可以往下捲了,字級放大時也看得到「已封鎖號碼」清單;標題改成「黑名單」不再被切掉",
-    "date": "2026-12-16"
+    "versionCode": 72,
+    "versionName": "1.1.69",
+    "url": "https://lovanddes.github.io/shinken-phone/update/shinken-phone-1.1.69.apk",
+    "sha256": "ab19797c2c853e2cdd080b8d0479130870d86975076e366faeb817e225844ab7",
+    "notes": "通話記錄頁上方的按鈕文字縮短(全部、未接),字體放大時黑名單按鈕比較不會掉到第二行。",
+    "date": "2026-12-18"
   }
 }
