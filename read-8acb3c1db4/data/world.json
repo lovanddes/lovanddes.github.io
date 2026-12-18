@@ -1,91 +1,90 @@
 {
- "date": "2026-12-18",
- "one_line": "AI基建與晶片管制持續升溫，全球政經與央行政策出現新分歧。",
+ "date": "2026-12-19",
+ "one_line": "美擴大AI晶片黑名單含台廠，日升息創高且歐重罰TikTok",
  "sections": [
   {
    "name": "科技新知",
    "items": [
     {
-     "title": "美光砸250億美元赴紐約建封裝廠",
+     "title": "Google推Gemini新模型",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "記憶體大廠美光（Micron）於12月17日宣布，將投資250億美元在美國紐約州馬西（Marcy）興建該公司在美首座先進封裝廠，專門生產用於AI伺服器的高頻寬記憶體（HBM，一種把多顆記憶體晶片垂直堆疊以加快傳輸速度的技術）。新廠預計2031年全面量產，美光同時與碳化矽大廠Wolfspeed達成協議，租用鄰近無塵室於2028年先啟動研發與試產線。"
+       "text": "Google DeepMind 於 12 月 18 日發表新 AI 模型 Gemini Helium，主打高速度與低成本，專為寫程式、文件分析與平行運作「子代理人」（subagents，指能同時分頭處理不同小任務的 AI 助手）等高用量工作設計。官方表示，它的智慧表現可比擬前代高階模型 Gemini Hydrogen，但輸出文字量（tokens）減少超過 40%，能幫開發者省下約 20% 到 30% 的寫程式成本。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "目前全球AI晶片的高頻寬記憶體先進封裝高度仰賴亞洲供應鏈，台灣更是核心重鎮；美光在美國打造從晶圓到封裝的一條龍產線，代表美國半導體在地化正從前端製造延伸至關鍵封裝環節。"
+       "text": "對台灣企業與上班族來說，導入 AI 寫程式或自動化辦公時，費用與反應速度常是最大門檻；這波「降價不降智」將加速 AI 助理普及到日常工作。"
       }
      ],
      "sources": [
-      "https://www.globenewswire.com/news-release/2026/12/17/3423625/14450/en/micron-to-invest-25-billion-in-marcy-new-york-for-its-first-u-s-advanced-packaging-site-for-high-bandwidth-memory.html",
-      "https://esd.ny.gov/esd-media-center/press-releases/micron-doubles-down-new-york-governor-hochul-announces-micron"
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
      ]
     },
     {
-     "title": "美預告AI晶片將強制內建遠端鎖死",
+     "title": "美列47實體黑名單，含台灣業者",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國商務部長盧特尼克（Howard Lutnick）12月17日在參議院聽證會上表示，商務部正草擬新規，預計未來幾週到一個月內公布，要求輝達等晶片業者在受出口管制的AI晶片中內建「位置驗證軟體」與遠端鎖死（kill switch）機制。這項技術類似GPS定位控管，一旦晶片被走私進入中國，系統就會自動鎖死使其報廢。"
+       "text": "美國商務部工業與安全局（BIS）於 12 月 18 日將橫跨 12 個國家與地區的 47 個實體列入出口管制「實體清單」（Entity List，即美國貿易黑名單），當中包含台灣、新加坡與印尼等地的雲端及科技業者。美方指出，這些業者涉嫌協助將先進 AI 晶片與高階伺服器轉運至受限地區，或透過遠端雲端算力（cloud computing，透過網路租用遠端電腦運算資源）規避管制。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "輝達過去曾公開反對在晶片內建遠端開關，如今美國政府擬直接立法強制執行，不僅可能改變高階晶片的軟硬體設計標準，也將讓台灣與亞洲的伺服器代工及物流體系面臨更嚴格的合規查核。"
+       "text": "台灣多家業者這次名列其中，顯示美國查緝 AI 晶片轉運已從實體貨運擴大到「雲端租用算力」，台灣伺服器與雲端供應鏈的合規審查壓力將明顯升溫。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
+      "https://www.aa.com.tr/en/economy/us-adds-47-entities-individuals-to-export-blacklist/4164195",
+      "https://mlq.ai/news/us-commerce-department-blacklists-47-entities-including-megaspeed-indonesia-over-chip-diversion/"
      ]
     },
     {
-     "title": "Anthropic傳舉債買輝達晶片",
+     "title": "歐盟重罰TikTok 19.1億歐元",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "據報導，AI新創Anthropic正與高盛、阿波羅全球管理及黑石集團等華爾街機構進行早期談判，計畫籌措約170億美元的資產擔保貸款（以買來的實體晶片作為抵押品的借款），專門用來採購輝達AI晶片以擴充算力。這筆交易尚未最終拍板，若成局將是輝達今年稍早推出5000億美元AI基建融資平台後的首宗大型落地案。"
+       "text": "歐盟執委會於 12 月 17 日依《數位服務法》（DSA，歐盟用來規範大型網路平台內容與演算法責任的法律）對 TikTok 開出創紀錄的 19.1 億歐元罰單。歐盟認定其無限下滑、自動播放與高度個人化推薦等「成癮設計」如同 24 小時吃角子老虎機，危害未成年人身心健康，並勒令在 2027 年 5 月底前提出改版計畫，包含關閉無限下滑功能；TikTok 則表示不服並將提出上訴。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "過去AI公司買晶片多靠創投或科技巨頭注資，如今開始走向華爾街大額舉債並以晶片本身作擔保，顯示AI軍備競賽已進入高度金融槓桿化的新階段，但也引發市場對未來算力折舊風險的關注。"
+       "text": "這是全球政府首次以天價罰款直接要求短影音平台「修改產品設計」，未來各國主管機關與其他社群平台是否跟進，將直接改變大眾滑手機的日常體驗。"
       }
      ],
      "sources": [
-      "https://qz.com/how-anthropic-got-to-a-17-billion-loan-for-nvidia-chips-a-timeline"
+      "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
+      "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission"
      ]
     },
     {
-     "title": "Mistral推兩款開源AI新模型",
+     "title": "加州理工用量子電腦模擬對撞",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "法國AI新創Mistral於12月17日發表兩款全新開源權重模型（開放模型參數供企業下載部署）Mistral Flash 5與Mistral Nano，均與輝達合作從頭訓練並支援高達100萬字元的超長上下文處理。其中體積較小的Nano模型只需單顆輝達H100晶片即可運行，大型的Flash 5則主打效能可比肩中國DeepSeek的模型，且大幅壓低企業使用成本。"
+       "text": "美國加州理工學院（Caltech）研究團隊於 12 月 18 日公布突破性成果，成功在量子電腦（quantum computer，利用量子力學原理進行高速運算的新型電腦）上模擬高能次原子粒子對撞過程。這類物理模擬過去因計算量過於龐大，連傳統超級電腦都難以完整處理。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "在中國開源AI模型以低價搶市之際，歐洲代表性AI公司選擇攜手輝達推出高效能低價模型，讓台灣企業在導入在地化AI時，除了美中兩大陣營外多了一個高性價比的歐洲選項。"
+       "text": "這項研究證明量子電腦已開始能解決傳統電腦束手無策的複雜科學運算，長遠來看將加速新材料、藥物研發與基礎物理的突破。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "https://mistral.ai/news/mistral-5/"
+      "https://www.caltech.edu/about/news/breakthrough-simulation-of-high-energy-particle-collisions-on-a-quantum-computer"
      ]
     },
     {
-     "title": "核融合新創轉攻癌症療法獲募資",
+     "title": "EFF推外掛關Google AI摘要",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "核融合新創Marathon Fusion於12月17日宣布完成2500萬美元A輪募資，將把研發重心先轉向醫療領域，開發小型核融合裝置來生產醫用放射性同位素「錒-225」（Actinium-225，一種能精準殺死癌細胞、目前全球極度短缺的靶向抗癌藥物原料）。該公司表示，將先靠醫療同位素的商業營收作為過渡，再逐步實現大型核融合發電廠的長期目標。"
+       "text": "美國數位權利組織電子前線基金會（EFF）於 12 月 17 至 18 日推出免費瀏覽器外掛「Just the Links」，讓一般用戶能一鍵隱藏 Google 與 Bing 搜尋結果最上方的 AI 摘要。此前 Google 剛與美國聯邦貿易委員會（FTC）達成 10 億美元和解協議，僅同意讓學校關閉搜尋中的 AI 功能，EFF 因此呼籲 Google 把選擇權還給所有使用者。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "商用核融合發電往往需耗時十數年才能獲利，這家新創示範了如何先切入高單價的精準抗癌醫療市場來支撐技術研發，也讓核融合技術有機會比預期更早走進一般人的醫療生活。"
+       "text": "許多台灣上班族查資料時也常困擾於搜尋頁面被 AI 摘要佔滿、甚至偶爾出錯，這類工具反映出用戶對「回歸純粹網頁連結」的需求正在升溫。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/"
+      "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
      ]
     }
    ]
@@ -94,37 +93,51 @@
    "name": "國際趨勢",
    "items": [
     {
-     "title": "菲律賓副總統薩拉彈劾成立遭免職",
+     "title": "日本央行升息至1.5%創31年高",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "菲律賓參議院於12月17日以15票贊成、4票反對，裁定副總統薩拉．杜特蒂（Sara Duterte）在累積不明財產與背棄公眾信任案中彈劾罪名成立，不僅立即解除其副總統職務，更永久剝奪她未來擔任任何公職的資格。這場彈劾案源自她與現任總統小馬可仕的政治決裂，判決也宣告她無緣角逐2028年總統大選。"
+       "text": "日本央行於 12 月 18 日以 7 比 2 的投票結果決議升息 1 碼（0.25 個百分點），將基準利率調高至 1.50%，創下 31 年來新高，也是今年第 3 度升息。總裁植田和男強調日圓疲軟與進口能源成本推升物價壓力，並暗示 2027 年仍有進一步緊縮的空間，不過日圓兌美元匯率仍維持在 161 附近震盪。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "菲律賓是台灣南方重要鄰國且位處南海戰略要衝，立場較親美的小馬可仕陣營透過此次判決重挫立場較親中的杜特蒂家族勢力，將牽動未來幾年菲國政局與印太區域的安全態勢。"
+       "text": "日本利率持續走高但日圓尚未明顯轉強，未來幾個月將持續牽動亞洲資金流向、企業借貸成本，以及台灣民眾赴日旅遊與採購的匯率成本。"
       }
      ],
      "sources": [
-      "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth",
-      "https://www.independent.co.uk/asia/southeast-asia/philippines-sara-duterte-impeached-guilty-verdict-b3104341.html"
+      "https://www.bnnbloomberg.ca/business/economics/2026/12/18/global-central-banks-enter-2027-at-different-hike-speeds/"
      ]
     },
     {
-     "title": "英國央行意外凍漲，與歐央分道揚鑣",
+     "title": "美國會推翻川普否決強迫公開檔案",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "英國央行（BoE）於12月17日以5比4的微弱票數差距，意外宣布維持基準利率在4.0%不變，打破市場原先普遍預期將連續升息的看法；儘管英國通膨仍達3.6%，央行仍決定先觀察近期能源價格回落後的數據再作打算。同日稍早，歐洲央行（ECB）則如預期升息1碼至2.75%，顯示歐英兩大央行在年底抗通膨步調上出現分歧。"
+       "text": "美國眾議院與參議院於 12 月中下旬以跨黨派壓倒性票數，推翻總統川普對《艾普斯坦檔案透明法案 II》的否決權，成為川普第二任期內國會首次成功推翻總統否決。該法要求美國司法部公開已故性犯罪富豪艾普斯坦案的剩餘未分類文件，不過司法部長隨後暗示可能就法案合憲性在法院提出挑戰。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "利率走向直接影響匯率與企業融資成本，英國央行意外按兵不動導致英鎊走軟，投資人接下來幾個月須密切留意歐美英各國利率落差對全球資金流動與台灣股匯市的影響。"
+       "text": "在共和黨掌握國會多數的情況下仍出現罕見的跨黨派反彈，顯示美國執政黨內部裂痕浮現，將影響未來幾個月華府重大法案與人事案的推動。"
       }
      ],
      "sources": [
-      "https://global.morningstar.com/en-gb/economy/bank-england-delivers-surprise-interest-rate-hold",
-      "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+      "https://www.theguardian.com/us-news/2026/dec/18/trump-epstein-files-transparency-bill-explained-what-happens-now"
+     ]
+    },
+    {
+     "title": "歐洲軍工巨頭籲保住4千億歐元預算",
+     "body": [
+      {
+       "label": "發生什麼:",
+       "text": "空中巴士（Airbus）、貝宜系統（BAE Systems）、紳寶（Saab）與勞斯萊斯（Rolls-Royce）等歐洲國防與航太企業領袖，於 12 月 18 日透過產業協會聯合呼籲歐盟領袖拒絕刪減 2028 至 2034 年的長期預算提案。他們警告，若縮減規模達 4,000 億歐元的「歐洲競爭力基金」（European Competitiveness Fund）與科研經費，將削弱歐洲在國防與關鍵科技上的戰略自主權。"
+      },
+      {
+       "label": "為什麼值得知道:",
+       "text": "這場預算攻防將決定未來數年歐洲政府對航太、軍工與高科技的投資力道，也反映歐洲在美中競爭與地緣衝突下，正加速把產業政策與國家安全綁在一起。"
+      }
+     ],
+     "sources": [
+      "https://www.globalbankingandfinance.com/defence-aerospace-chiefs-urge-eu-reduce-tech-research/"
      ]
     }
    ]
