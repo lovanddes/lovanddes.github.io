@@ -1,90 +1,88 @@
 {
- "date": "2026-12-19",
- "one_line": "美擴大AI晶片黑名單含台廠，日升息創高且歐重罰TikTok",
+ "date": "2026-12-20",
+ "one_line": "AI改寫職場與研發規則，全球地緣與資安風險同步升溫。",
  "sections": [
   {
    "name": "科技新知",
    "items": [
     {
-     "title": "Google推Gemini新模型",
+     "title": "Anthropic封鎖AI預訓練研究",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "Google DeepMind 於 12 月 18 日發表新 AI 模型 Gemini Helium，主打高速度與低成本，專為寫程式、文件分析與平行運作「子代理人」（subagents，指能同時分頭處理不同小任務的 AI 助手）等高用量工作設計。官方表示，它的智慧表現可比擬前代高階模型 Gemini Hydrogen，但輸出文字量（tokens）減少超過 40%，能幫開發者省下約 20% 到 30% 的寫程式成本。"
+       "text": "AI公司Anthropic宣布，自下一版旗艦模型Claude Opus起，將全面封鎖外部用戶詢問「預訓練」（訓練大型語言模型最底層、決定AI基礎能力的核心階段）相關技術問題，但自家內部研究團隊不受此限。該公司共同創辦人辯稱，這是為了防止算力加速漏洞引發失控風險並防範中國取得技術，但不少新創業者批評此舉是假借安全名義打壓競爭對手。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "對台灣企業與上班族來說，導入 AI 寫程式或自動化辦公時，費用與反應速度常是最大門檻；這波「降價不降智」將加速 AI 助理普及到日常工作。"
+       "text": "這場爭議凸顯AI巨頭正從過去的開放研究轉向築起技術高牆，未來全球開發者與台灣新創團隊想藉助頂尖模型輔助研發基礎AI技術的門檻將會越來越高。"
       }
      ],
      "sources": [
-      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+      "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
      ]
     },
     {
-     "title": "美列47實體黑名單，含台灣業者",
+     "title": "美航管急推AI工具遭吹哨者示警",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國商務部工業與安全局（BIS）於 12 月 18 日將橫跨 12 個國家與地區的 47 個實體列入出口管制「實體清單」（Entity List，即美國貿易黑名單），當中包含台灣、新加坡與印尼等地的雲端及科技業者。美方指出，這些業者涉嫌協助將先進 AI 晶片與高階伺服器轉運至受限地區，或透過遠端雲端算力（cloud computing，透過網路租用遠端電腦運算資源）規避管制。"
+       "text": "任職美國聯邦航空總署（FAA）二十年的資深航管員向國會提交吹哨者報告，指出今年十一月在全美倉促上線的AI航線規劃工具「SMART系統」（一種分析天氣與航班數據來預測最佳航道的輔助軟體），多次給出與資深人員判斷或惡劣天氣警報相衝突的建議。他表示該系統非但沒減輕負擔，反而讓前線航管員感到混亂與挫折，不過美國運輸部強調人類航管員仍保有最終決定權。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "台灣多家業者這次名列其中，顯示美國查緝 AI 晶片轉運已從實體貨運擴大到「雲端租用算力」，台灣伺服器與雲端供應鏈的合規審查壓力將明顯升溫。"
+       "text": "這起事件提醒各國政府與企業，在航空、醫療等高風險領域導入AI輔助決策時，若未經充分磨合就急著全面上線，反而可能增添第一線人員的操作風險。"
       }
      ],
      "sources": [
-      "https://www.aa.com.tr/en/economy/us-adds-47-entities-individuals-to-export-blacklist/4164195",
-      "https://mlq.ai/news/us-commerce-department-blacklists-47-entities-including-megaspeed-indonesia-over-chip-diversion/"
+      "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
      ]
     },
     {
-     "title": "歐盟重罰TikTok 19.1億歐元",
+     "title": "美醫療雲端軟體疑遇資安問題大斷線",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "歐盟執委會於 12 月 17 日依《數位服務法》（DSA，歐盟用來規範大型網路平台內容與演算法責任的法律）對 TikTok 開出創紀錄的 19.1 億歐元罰單。歐盟認定其無限下滑、自動播放與高度個人化推薦等「成癮設計」如同 24 小時吃角子老虎機，危害未成年人身心健康，並勒令在 2027 年 5 月底前提出改版計畫，包含關閉無限下滑功能；TikTok 則表示不服並將提出上訴。"
+       "text": "全美超過一萬四千家醫療機構、約六萬五千名醫護人員使用的雲端管理平台AdvancedMD，因偵測到「資安疑慮」而主動將系統全面下線，截至今晨已中斷多日。這次停機波及電子病歷系統（EHR，數位化的病患就醫與用藥紀錄）、線上看診、電子處方箋與健保請款作業，迫使許多診所緊急退回手寫紙本作業。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這是全球政府首次以天價罰款直接要求短影音平台「修改產品設計」，未來各國主管機關與其他社群平台是否跟進，將直接改變大眾滑手機的日常體驗。"
+       "text": "醫療系統高度雲端化雖提升看診效率，但也讓單一軟體商的資安風波足以癱瘓上萬家診所的日常運作，對正在推動醫療數位轉型的台灣醫療院所也是一記警鐘。"
       }
      ],
      "sources": [
-      "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
-      "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission"
+      "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
      ]
     },
     {
-     "title": "加州理工用量子電腦模擬對撞",
+     "title": "印度推半導體2.0搶四成設計人才",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國加州理工學院（Caltech）研究團隊於 12 月 18 日公布突破性成果，成功在量子電腦（quantum computer，利用量子力學原理進行高速運算的新型電腦）上模擬高能次原子粒子對撞過程。這類物理模擬過去因計算量過於龐大，連傳統超級電腦都難以完整處理。"
+       "text": "印度電子與資訊科技部正式啟動「半導體2.0」計畫中的晶片設計項目，將由政府與創投基金共同出資扶植本土IC設計新創，現場並首度展示十款由印度自主設計、製程最先進達12奈米的晶片。印度政府目標在2032年拿下全球四成的晶片設計人才市佔率，並在2037年前培養出至少一家全球前五大無廠半導體公司（只負責設計晶片、交由晶圓廠代工的業者）。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這項研究證明量子電腦已開始能解決傳統電腦束手無策的複雜科學運算，長遠來看將加速新材料、藥物研發與基礎物理的突破。"
+       "text": "印度正從過去的軟體代工大國加速轉向搶攻半導體上游設計領域，未來與台灣IC設計業及晶圓代工供應鏈之間，既可能成為合作夥伴也將面臨人才與訂單競爭。"
       }
      ],
      "sources": [
-      "https://www.caltech.edu/about/news/breakthrough-simulation-of-high-energy-particle-collisions-on-a-quantum-computer"
+      "https://www.newindianexpress.com/business/2026/Dec/19/semicon-20-chip-design-to-be-top-priority"
      ]
     },
     {
-     "title": "EFF推外掛關Google AI摘要",
+     "title": "歐洲亞利安六號重排發射氣象衛星",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國數位權利組織電子前線基金會（EFF）於 12 月 17 至 18 日推出免費瀏覽器外掛「Just the Links」，讓一般用戶能一鍵隱藏 Google 與 Bing 搜尋結果最上方的 AI 摘要。此前 Google 剛與美國聯邦貿易委員會（FTC）達成 10 億美元和解協議，僅同意讓學校關閉搜尋中的 AI 功能，EFF 因此呼籲 Google 把選擇權還給所有使用者。"
+       "text": "歐洲航太發射服務商Arianespace在排除本週稍早發生的地面設備技術異常後，宣布重新安排旗下主力火箭「亞利安六號」（Ariane 6，歐洲新一代重型運載火箭）執行第11次任務，預定於法屬圭亞那當地時間19日晚間（台灣時間20日上午）升空。本次任務將把重達四公噸的歐洲新一代氣象衛星Metop-SG-B1送入距離地面約八百公里的極地軌道，專門用來監測大氣溫濕度、降雨與海面風場。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "許多台灣上班族查資料時也常困擾於搜尋頁面被 AI 摘要佔滿、甚至偶爾出錯，這類工具反映出用戶對「回歸純粹網頁連結」的需求正在升溫。"
+       "text": "全球極端氣候加劇，新一代高精準氣象衛星不僅關係到未來幾年的全球天氣預報與防災準確度，也象徵歐洲正持續鞏固自主太空發射與觀測能力。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+      "https://newsroom.arianespace.com/mission-va272-ariane-6-launch-rescheduled-for-december-19-2026/"
      ]
     }
    ]
@@ -93,51 +91,51 @@
    "name": "國際趨勢",
    "items": [
     {
-     "title": "日本央行升息至1.5%創31年高",
+     "title": "路透調查：AI正大幅縮減新鮮人職缺",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "日本央行於 12 月 18 日以 7 比 2 的投票結果決議升息 1 碼（0.25 個百分點），將基準利率調高至 1.50%，創下 31 年來新高，也是今年第 3 度升息。總裁植田和男強調日圓疲軟與進口能源成本推升物價壓力，並暗示 2027 年仍有進一步緊縮的空間，不過日圓兌美元匯率仍維持在 161 附近震盪。"
+       "text": "路透社跨國調查顯示，隨著AI工具接手寫程式、行政與基礎客服等例行工作，美國、法國、英國、南韓與印度等地的企業正明顯縮減初階白領與科技業起薪職缺。其中過去靠資訊業撐起中產階級的印度，部分大學校園徵才名額據報大減一成至五成以上，留下的初階職位也出現起薪下滑與綁約條件變嚴的現象。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "日本利率持續走高但日圓尚未明顯轉強，未來幾個月將持續牽動亞洲資金流向、企業借貸成本，以及台灣民眾赴日旅遊與採購的匯率成本。"
+       "text": "這不只是單一國家的就業波動，而是全球職場結構的長期轉向，提醒台灣上班族與準備進職場的大學生，未來光靠執行基礎文書或初階程式技能將越來越難站穩腳步。"
       }
      ],
      "sources": [
-      "https://www.bnnbloomberg.ca/business/economics/2026/12/18/global-central-banks-enter-2027-at-different-hike-speeds/"
+      "https://hr.economictimes.indiatimes.com/news/talent-acquisition-management/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-right/136872656"
      ]
     },
     {
-     "title": "美國會推翻川普否決強迫公開檔案",
+     "title": "川普政府擬對以色列出售70億美元武器",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國眾議院與參議院於 12 月中下旬以跨黨派壓倒性票數，推翻總統川普對《艾普斯坦檔案透明法案 II》的否決權，成為川普第二任期內國會首次成功推翻總統否決。該法要求美國司法部公開已故性犯罪富豪艾普斯坦案的剩餘未分類文件，不過司法部長隨後暗示可能就法案合憲性在法院提出挑戰。"
+       "text": "據衛報引述相關通知文件報導，美國川普政府已向國會通報，計畫向以色列出售總價約七十億美元的攻擊性武器，同時也通知了對阿聯、薩爾瓦多與喬治亞的軍售案。這批龐大的對以色列軍售預期將在國會引發民主黨與部分議員的審查與辯論，但仍顯示華府在中東局勢持續緊繃之際，選擇加碼軍事支援盟友。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "在共和黨掌握國會多數的情況下仍出現罕見的跨黨派反彈，顯示美國執政黨內部裂痕浮現，將影響未來幾個月華府重大法案與人事案的推動。"
+       "text": "美國年底前拋出這筆大型軍售案，將直接影響未來幾個月中東衝突走向與當地航運安全，進而牽動國際油價與台灣高度依賴進口的能源與貨運成本。"
       }
      ],
      "sources": [
-      "https://www.theguardian.com/us-news/2026/dec/18/trump-epstein-files-transparency-bill-explained-what-happens-now"
+      "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons"
      ]
     },
     {
-     "title": "歐洲軍工巨頭籲保住4千億歐元預算",
+     "title": "歐洲情報界示警俄恐試探北約邊境",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "空中巴士（Airbus）、貝宜系統（BAE Systems）、紳寶（Saab）與勞斯萊斯（Rolls-Royce）等歐洲國防與航太企業領袖，於 12 月 18 日透過產業協會聯合呼籲歐盟領袖拒絕刪減 2028 至 2034 年的長期預算提案。他們警告，若縮減規模達 4,000 億歐元的「歐洲競爭力基金」（European Competitiveness Fund）與科研經費，將削弱歐洲在國防與關鍵科技上的戰略自主權。"
+       "text": "衛報指出，隨著俄羅斯近期外交言詞轉趨強硬，加上在歐洲境內的疑似破壞行動日益大膽，歐洲多國情報與安全機構正高度警戒俄方可能在近期進一步試探北大西洋公約組織（NATO，美歐多國組成的軍事防衛聯盟）的邊境底線。歐洲各國政府一方面憂心安全威脅升溫，一方面也面臨國防預算與內部政治分歧的壓力。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這場預算攻防將決定未來數年歐洲政府對航太、軍工與高科技的投資力道，也反映歐洲在美中競爭與地緣衝突下，正加速把產業政策與國家安全綁在一起。"
+       "text": "歐俄關係若在未來幾個月進一步擦槍走火，不僅會迫使歐洲把更多財政資源轉向國防軍工，也可能引發新一波歐洲能源價格與金融市場避險波動。"
       }
      ],
      "sources": [
-      "https://www.globalbankingandfinance.com/defence-aerospace-chiefs-urge-eu-reduce-tech-research/"
+      "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato"
      ]
     }
    ]
