@@ -2,11 +2,11 @@
   "format": "shinken-qr-update",
   "version": 1,
   "android": {
-    "versionCode": 5,
-    "versionName": "0.1.4",
-    "url": "https://lovanddes.github.io/shinken-qr/update/shinken-qr-0.1.4.apk",
-    "sha256": "7bf1f16832d572d94b0a25ae506da92ecac64d5d71db1454aabe8da30631847c",
-    "notes": "新功能:「產生 QR 碼」。貼上網址,畫面上就出現 QR 碼,給另一支手機掃,就是分享網址\n掃描畫面多了一顆黃色大按鈕,點它進去\n其他功能不變",
-    "date": "2026-12-03"
+    "versionCode": 6,
+    "versionName": "0.1.5",
+    "url": "https://lovanddes.github.io/shinken-qr/update/shinken-qr-0.1.5.apk",
+    "sha256": "810dbaed23f7a87742aec6fc179fe53f010d27c84a59e92b8a5fd2dc33097b53",
+    "notes": "換上真劍家族新外觀:統一配色、左上小水母\n新增更新頁、深色模式、超大字更好讀",
+    "date": "2026-12-21"
   }
 }
