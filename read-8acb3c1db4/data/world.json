@@ -1,90 +1,90 @@
 {
- "date": "2026-12-21",
- "one_line": "美嚴管AI晶片與融資降溫，地緣安全與貿易談判牽動東亞。",
+ "date": "2026-12-22",
+ "one_line": "AI工程化與晶片立法同步加速，加烏以三線牽動能源與外交新局",
  "sections": [
   {
    "name": "科技新知",
    "items": [
     {
-     "title": "美參院通過法案，嚴管AI晶片出口",
+     "title": "OpenAI推神祕模型，助大廠測晶片",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國參議院於 12 月 20 日一致通過《出口管制現代化法案》（S. 6088），將送交眾議院加速審議。該法案打包多項規定，包括禁止最先進 AI 晶片銷往中國等受關切國家、強制出口晶片內建位置追蹤技術以防走私，並要求荷蘭與日本等盟友同步收緊晶片製造設備管制。"
+       "text": "OpenAI 於 12 月 21 日推出邀請制合作計畫「Voyager」，讓 AMD、Epic Games 等企業與研究機構搶先試用未公開的前沿模型「GPT-Ada」。這款能連續自主推論多天的長程模型（指可跨數天拆解並執行複雜任務的 AI），已在測試中從頭設計出能跑 Linux 系統的 RISC-V 晶片架構並大幅優化軟體效能。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這意味著美國把晶片防堵從行政命令升級為具強制力的法律框架，不僅影響輝達等晶片設計廠，台灣半導體供應鏈與設備商未來在出口合規、客戶查核與轉運風險控管上也將面臨更嚴格的審查。"
+       "text": "OpenAI 將最頂尖的工程級 AI 鎖進封閉合作圈、不開放一般大眾使用，顯示 AI 正從聊天寫作邁向實質的半導體與工業研發核心，未來可能重塑台灣擅長的晶片與硬體設計流程。"
       }
      ],
      "sources": [
-      "https://www.aa.com.tr/en/asia-pacific/us-senate-passes-bill-to-tighten-chip-export-controls-amid-claims-of-diversion-to-china/4165357",
-      "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
+      "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596"
      ]
     },
     {
-     "title": "OpenAI借款變難，貸款期縮至三年",
+     "title": "Claude5.6登場，程式3D升級",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "《金融時報》12 月 20 日報導，由於市場對 OpenAI 龐大燒錢速度存疑，私人債權機構開始收緊放款條件，將原本常見的五年期「晶片抵押貸款」（以運算硬體作為擔保品的融資）縮短為三年，部分機構甚至要求在設備租約到期前全額還款。報導指 OpenAI 2026 年現金消耗預估達 450 億美元，2027 年仍需燒掉約 400 億美元，且因缺乏正式信用評等而無法發行成本較低的企業債。"
+       "text": "Anthropic 於 12 月 21 日正式發布新一代旗艦模型 Claude Opus 5.6 與平價版 Sonnet 5.6，定價維持與前代 5.5 相同。新模型主打長時間自主寫程式、金融法律分析，並大幅強化空間視覺能力，能直接產出可匯入工程軟體的 3D 模型；同時因生物與資安能力跨過高風險門檻，官方也同步加裝嚴格的安全過濾機制。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "華爾街與私募信貸對 AI 軍備競賽的財務耐受度正在轉趨謹慎，若龍頭企業籌資成本上升、擴張放緩，可能連帶影響明年全球資料中心建置與台灣 AI 伺服器供應鏈的拉貨節奏。"
+       "text": "企業與開發者不用多花錢就能拿到更強的工程與多模態工具，AI 軟體廠的「加量不加價」競爭，將加速各行各業把繁瑣的程式除錯與設計工作交給 AI。"
       }
      ],
      "sources": [
-      "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f"
+      "https://www.anthropic.com/claude/opus"
      ]
     },
     {
-     "title": "星艦第16飛喊卡，雙重回收再等一天",
+     "title": "星艦第16飛升空，首夾回V3推進器",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "SpaceX 原定於 12 月 20 日進行「星艦」（Starship）第 16 次綜合試飛，卻在倒數最後幾分鐘因地面推進劑系統洩漏臨時喊卡，發射順延至 21 日。這次任務除了計畫部署 24 顆新一代星鏈衛星（Starlink V3），更要挑戰史上首度同時用發射塔機械臂回收超級重型助推器與上層飛船；此外，另一枚助推器日前也已在佛羅里達州甘迺迪太空中心完成首次低溫燃料加注測試。"
+       "text": "歷經前一天地面燃料外洩喊卡後，SpaceX 星艦第 16 次試飛於美東時間 12 月 21 日下午順利升空。發射約 6 分半鐘後，巨型發射塔的「筷子」機械臂成功夾住首度服役的 V3 版超重型推進器（指負責第一節推力的巨型火箭），上節太空船也順利入軌並部署 24 顆新一代星鏈衛星，預計隔天挑戰太空船本體回收。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "一旦「雙重回收」與佛州新發射台啟用成功，將大幅縮短火箭翻修與發射週期、壓低太空運輸成本，加速全球低軌衛星通訊網路的擴張。"
+       "text": "這是去年 3 月以來星艦首度再次成功夾回推進器，證明新版可重複使用火箭的可靠性大幅提升，未來低軌衛星網路的部署成本可望進一步壓低。"
       }
      ],
      "sources": [
-      "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt"
+      "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
      ]
     },
     {
-     "title": "華為AI晶片破百萬，陸算力荒仍難解",
+     "title": "美眾院全票過關，AI晶片禁令待川普簽",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "華為近期宣布 2026 年昇騰（Ascend）系列 AI 晶片出貨量已突破 100 萬顆，野村證券 12 月 20 日分析指出，這將加速中國雲端業者將資本支出轉向本土晶片。不過《金融時報》同日報導，隨著美方封鎖透過海外資料中心取得高階輝達晶片的管道並打擊黑市，中國 AI 實驗室仍面臨嚴重算力短缺與本土晶片價格飆漲的壓力。"
+       "text": "繼參議院週末無異議通過後，美國眾議院於 12 月 21 日以 331 比 0 的壓倒性票數，正式通過《出口管制現代化法案》並送交總統川普簽署。該法案整併多項跨黨派提案，明文禁止高階 AI 晶片銷往中國、俄羅斯、伊朗與北韓，並要求商務部核發特定晶片出口許可前須提前 15 天通知國會。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "中國 AI 產業正被迫在「算力吃緊」與「國產替代」之間加速重組，全球 AI 晶片市場的技術與供應鏈壁壘在未來一年將更加分道揚鑣。"
+       "text": "過去美國政府對中國的晶片禁令多靠行政命令調整，如今正式寫入聯邦法律並加強走私追蹤，台灣半導體供應鏈未來的出口合規審查與客戶篩選將會更嚴格。"
       }
      ],
      "sources": [
-      "https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026",
-      "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd"
+      "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"
      ]
     },
     {
-     "title": "AI網攻美政府，NASA等機構中招",
+     "title": "微軟CEO示警：AI讓網攻成本崩盤",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "微軟網頁伺服器元件 IIS 近期被揭露名為「NemesIIS」的重大漏洞（遠端程式碼執行漏洞，駭客只需送出特定請求就能遠端接管伺服器）。最新調查顯示，駭客利用 AI 自動化工具在補丁釋出後短短數小時內大規模掃描並入侵未及時更新的系統，波及美國太空總署（NASA）、能源部、橡樹嶺國家實驗室等約 80 個聯邦與地方政府機構，部分登入憑證與信箱資料恐已外洩。"
+       "text": "微軟執行長納德拉（Satya Nadella）於 12 月 20 至 21 日發表長文警告，AI 正在徹底改寫網路攻防的經濟邏輯，如今只要對 AI 代理（指能自動執行一連串網路操作的程式）下達簡單指令，個人就能發動過去國家級駭客才做得到的攻擊。他指出 AI 找漏洞的速度遠快於人類修補，若不調整機制，企業將被迫付出越來越高的資安成本，形同背上一種「永久稅」。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這起事件凸顯 AI 工具已將漏洞曝光到實際大規模入侵的「安全空窗期」壓縮到以小時計算，無論政府單位或台灣企業，傳統按月更新系統的資安節奏都已不再足夠。"
+       "text": "他呼籲各大 AI 實驗室應優先把先進模型開放給資安防禦方，並以接近運算成本的價格計費；對台灣企業與一般上班族來說，這意味著明年的帳號防護與系統更新速度得再加快。"
       }
      ],
      "sources": [
-      "https://www.cybersecuritydive.com/news/cyberattacks-government-agencies-nemesiis-cisa-congress/886031/"
+      "https://fortune.com/2026/12/21/microsoft-ceo-satya-nadella-ai-cybersecurity-risks-hackers-anthropic-openai-tech/",
+      "https://cyberscoop.com/satya-nadella-microsoft-ai-cyber-defense-economics-permanent-tax/"
      ]
     }
    ]
@@ -93,51 +93,52 @@
    "name": "國際趨勢",
    "items": [
     {
-     "title": "川普會李在明，駐韓美軍與軍費掛鉤",
+     "title": "不敵美關稅壓力，加國總理大砍減碳政策",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國總統川普 12 月 18 至 19 日在佛州海湖莊園會晤南韓總統李在明時，明確將駐韓約 2.85 萬名美軍的去留，與雙邊約 900 億美元的貿易逆差及軍費分擔談判掛鉤，直言「談不攏就只好撤離」。李在明則回應南韓將強化自主國防，並重申長期將國防預算提高至 GDP 3.5% 的目標。"
+       "text": "路透社 12 月 21 日報導指出，曾任聯合國氣候特使的加拿大總理卡尼（Mark Carney）今年以來接連弱化或取消多項環保法規，不僅坦承無法達成 2030 年減碳目標，還支持興建通往太平洋沿岸的原油出口管線。知情幕僚透露，面對美國川普政府的關稅衝擊，加國政府已決定把經濟與能源出口擺在首位。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "美國將「安全保護傘」與「貿易逆差」綁定談判的模式再度台面化，未來幾個月不僅考驗美韓同盟，也為包括台灣在內的印太盟友帶來更高的國防支出與經貿談判壓力。"
+       "text": "身為全球第四大產油國與《巴黎協定》推手之一，加拿大的政策大轉彎顯示「經濟安全優先於減碳」正成為西方國家的新現實，也將影響未來全球能源供應與碳排談判。"
       }
      ],
      "sources": [
-      "https://www.koreaherald.com/article/10974551"
+      "https://www.internazionale.it/ultime-notizie-reuters/2026/12/21/carney-faces-climate-backlash-as-he-tries-to-protect-canada-s-economy"
      ]
     },
     {
-     "title": "黑海三商船遇襲，羅國擊落越界無人機",
+     "title": "烏軍飛彈襲克里米亞大橋，鐵公路全斷",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "黑海海域 12 月 18 日發生兩波無人機攻擊，造成三艘分別懸掛巴拿馬、多哥與賽普勒斯國旗的商船受損，其中一艘化學品油輪起火並傳出船員失蹤。羅馬尼亞總統達恩（Nicușor Dan）於 19 至 20 日公開表示，證據顯示無人機發射自俄國佔領的克里米亞，羅馬尼亞也出動 F-16 戰機擊落一架闖入領空的無人機。"
+       "text": "烏克蘭軍方於 12 月 20 日發動大規模無人機與國產「紅鶴」（FP-5 Flamingo）巡弋飛彈攻勢，對連接俄羅斯與克里米亞半島的克里米亞大橋鐵路結構造成逾 20 次直接命中。俄方當局證實橋上鐵路與先前回損的公路交通目前均已全面停擺，衛星影像也顯示橋拱支撐結構出現明顯變形。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "十月以來北約成員國羅馬尼亞與保加利亞沿岸已有約 18 艘商船遇襲，黑海航運與保費風險持續攀升，恐在未來幾個月進一步推高歐洲與全球糧食、能源的海上運輸成本。"
+       "text": "這波攻擊發生在美國斡旋的假期停火談判前夕，一旦這條俄軍重要的補給動脈長期中斷，將直接削弱俄國在烏南戰線的後勤運補能力，並牽動接下來幾個月的停火談判籌碼。"
       }
      ],
      "sources": [
-      "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea"
+      "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again",
+      "https://meduza.io/en/feature/2026/12/21/ukrainian-strikes-bring-traffic-across-the-crimean-bridge-to-a-complete-halt-with-both-road-and-rail-links-now-out-of-service"
      ]
     },
     {
-     "title": "美中重啟談判，研議美原油輸中煉製",
+     "title": "以色列新總理將訪川普，商討加薩和平案",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國能源部長萊特（Chris Wright）證實，繼川習在 G20 場邊會談後，美中兩國已展開由民間企業主導的早期談判，研議重啟將美國原油運往中國煉油廠加工。此舉正值美中貿易休兵將於明年 1 月 10 日到期前夕，雙方在能源與部分非頂級科技產品貿易上正試探降溫空間。"
+       "text": "美聯社 12 月 21 日報導，剛上任的以色列新總理艾森科特（Gadi Eisenkot）正準備飛往佛羅里達州海湖莊園，與美國總統川普會面並討論加薩和平計畫；與此同時，特拉維夫街頭仍持續出現抗議潮，加薩則面臨嚴冬暴雨與物資短缺的雙重危機。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "在全球海運局勢受中東與黑海衝突干擾之際，若美中能源貿易重新接軌，將有助分散亞洲煉油供應風險，並成為觀察明年一月美中貿易休兵能否延長的重要風向球。"
+       "text": "以色列政局換人後的首場美以元首峰會，將決定未來幾個月中東戰火能否降溫，以及紅海與荷姆茲海峽的航運安全是否有機會隨之緩解，進而影響全球油價與海運費率。"
       }
      ],
      "sources": [
-      "https://au.investing.com/news/commodities-news/us-in-early-talks-to-send-oil-to-china-for-refining-energy-secretary-says-4841803"
+      "https://apnews.com/article/israel-eisenkot-trump-gaza-december-21-2026-b10a84fb9b0d4e5a3e0a7d70a3e9bfd7"
      ]
     }
    ]
