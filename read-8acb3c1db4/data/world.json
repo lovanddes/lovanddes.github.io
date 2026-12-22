@@ -1,90 +1,88 @@
 {
- "date": "2026-12-22",
- "one_line": "AI工程化與晶片立法同步加速，加烏以三線牽動能源與外交新局",
+ "date": "2026-12-23",
+ "one_line": "AI拼獲利與法規落地，中東戰火與美關稅牽動全球通膨與貿易。",
  "sections": [
   {
    "name": "科技新知",
    "items": [
     {
-     "title": "OpenAI推神祕模型，助大廠測晶片",
+     "title": "美FTC聯手兩州提告Roblox",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "OpenAI 於 12 月 21 日推出邀請制合作計畫「Voyager」，讓 AMD、Epic Games 等企業與研究機構搶先試用未公開的前沿模型「GPT-Ada」。這款能連續自主推論多天的長程模型（指可跨數天拆解並執行複雜任務的 AI），已在測試中從頭設計出能跑 Linux 系統的 RISC-V 晶片架構並大幅優化軟體效能。"
+       "text": "美國聯邦貿易委員會（FTC，負責消費者保護的聯邦機構）於12月22日聯合賓州與猶他州，正式對線上遊戲平台Roblox及其執行長提告。訴狀指控該平台設計過度追求留存率與營收，未有效過濾語音及文字聊天，放任兒童與青少年暴露於網路性掠奪者風險，並涉嫌違反兒童線上隱私保護法（COPPA）。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "OpenAI 將最頂尖的工程級 AI 鎖進封閉合作圈、不開放一般大眾使用，顯示 AI 正從聊天寫作邁向實質的半導體與工業研發核心，未來可能重塑台灣擅長的晶片與硬體設計流程。"
+       "text": "這是美國聯邦政府首度直接對Roblox採取法律行動，過去已有13個州提出類似訴訟。Roblox在台灣年輕族群與國小學童間同樣普及，此案將迫使大型兒少數位平台全面檢討家長監護與對話過濾機制。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596"
+      "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
      ]
     },
     {
-     "title": "Claude5.6登場，程式3D升級",
+     "title": "Meta推AI分身互連網路Muse",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "Anthropic 於 12 月 21 日正式發布新一代旗艦模型 Claude Opus 5.6 與平價版 Sonnet 5.6，定價維持與前代 5.5 相同。新模型主打長時間自主寫程式、金融法律分析，並大幅強化空間視覺能力，能直接產出可匯入工程軟體的 3D 模型；同時因生物與資安能力跨過高風險門檻，官方也同步加裝嚴格的安全過濾機制。"
+       "text": "Meta在12月21日至22日推出「Muse Network」，讓使用者的個人AI代理人（AI Agent，能替人自主執行任務的AI程式）可以透過加密通道，與親友或同事的AI代理人直接溝通協調。雙方AI能自動比對行事曆、安排聚餐或接送時間，並建立共享空間整理旅遊或採購清單，人類可隨時審查對話紀錄並設定分享權限。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "企業與開發者不用多花錢就能拿到更強的工程與多模態工具，AI 軟體廠的「加量不加價」競爭，將加速各行各業把繁瑣的程式除錯與設計工作交給 AI。"
+       "text": "這代表AI應用正從「人機一對一問答」走向「AI分身替人類彼此交涉」，並已整合進WhatsApp等日常通訊軟體。未來台灣上班族排程與跨團隊協調，可望大幅減少來回確認的瑣碎時間，但也考驗隱私授權控管。"
       }
      ],
      "sources": [
-      "https://www.anthropic.com/claude/opus"
+      "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
      ]
     },
     {
-     "title": "星艦第16飛升空，首夾回V3推進器",
+     "title": "白宮發AI備忘錄：用現行法嚴管",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "歷經前一天地面燃料外洩喊卡後，SpaceX 星艦第 16 次試飛於美東時間 12 月 21 日下午順利升空。發射約 6 分半鐘後，巨型發射塔的「筷子」機械臂成功夾住首度服役的 V3 版超重型推進器（指負責第一節推力的巨型火箭），上節太空船也順利入軌並部署 24 顆新一代星鏈衛星，預計隔天挑戰太空船本體回收。"
+       "text": "白宮「超級智慧工作小組」（Super Intelligence Force）於12月22日發布19頁法律備忘錄，明確表示無須另立全新的聯邦AI專法，既有聯邦刑法、民法與監管法規已足夠處理AI帶來的傷害。備忘錄要求各部會積極執法，將兒童傷害、金融詐欺、網攻關鍵基礎設施與國安列為四大重點，並強調開發商與使用者都可能須負法律責任。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這是去年 3 月以來星艦首度再次成功夾回推進器，證明新版可重複使用火箭的可靠性大幅提升，未來低軌衛星網路的部署成本可望進一步壓低。"
+       "text": "這確立了川普政府「不設過度事前管制、但事後嚴格追責」的AI治理路線，以維持美國的軍事與金融領先優勢。對計畫赴美發展或導入AI服務的台灣企業而言，雖少了合規新法門檻，但產品出事後的求償與執法風險將明顯升高。"
       }
      ],
      "sources": [
-      "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
+      "https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans"
      ]
     },
     {
-     "title": "美眾院全票過關，AI晶片禁令待川普簽",
+     "title": "Uber攜文遠知行赴倫敦測自駕車",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "繼參議院週末無異議通過後，美國眾議院於 12 月 21 日以 331 比 0 的壓倒性票數，正式通過《出口管制現代化法案》並送交總統川普簽署。該法案整併多項跨黨派提案，明文禁止高階 AI 晶片銷往中國、俄羅斯、伊朗與北韓，並要求商務部核發特定晶片出口許可前須提前 15 天通知國會。"
+       "text": "叫車平台Uber與中國自動駕駛公司文遠知行（WeRide）於12月22日宣布擴大合作，將於未來幾週把GXR自駕車隊帶進英國倫敦，展開道路測繪與公開測試。這是雙方繼阿布達比、杜拜、利雅德等地部署自駕計程車（Robotaxi，無人駕駛載客服務）後，進一步搶進歐洲主要首都市場。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "過去美國政府對中國的晶片禁令多靠行政命令調整，如今正式寫入聯邦法律並加強走私追蹤，台灣半導體供應鏈未來的出口合規審查與客戶篩選將會更嚴格。"
+       "text": "英國政府正積極推動自駕車商業化法規，顯示無人計程車正加速從中東、中美試驗場走向歐洲核心都會區。隨著全球自駕車隊規模擴大，也將持續帶動車用感測器、高階車用晶片與車聯網供應鏈需求。"
       }
      ],
      "sources": [
-      "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"
+      "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
      ]
     },
     {
-     "title": "微軟CEO示警：AI讓網攻成本崩盤",
+     "title": "AI新創曾賣一元賠三元，自研翻正",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "微軟執行長納德拉（Satya Nadella）於 12 月 20 至 21 日發表長文警告，AI 正在徹底改寫網路攻防的經濟邏輯，如今只要對 AI 代理（指能自動執行一連串網路操作的程式）下達簡單指令，個人就能發動過去國家級駭客才做得到的攻擊。他指出 AI 找漏洞的速度遠快於人類修補，若不調整機制，企業將被迫付出越來越高的資安成本，形同背上一種「永久稅」。"
+       "text": "據彭博（Bloomberg）12月22日報導，AI搜尋新創Perplexity在2025年第四季的毛利率（扣除直接運算成本後的獲利比例）曾跌至負219%，相當於每賺1美元就要花3.19美元支付向OpenAI、Anthropic等大廠租用頂尖模型的費用與免費版算力。直到2026年第三季，該公司將多數流量轉向自研與較便宜的開源模型（程式碼公開、可自行部署調整的AI），毛利率才回升至正17%（若排除免費用戶則約50%）。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "他呼籲各大 AI 實驗室應優先把先進模型開放給資安防禦方，並以接近運算成本的價格計費；對台灣企業與一般上班族來說，這意味著明年的帳號防護與系統更新速度得再加快。"
+       "text": "這份罕見曝光的財務數字，揭示AI新創過去「燒錢買算力換成長」的商業模式已難以持續。對台灣企業與軟體開發商來說，導入AI時不再只追逐最貴的頂尖模型，改採自研或開源模型混搭將成為控制成本的關鍵。"
       }
      ],
      "sources": [
-      "https://fortune.com/2026/12/21/microsoft-ceo-satya-nadella-ai-cybersecurity-risks-hackers-anthropic-openai-tech/",
-      "https://cyberscoop.com/satya-nadella-microsoft-ai-cyber-defense-economics-permanent-tax/"
+      "https://qz.com/ai-startups-negative-gross-margins-openai-anthropic-costs-122226"
      ]
     }
    ]
@@ -93,52 +91,51 @@
    "name": "國際趨勢",
    "items": [
     {
-     "title": "不敵美關稅壓力，加國總理大砍減碳政策",
+     "title": "美課無煙煤重稅，台灣獲15%上限",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "路透社 12 月 21 日報導指出，曾任聯合國氣候特使的加拿大總理卡尼（Mark Carney）今年以來接連弱化或取消多項環保法規，不僅坦承無法達成 2030 年減碳目標，還支持興建通往太平洋沿岸的原油出口管線。知情幕僚透露，面對美國川普政府的關稅衝擊，加國政府已決定把經濟與能源出口擺在首位。"
+       "text": "美國總統川普簽署公告，援引《貿易擴張法》232條款（美國總統以國家安全為由加徵關稅的法源），宣布自2027年1月11日起對進口無煙煤（鋼鐵冶煉與國防工業關鍵原料）課徵100%從價關稅。不過，台灣、日本、南韓、歐盟與瑞士等貿易夥伴則適用總稅率15%的優惠上限，英國稅率為10%。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "身為全球第四大產油國與《巴黎協定》推手之一，加拿大的政策大轉彎顯示「經濟安全優先於減碳」正成為西方國家的新現實，也將影響未來全球能源供應與碳排談判。"
+       "text": "雖然一般供應國如中國、秘魯將面臨高額關稅壁壘，但台灣因先前談判框架而保住15%稅率上限，暫時避開100%重稅衝擊。這也再次反映川普政府持續把國安關稅延伸至基礎工業原料，並透過差別稅率區隔盟友與競爭對手。"
       }
      ],
      "sources": [
-      "https://www.internazionale.it/ultime-notizie-reuters/2026/12/21/carney-faces-climate-backlash-as-he-tries-to-protect-canada-s-economy"
+      "https://www.straitstimes.com/world/united-states/trump-announces-100-tariff-on-us-anthracite-coal-imports-on-national-security-grounds"
      ]
     },
     {
-     "title": "烏軍飛彈襲克里米亞大橋，鐵公路全斷",
+     "title": "中東襲擊頻傳，布蘭特油價破93美元",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "烏克蘭軍方於 12 月 20 日發動大規模無人機與國產「紅鶴」（FP-5 Flamingo）巡弋飛彈攻勢，對連接俄羅斯與克里米亞半島的克里米亞大橋鐵路結構造成逾 20 次直接命中。俄方當局證實橋上鐵路與先前回損的公路交通目前均已全面停擺，衛星影像也顯示橋拱支撐結構出現明顯變形。"
+       "text": "中東局勢於12月22日再度升溫，荷姆茲海峽傳出油輪爆炸、沙烏地阿拉伯能源設施遭青年運動（Houthi）襲擊，伊朗革命衛隊更宣稱發射飛彈攻擊駐科威特美軍基地的愛國者防空系統（目前尚未獲獨立證實）。受供應中斷風險推升，布蘭特原油單日大漲約3%突破每桶93美元，連帶推高歐元區公債殖利率。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這波攻擊發生在美國斡旋的假期停火談判前夕，一旦這條俄軍重要的補給動脈長期中斷，將直接削弱俄國在烏南戰線的後勤運補能力，並牽動接下來幾個月的停火談判籌碼。"
+       "text": "國際油價一改先前走低態勢急速反彈，若波斯灣與紅海航運風險延續至明年初，恐讓全球原本趨緩的通膨再度抬頭。對高度仰賴進口能源的台灣而言，未來幾個月的發電燃料成本、航空與海運運價都將面臨上行壓力。"
       }
      ],
      "sources": [
-      "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again",
-      "https://meduza.io/en/feature/2026/12/21/ukrainian-strikes-bring-traffic-across-the-crimean-bridge-to-a-complete-halt-with-both-road-and-rail-links-now-out-of-service"
+      "https://www.fidelity.com/news/article/international/202612221030RTRSNEWSCOMBINED_L1N47X0EX_1"
      ]
     },
     {
-     "title": "以色列新總理將訪川普，商討加薩和平案",
+     "title": "路透：加國分散出口難補美國缺口",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美聯社 12 月 21 日報導，剛上任的以色列新總理艾森科特（Gadi Eisenkot）正準備飛往佛羅里達州海湖莊園，與美國總統川普會面並討論加薩和平計畫；與此同時，特拉維夫街頭仍持續出現抗議潮，加薩則面臨嚴冬暴雨與物資短缺的雙重危機。"
+       "text": "路透社12月22日分析指出，加拿大總理卡尼積極推動貿易多元化以降低對美依賴，雖成功替原油、黃金與油菜籽等免關稅大宗商品找到新買家，但遭到美國232條款重稅打擊的汽車、鋼鐵與鋁材等高附加價值製造業卻難以轉向。統計顯示，加拿大製造業在非美市場每搶回1美元訂單，仍遠補不回美國市場流失的金額，整體僅挽回約兩成損失。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "以色列政局換人後的首場美以元首峰會，將決定未來幾個月中東戰火能否降溫，以及紅海與荷姆茲海峽的航運安全是否有機會隨之緩解，進而影響全球油價與海運費率。"
+       "text": "這項數據潑了「完全與美國市場脫鉤」一盆冷水，證明大宗物資容易轉賣，但精密製造業供應鏈極難在短期內找到等量替代市場。對同樣以製造業出口為主、且高度依賴美國需求的台灣企業而言，是極具警訊的真實案例。"
       }
      ],
      "sources": [
-      "https://apnews.com/article/israel-eisenkot-trump-gaza-december-21-2026-b10a84fb9b0d4e5a3e0a7d70a3e9bfd7"
+      "https://www.investing.com/news/economic-indicators/analysiscanada-diversifies-trade-in-tarifffree-sectors-while-manufacturers-struggle-5099957"
      ]
     }
    ]
