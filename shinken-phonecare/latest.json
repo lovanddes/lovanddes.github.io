@@ -1,0 +1,12 @@
+{
+  "format": "shinken-phonecare-update",
+  "version": 1,
+  "android": {
+    "versionCode": 3,
+    "versionName": "0.1.2",
+    "url": "https://lovanddes.github.io/shinken-phonecare/update/shinken-phonecare-0.1.2.apk",
+    "sha256": "058ad0ebe28641a9b476f09fb58cbb7a3ccd0f74bd9f36542311ebaaba936117",
+    "notes": "首次發布",
+    "date": "2026-12-22"
+  }
+}

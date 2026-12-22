@@ -1,0 +1,199 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>真劍手機管家 下載</title><link rel="stylesheet" href="../style.css">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0;max-width:100%;overflow-x:hidden}
+body{font-family:"Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;font-size:19px;max-width:760px;margin:0 auto;padding:24px 16px;line-height:1.75;color:#222;background:#faf8f4;overflow-wrap:break-word}
+h1{font-size:1.6em;margin:0 0 .3em}
+h2{font-size:1.25em;margin-top:1.4em;margin-bottom:.5em;border-left:4px solid #de3e2d;padding-left:8px}
+a{color:#b5301f}
+ul,ol{padding-left:1.3em;margin:.5em 0}
+li{margin:.4em 0}
+.btn{display:block;width:100%;text-align:center;padding:16px;margin:12px 0;border-radius:12px;background:#de3e2d;color:#fff !important;font-size:1.25em;font-weight:bold;text-decoration:none}
+.box{border:1px solid #ccc;border-radius:12px;padding:14px 16px;margin:16px 0;background:#fff}
+.warn{display:none;background:#fff3cd;color:#5a4500;border-radius:12px;padding:12px 16px;margin:12px 0;font-weight:bold}
+.muted{color:#666}
+.share{text-align:center}
+.share svg{width:180px;height:180px;border-radius:8px;max-width:100%;height:auto}
+.url{display:block;word-break:break-all;font-family:monospace;margin:8px 0;font-size:.95em}
+.btn2{font-size:1.1em;padding:12px 20px;border-radius:12px;border:2px solid #de3e2d;background:transparent;color:inherit;font-weight:bold;cursor:pointer;max-width:100%}
+@media (prefers-color-scheme:dark){
+  body{background:#1d1e21;color:#eee}
+  a{color:#f08a7a}
+  .box{border-color:#444;background:#26282c}
+  .warn{background:#4a3f12;color:#ffe8a3}
+  .muted{color:#b5b5b5}
+}
+</style></head><body>
+<h1>🩺 真劍手機管家</h1>
+<p>給家人與長輩用的<b>大字、無廣告</b>手機健檢工具。手機慢、網路怪、擔心裝到不對勁的 App，打開它，用白話告訴你哪裡有問題。</p>
+<div class="warn" id="inapp">你現在在 App 內建的瀏覽器裡，這裡沒辦法下載。<br>請點右上角「⋮」或「…」→「用瀏覽器開啟」，或把這頁網址貼到 Chrome。</div>
+<a class="btn" id="dl-android" href="#">📱 下載手機版(Android)</a>
+<p id="ver" class="muted"></p>
+
+<div class="box"><b>這個 App 能做什麼？</b>
+<ul>
+<li><b>手機健檢</b>：看儲存空間、記憶體、電量、溫度等狀態，用紅黃綠燈告訴你有沒有要處理的地方。</li>
+<li><b>網路診斷</b>：Wi-Fi 連不上、很慢時，一鍵檢查是分享器、DNS 還是對外連線出問題，並用白話說明。</li>
+<li><b>檢查 App 權限</b>：找出有「無障礙」「裝置管理員」這類大權限、或不是從 Google Play 裝的 App，並提醒發現可疑時該怎麼做（先開飛航模式、打 165 反詐騙專線、先問家人）。</li>
+<li><b>檢查都在你的手機裡完成，不會上傳</b>：App 清單與權限只在手機本機讀取與判斷，沒有廣告、沒有追蹤碼；報告只有你按「分享」才會送出。</li>
+<li><b>紀錄與報告</b>：每次檢查可存成紀錄，也能整理成文字報告，傳給家人或維修的人看。</li>
+</ul>
+</div>
+<div class="box"><b>安裝步驟</b>
+<ol>
+<li>按上面的「下載手機版」。</li>
+<li>如果跳出「這類檔案可能有害」，按「<b>仍要下載</b>」。</li>
+<li>下載完點開檔案。第一次會問要不要允許「安裝不明應用程式」，照畫面<b>允許</b>，再回來按「安裝」。</li>
+<li>打開 App 後，想看 Wi-Fi 名稱時才會請你允許「位置」權限（這是 Android 的規定，不給也能用其他功能）。</li>
+<li>以後有新版時，點 App 左上角的小水母進「更新」頁，按一下就能更新，不用再來這裡。</li>
+</ol>
+</div>
+
+<div class="box share"><b>把這頁傳給家人</b><span class="url" id="shareurl">https://lovanddes.github.io/shinken-phonecare/</span><button class="btn2" id="copybtn" type="button">📋 複製網址</button><p style="margin:12px 0 4px">或請他用手機相機掃這個:</p><div id="qrbox"><svg role="img" aria-label="真劍手機管家 下載頁 QR 碼" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 234 234" class="segno"><g transform="scale(6)"><path fill="#fff" d="M0 0h39v39h-39z"/><path class="qrline" stroke="#000" d="M3 3.5h7m1 0h5m1 0h2m2 0h2m2 0h2m2 0h7m-33 1h1m5 0h1m2 0h1m1 0h1m5 0h2m2 0h3m2 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m3 0h1m2 0h1m1 0h1m3 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h4m2 0h1m4 0h1m2 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m2 0h1m3 0h2m2 0h2m4 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h2m1 0h1m1 0h1m5 0h4m1 0h1m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h1m1 0h1m1 0h6m1 0h1m1 0h4m-24 1h1m1 0h1m1 0h4m3 0h1m2 0h1m4 0h2m2 0h4m1 0h2m1 0h1m-33 1h4m1 0h1m2 0h2m2 0h1m2 0h1m2 0h1m1 0h1m3 0h4m3 0h2m-33 1h3m1 0h3m3 0h3m1 0h4m1 0h1m5 0h1m1 0h2m1 0h1m1 0h1m-33 1h1m1 0h4m1 0h3m1 0h6m1 0h4m4 0h1m1 0h2m1 0h1m-31 1h2m2 0h4m4 0h1m4 0h2m1 0h1m2 0h3m2 0h1m1 0h1m-32 1h1m1 0h3m3 0h2m1 0h1m1 0h4m2 0h4m3 0h1m1 0h5m-33 1h1m1 0h1m1 0h1m1 0h2m2 0h1m6 0h2m1 0h1m2 0h4m1 0h1m1 0h2m-32 1h2m2 0h2m1 0h2m1 0h1m2 0h1m5 0h1m1 0h1m2 0h1m1 0h3m2 0h1m-30 1h1m1 0h1m1 0h1m1 0h3m8 0h6m1 0h1m1 0h1m2 0h1m-31 1h1m3 0h1m2 0h1m2 0h1m1 0h2m8 0h3m1 0h1m1 0h1m1 0h1m-29 1h2m1 0h1m2 0h1m1 0h1m3 0h2m1 0h1m2 0h1m2 0h2m4 0h1m1 0h1m-33 1h1m1 0h2m3 0h1m1 0h2m3 0h2m3 0h3m2 0h1m1 0h2m4 0h1m-33 1h1m2 0h1m1 0h5m2 0h7m2 0h1m1 0h3m-25 1h1m6 0h2m2 0h2m4 0h1m1 0h2m2 0h3m3 0h3m-33 1h3m2 0h2m4 0h3m1 0h1m1 0h3m2 0h1m4 0h3m2 0h1m-32 1h3m1 0h1m5 0h1m2 0h4m2 0h3m1 0h4m3 0h1m-32 1h1m1 0h10m2 0h1m1 0h1m3 0h2m2 0h5m2 0h1m-24 1h1m2 0h1m4 0h1m1 0h3m3 0h1m3 0h2m2 0h1m-33 1h7m1 0h1m1 0h1m2 0h2m1 0h1m4 0h1m2 0h1m1 0h1m1 0h4m-32 1h1m5 0h1m1 0h2m2 0h1m1 0h1m2 0h1m2 0h2m2 0h1m3 0h1m-29 1h1m1 0h3m1 0h1m3 0h1m2 0h3m1 0h2m1 0h3m1 0h6m2 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h1m5 0h1m1 0h1m2 0h1m1 0h2m1 0h1m1 0h4m-32 1h1m1 0h3m1 0h1m3 0h1m1 0h1m2 0h2m4 0h3m4 0h2m2 0h1m-33 1h1m5 0h1m1 0h1m3 0h1m1 0h1m1 0h3m1 0h2m1 0h2m1 0h1m-27 1h7m3 0h1m1 0h2m2 0h3m2 0h2m1 0h3m1 0h1m2 0h1"/></g></svg>
+</div></div>
+<p class="muted" style="font-size:.9em">目前只在這裡提供下載。請只從這一頁下載，不要安裝別處傳來的檔案。<br><a href="../index.html">欸唉新跪 小工具</a></p>
+<script>
+(function(){
+  // 頁面內純 JS 產生 QR 碼 SVG（ISO/IEC 18004 Byte Mode, ECC Level M, 零外部依賴）
+  function makeQrSvg(text){
+    var data=[];
+    for(var i=0;i<text.length;i++){
+      var c=text.charCodeAt(i);
+      if(c<0x80)data.push(c);
+      else if(c<0x800)data.push(0xc0|(c>>6),0x80|(c&0x3f));
+      else data.push(0xe0|(c>>12),0x80|((c>>6)&0x3f),0x80|(c&0x3f));
+    }
+    var VTAB=[null,[16,10,1],[28,16,1],[44,26,1],[64,18,2],[86,24,2],[108,16,4]];
+    var ver=1;
+    while(ver<VTAB.length&&VTAB[ver][0]<data.length+2)ver++;
+    var cfg=VTAB[ver],totalData=cfg[0],ecLen=cfg[1],blocks=cfg[2];
+    var bits=[];
+    function pushBits(val,len){for(var b=len-1;b>=0;b--)bits.push((val>>b)&1);}
+    pushBits(4,4);pushBits(data.length,8);
+    for(var i=0;i<data.length;i++)pushBits(data[i],8);
+    for(var i=0;i<4&&bits.length<totalData*8;i++)bits.push(0);
+    while(bits.length&7)bits.push(0);
+    var cw=[];
+    for(var i=0;i<bits.length;i+=8){
+      var b=0;for(var j=0;j<8;j++)b=(b<<1)|bits[i+j];cw.push(b);
+    }
+    for(var p=0;cw.length<totalData;p++)cw.push(p&1?0x11:0xec);
+    var EXP=new Array(512),LOG=new Array(256);
+    for(var x=1,i=0;i<255;i++){EXP[i]=EXP[i+255]=x;LOG[x]=i;x=(x<<1)^(x&128?0x11d:0);}
+    var gen=[1];
+    for(var i=0;i<ecLen;i++){
+      var next=new Array(gen.length+1).fill(0);
+      for(var j=0;j<gen.length;j++){
+        if(gen[j]){next[j]^=gen[j];next[j+1]^=EXP[LOG[gen[j]]+i];}
+      }
+      gen=next;
+    }
+    function rsEncode(msg){
+      var rem=new Array(ecLen).fill(0);
+      for(var i=0;i<msg.length;i++){
+        var factor=msg[i]^rem.shift();rem.push(0);
+        if(factor)for(var j=0;j<ecLen;j++)if(gen[j+1])rem[j]^=EXP[LOG[gen[j+1]]+LOG[factor]];
+      }
+      return rem;
+    }
+    var dBlocks=[],eBlocks=[],bSize=totalData/blocks;
+    for(var b=0;b<blocks;b++){
+      var slice=cw.slice(b*bSize,(b+1)*bSize);
+      dBlocks.push(slice);eBlocks.push(rsEncode(slice));
+    }
+    var finalCw=[];
+    for(var i=0;i<bSize;i++)for(var b=0;b<blocks;b++)finalCw.push(dBlocks[b][i]);
+    for(var i=0;i<ecLen;i++)for(var b=0;b<blocks;b++)finalCw.push(eBlocks[b][i]);
+    var size=ver*4+17,mat=[],isFunc=[];
+    for(var r=0;r<size;r++){mat.push(new Array(size).fill(0));isFunc.push(new Array(size).fill(false));}
+    function setFunc(r,c,v){if(r>=0&&r<size&&c>=0&&c<size){mat[r][c]=v?1:0;isFunc[r][c]=true;}}
+    function finder(r0,c0){
+      for(var dr=-1;dr<=7;dr++)for(var dc=-1;dc<=7;dc++){
+        var v=(dr>=0&&dr<=6&&(dc===0||dc===6))||(dc>=0&&dc<=6&&(dr===0||dr===6))||(dr>=2&&dr<=4&&dc>=2&&dc<=4);
+        setFunc(r0+dr,c0+dc,v);
+      }
+    }
+    finder(0,0);finder(0,size-7);finder(size-7,0);
+    for(var i=8;i<size-8;i++){setFunc(6,i,i%2===0);setFunc(i,6,i%2===0);}
+    if(ver>=2){
+      var ac=size-7;
+      for(var dr=-2;dr<=2;dr++)for(var dc=-2;dc<=2;dc++)setFunc(ac+dr,ac+dc,Math.max(Math.abs(dr),Math.abs(dc))!==1);
+    }
+    setFunc(size-8,8,true);
+    for(var i=0;i<9;i++)if(i!==6){setFunc(8,i,false);setFunc(i,8,false);}
+    for(var i=0;i<8;i++){setFunc(8,size-1-i,false);setFunc(size-1-i,8,false);}
+    var bitIdx=0,totalBits=finalCw.length*8,up=true;
+    for(var right=size-1;right>=1;right-=2){
+      if(right===6)right=5;
+      for(var vert=0;vert<size;vert++){
+        var r=up?size-1-vert:vert;
+        for(var j=0;j<2;j++){
+          var c=right-j;
+          if(!isFunc[r][c]){
+            var bit=bitIdx<totalBits?(finalCw[bitIdx>>3]>>(7-(bitIdx&7)))&1:0;
+            bitIdx++;
+            if((r+c)%2===0)bit^=1;
+            mat[r][c]=bit;
+          }
+        }
+      }
+      up=!up;
+    }
+    var fmt=0x5412;
+    var f1r=[8,8,8,8,8,8,8,8,7,5,4,3,2,1,0];
+    var f1c=[0,1,2,3,4,5,7,8,8,8,8,8,8,8,8];
+    for(var i=0;i<15;i++){
+      var b=(fmt>>(14-i))&1;
+      mat[f1r[i]][f1c[i]]=b;
+      if(i<7)mat[size-1-i][8]=b;
+      else mat[8][size-15+i]=b;
+    }
+    var border=3,full=size+border*2,scale=6,vb=full*scale,d="";
+    for(var r=0;r<size;r++){
+      var y=r+border+0.5,c=0;
+      while(c<size){
+        if(mat[r][c]){
+          var len=1;
+          while(c+len<size&&mat[r][c+len])len++;
+          d+="M"+(c+border)+" "+y+"h"+len;
+          c+=len;
+        }else c++;
+      }
+    }
+    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+vb+' '+vb+'" class="segno" role="img" aria-label="真劍手機管家 下載頁 QR 碼"><g transform="scale('+scale+')"><path fill="#fff" d="M0 0h'+full+'v'+full+'h-'+full+'z"/><path class="qrline" stroke="#000" d="'+d+'"/></g></svg>';
+  }
+
+  var shareEl=document.getElementById('shareurl');
+  var qrBox=document.getElementById('qrbox');
+  if(shareEl&&qrBox){
+    qrBox.innerHTML=makeQrSvg(shareEl.textContent.trim());
+  }
+
+  var ua=navigator.userAgent||'';
+  var inApp=/Line\/|FBAN|FBAV|Instagram|Messenger|MicroMessenger/i.test(ua);
+  if(/Line\//i.test(ua) && location.search.indexOf('openExternalBrowser=1')<0){
+    location.replace(location.pathname+'?openExternalBrowser=1');return;
+  }
+  if(inApp){
+    document.getElementById('inapp').style.display='block';
+    if(/Android/i.test(ua)){
+      var u='intent://'+location.host+location.pathname+'#Intent;scheme=https;package=com.android.chrome;end';
+      var a=document.createElement('a');a.href=u;a.className='btn';a.textContent='🌐 用 Chrome 開啟這頁';
+      document.getElementById('inapp').appendChild(document.createElement('br'));document.getElementById('inapp').appendChild(a);
+    }
+  }
+  document.getElementById('copybtn').onclick=function(){
+    var b=this,u=document.getElementById('shareurl').textContent;
+    function ok(){b.textContent='✅ 已複製';setTimeout(function(){b.textContent='📋 複製網址'},2000)}
+    function old(){try{var t=document.createElement('textarea');t.value=u;document.body.appendChild(t);t.select();document.execCommand('copy');document.body.removeChild(t);ok()}catch(e){b.textContent='請長按上面網址複製'}}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(ok,old)}else{old()}
+  };
+  fetch('latest.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){
+    document.getElementById('dl-android').href=j.android.url;
+    document.getElementById('ver').textContent='最新版：'+j.android.versionName+'（'+j.android.date+'）';
+  }).catch(function(){
+    document.getElementById('ver').textContent='讀不到最新版資訊,請稍後再試。';
+  });
+})();
+</script>
+</body></html>
