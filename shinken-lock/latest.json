@@ -2,11 +2,11 @@
   "format": "shinken-lock-update",
   "version": 1,
   "android": {
-    "versionCode": 2,
-    "versionName": "0.2.0",
-    "url": "https://lovanddes.github.io/shinken-lock/update/shinken-lock-0.2.0.apk",
-    "sha256": "a5f714fe683d03f57955de8cf064c806f610af66c0cc505f05ca09d53d877fcd",
-    "notes": "第一版線上更新管道\n新增「檢查更新」按鈕(只有按了才連網)",
-    "date": "2026-11-24"
+    "versionCode": 3,
+    "versionName": "0.2.1",
+    "url": "https://lovanddes.github.io/shinken-lock/update/shinken-lock-0.2.1.apk",
+    "sha256": "779431585bf6fb6345450b96ebad64306421a219e9a7b54ad0f0331e30372531",
+    "notes": "改成真劍家族外觀(顏色與字體)\n新增更新小水母提示\n說明頁排版調整",
+    "date": "2026-12-22"
   }
 }
