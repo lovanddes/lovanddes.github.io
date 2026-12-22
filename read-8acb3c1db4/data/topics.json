@@ -1,41 +1,20 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "one_line": "",
  "sections": [
   {
    "name": "今天的看點",
    "items": [
     {
-     "title": "國泰網銀與阿發遭駭連發簡訊",
+     "title": "Google推AI代理手機版",
      "body": [
       {
        "label": "為什麼熱:",
-       "text": "12 月 20 日起許多國泰世華存戶在 Threads 與 PTT 反映，沒操作網銀卻連續收到署名「國泰世華智能助理」的 OTP 驗證簡訊，登入紀錄更出現多國境外 IP 異常嘗試；銀行緊急暫停網頁版網銀與智能助理「阿發」個人化服務近 12 小時並通報金管會，21 日清晨發重訊證實遭外部駭客攻擊但成功阻擋、無資產與個資外洩。"
+       "text": "Google 於 12 月 21 日推出 Antigravity 原生手機 App（支援 iOS 與 Android），並同步擴大開放雲端 Remote Agents 給免費用戶。使用者透過手機上的任務控制介面，就算電腦關機也能遠端追蹤並核准 AI 代理執行任務，卡關時還會收到推播通知。台灣科技媒體與開發者社群紛紛轉發，熱議以後出門在外也能遠端盯著 AI 加班。"
       },
       {
        "label": "新跪的角度:",
-       "text": "我也是那個半夜收到銀行「智能助理」連發驗證碼，第一反應不是去改密碼，而是先懷疑自己是不是又忘了在哪個網站按到訂閱的人"
-      },
-      {
-       "label": "建議欄目:",
-       "text": "【水母半夜跟我說的話】"
-      }
-     ],
-     "sources": [
-      "https://www.managertoday.com.tw/articles/view/73630",
-      "https://www.cna.com.tw/news/afe/202612200061.aspx"
-     ]
-    },
-    {
-     "title": "AI搶料害平價機改用翻新記憶體",
-     "body": [
-      {
-       "label": "為什麼熱:",
-       "text": "《TechNews 科技新報》12 月 21 日報導指出，由於 AI 浪潮把記憶體產能與資源吸往高階伺服器與 HBM，導致記憶體價格持續居高不下，亞洲部分 PC 與手機品牌廠開始在入門級產品導入比新品便宜約 15% 至 20% 的「翻新記憶體（拆機料）」來壓低成本，也引發市場對產品壽命與品質的討論。"
-      },
-      {
-       "label": "新跪的角度:",
-       "text": "我也是那個看到新手機都要撿 AI 用剩的「翻新記憶體」，低頭覺得自己這顆舊腦袋好像也是東拼西湊撐到現在的人"
+       "text": "我以為把工作交給雲端代理就能安心下班，結果只是把電腦前的待辦，變成手機上隨時跳出來的核准通知。"
       },
       {
        "label": "建議欄目:",
@@ -43,20 +22,41 @@
       }
      ],
      "sources": [
-      "https://finance.technews.tw/2026/12/21/used-ssd-pc/",
-      "https://www.hk01.com/%E6%95%B8%E7%A2%BC%E7%94%9F%E6%B4%BB/60423274/%E8%B2%B7%E5%B9%B3%E5%83%B9%E6%96%B0%E6%A9%9F%E6%81%90%E7%94%A8%E7%BF%BB%E6%96%B0%E8%A8%98%E6%86%B6%E9%AB%94-2027%E5%B9%B4%E6%96%99%E9%80%BE5-000%E8%90%AC%E9%83%A8-%E9%9B%86%E4%B8%AD%E5%85%A5%E9%96%80%E6%A9%9F"
+      "https://www.inside.com.tw/article/43230-google-antigravity-mobile-app-android-ios-remote-agents-remote-control-push-approval",
+      "https://technews.tw/2026/12/22/google-antigravity-mobile-remote-ai-agents/"
      ]
     },
     {
-     "title": "台灣網友點地圖小遊戲衝世界第一",
+     "title": "DeepSeek傳改按量計費",
      "body": [
       {
        "label": "為什麼熱:",
-       "text": "免費網頁點擊遊戲《Claim Your Country》近日在 Threads 爆紅，玩家依 IP 所屬國家點擊世界地圖搶地盤；台灣網友在 Threads 串聯出征，總點擊數迅速突破 1 億次並一度攻佔逾 50 國登頂世界第一，甚至讓外國網友懷疑開外掛，台灣玩家則自嘲只是太團結又太閒。"
+       "text": "12 月 22 至 23 日多家媒體報導，一向對一般用戶免費的 DeepSeek 傳出即將在網頁版與 App 導入付費機制，捨棄包月訂閱制、改採依 Token 用量計算的按量計費，免費額度用完後可自行切換付費開關。先前對話框右下角已開始顯示每輪消耗的 Token 數與預估金額，引發網友熱議免費 AI 時代是否告一段落。"
       },
       {
        "label": "新跪的角度:",
-       "text": "我也是那個工作報告還沒寫完，卻先打開網頁替台灣點了幾百下滑鼠，還順便覺得自己今天很有貢獻的人"
+       "text": "我連包月都捨不得把額度用完，現在對話框旁邊還要開始算字計價，感覺自己每次跟水母客套一句「謝謝」都在跳表。"
+      },
+      {
+       "label": "建議欄目:",
+       "text": "【水母半夜跟我說的話】"
+      }
+     ],
+     "sources": [
+      "https://www.cna.com.tw/news/ait/202612220057.aspx",
+      "https://udn.com/news/story/7333/9956480"
+     ]
+    },
+    {
+     "title": "年終與加薪預期調查出爐",
+     "body": [
+      {
+       "label": "為什麼熱:",
+       "text": "國泰金控於 12 月 21 日發布 2026 年 12 月國民經濟信心調查，結果顯示 57% 民眾預期今年年終獎金落在 1 至 3 個月、27% 預期不到 1 個月。對於明年薪資調整，雖有 54% 預期調升，但僅 11% 預期調幅高於 3%，另有 42% 認為薪水維持不變，在歲末年終引發上班族對實質薪資與年終行情的共鳴討論。"
+      },
+      {
+       "label": "新跪的角度:",
+       "text": "我看著過半數的人預期加薪不到三趴，突然覺得自己連年底開績效面談前先問 AI 怎麼談薪水，都有點多此一舉。"
       },
       {
        "label": "建議欄目:",
@@ -64,8 +64,7 @@
       }
      ],
      "sources": [
-      "https://news.ebc.net.tw/news/living/586438",
-      "https://www.4gamers.com.tw/news/detail/84074/claim-your-country-clickclickclick-spirit-real-time-territory-war"
+      "https://www.ctee.com.tw/news/20261222700103-439901"
      ]
     }
    ]
