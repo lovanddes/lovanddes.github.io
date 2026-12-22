@@ -2,11 +2,11 @@
   "format": "shinken-sms-update",
   "version": 1,
   "android": {
-    "versionCode": 16,
-    "versionName": "0.1.15",
-    "url": "https://lovanddes.github.io/shinken-sms/update/shinken-sms-0.1.15.apk",
-    "sha256": "fe4737ec8e7c5f5d4ab6dd74264ab2e43310a89531da49e5f08ec7f1c14fd9f0",
-    "notes": "按「標成已讀」後,列表馬上就變成已讀,不用等一下。\n對話裡按「標為已讀」回到列表也一樣。",
-    "date": "2026-12-11"
+    "versionCode": 17,
+    "versionName": "0.1.16",
+    "url": "https://lovanddes.github.io/shinken-sms/update/shinken-sms-0.1.16.apk",
+    "sha256": "03235c3e5fa0f15dfa0c6f74409d36f9f17175776a8f5182b6682973562fcb6d",
+    "notes": "防詐加強:會認出假短劇App(黃果、紅果、抖陰)和要你裝來路不明App的簡訊\n有人叫你開「無障礙權限」「輔助功能」時會警告\n銀行、醫院、165的正常通知不會被誤當成詐騙",
+    "date": "2026-12-22"
   }
 }
