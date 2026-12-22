@@ -2,12 +2,12 @@
   "format": "shinken-alarm-update",
   "version": 1,
   "android": {
-    "versionCode": 57,
-    "versionName": "1.18.11",
-    "url": "https://lovanddes.github.io/shinken-alarm/update/shinken-alarm-android-1.18.11.apk",
-    "sha256": "c03c7497f5c902f89afab3b1908fe7d73541c82b1f31b74fb1dad61b47a0e266",
-    "notes": "回報問題:預設只顯示精簡版,按「展開全部」才看完整內容;鬧鐘標題不再出現在回報裡\n修正:小睡鬧鐘答完題後,通知列的「還在響」通知會確實消失",
-    "date": "2026-11-19"
+    "versionCode": 58,
+    "versionName": "1.18.12",
+    "url": "https://lovanddes.github.io/shinken-alarm/update/shinken-alarm-android-1.18.12.apk",
+    "sha256": "c83b23dfaf413b37d903b547ba641d71ce50b2d375e17193db422d68877436e3",
+    "notes": "加強防漏響:多兩層補叫,漏掉的會自動補響\n編輯鬧鐘新增「在手機時鐘設替補」:晚 2 分鐘再叫你一次\n手機曾把鬧鐘凍住時,設定頁會告訴你哪天、晚了幾分鐘、要改哪裡",
+    "date": "2026-12-22"
   },
   "windows": {
     "version": "1.17.4",
