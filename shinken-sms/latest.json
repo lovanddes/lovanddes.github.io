@@ -2,11 +2,11 @@
   "format": "shinken-sms-update",
   "version": 1,
   "android": {
-    "versionCode": 17,
-    "versionName": "0.1.16",
-    "url": "https://lovanddes.github.io/shinken-sms/update/shinken-sms-0.1.16.apk",
-    "sha256": "03235c3e5fa0f15dfa0c6f74409d36f9f17175776a8f5182b6682973562fcb6d",
-    "notes": "防詐加強:會認出假短劇App(黃果、紅果、抖陰)和要你裝來路不明App的簡訊\n有人叫你開「無障礙權限」「輔助功能」時會警告\n銀行、醫院、165的正常通知不會被誤當成詐騙",
+    "versionCode": 18,
+    "versionName": "0.1.17",
+    "url": "https://lovanddes.github.io/shinken-sms/update/shinken-sms-0.1.17.apk",
+    "sha256": "f5ca1e45ed4a1ef76c7cf437b93269d14b22e107b1e26262df3888f29cf8e715",
+    "notes": "防詐補強:「請勿○○並安裝○○」這種夾帶話術也抓得到\n「apk」後面直接接網址的簡訊不會再漏掉",
     "date": "2026-12-22"
   }
 }
