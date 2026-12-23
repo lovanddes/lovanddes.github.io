@@ -1,41 +1,20 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "one_line": "",
  "sections": [
   {
    "name": "今天的看點",
    "items": [
     {
-     "title": "Google推AI代理手機版",
+     "title": "GPT-5.6 凌晨停用",
      "body": [
       {
        "label": "為什麼熱:",
-       "text": "Google 於 12 月 21 日推出 Antigravity 原生手機 App（支援 iOS 與 Android），並同步擴大開放雲端 Remote Agents 給免費用戶。使用者透過手機上的任務控制介面，就算電腦關機也能遠端追蹤並核准 AI 代理執行任務，卡關時還會收到推播通知。台灣科技媒體與開發者社群紛紛轉發，熱議以後出門在外也能遠端盯著 AI 加班。"
+       "text": "OpenAI 於台灣時間 12 月 24 日凌晨 2 點起，正式在 ChatGPT 付費方案停用僅服役約 167 天的 GPT-5.6 Sol（Work 與 Codex 也同步停用 GPT-5.6 Terra），並將用戶導向後繼模型。由於既有對話後續去向仍未明朗，引發依賴舊模型語感與工作流程的付費用戶熱議與請願保留。"
       },
       {
        "label": "新跪的角度:",
-       "text": "我以為把工作交給雲端代理就能安心下班，結果只是把電腦前的待辦，變成手機上隨時跳出來的核准通知。"
-      },
-      {
-       "label": "建議欄目:",
-       "text": "【頭上的龍蝦又重了】"
-      }
-     ],
-     "sources": [
-      "https://www.inside.com.tw/article/43230-google-antigravity-mobile-app-android-ios-remote-agents-remote-control-push-approval",
-      "https://technews.tw/2026/12/22/google-antigravity-mobile-remote-ai-agents/"
-     ]
-    },
-    {
-     "title": "DeepSeek傳改按量計費",
-     "body": [
-      {
-       "label": "為什麼熱:",
-       "text": "12 月 22 至 23 日多家媒體報導，一向對一般用戶免費的 DeepSeek 傳出即將在網頁版與 App 導入付費機制，捨棄包月訂閱制、改採依 Token 用量計算的按量計費，免費額度用完後可自行切換付費開關。先前對話框右下角已開始顯示每輪消耗的 Token 數與預估金額，引發網友熱議免費 AI 時代是否告一段落。"
-      },
-      {
-       "label": "新跪的角度:",
-       "text": "我連包月都捨不得把額度用完，現在對話框旁邊還要開始算字計價，感覺自己每次跟水母客套一句「謝謝」都在跳表。"
+       "text": "我也是那個好不容易才跟這隻水母磨合出上班默契，結果它半夜兩點突然被通知畢業的人"
       },
       {
        "label": "建議欄目:",
@@ -43,20 +22,39 @@
       }
      ],
      "sources": [
-      "https://www.cna.com.tw/news/ait/202612220057.aspx",
-      "https://udn.com/news/story/7333/9956480"
+      "https://technews.tw/2026/12/23/chatgpt-paid-plans-discontinue-gpt-5-6-sol-december-23/"
      ]
     },
     {
-     "title": "年終與加薪預期調查出爐",
+     "title": "AI 串起辦公軟體三巨頭",
      "body": [
       {
        "label": "為什麼熱:",
-       "text": "國泰金控於 12 月 21 日發布 2026 年 12 月國民經濟信心調查，結果顯示 57% 民眾預期今年年終獎金落在 1 至 3 個月、27% 預期不到 1 個月。對於明年薪資調整，雖有 54% 預期調升，但僅 11% 預期調幅高於 3%，另有 42% 認為薪水維持不變，在歲末年終引發上班族對實質薪資與年終行情的共鳴討論。"
+       "text": "TechNews 科技新報 12 月 23 日報導，OpenAI 升級微軟 Office 增益集，正式打通 ChatGPT 與 Word、Excel、PowerPoint 之間的對話紀錄與帳號記憶。現在連免費版用戶只要安裝一次外掛，就能在辦公軟體側邊欄直接接續手機或網頁上的對話繼續產出檔案，免去手動複製貼上。"
       },
       {
        "label": "新跪的角度:",
-       "text": "我看著過半數的人預期加薪不到三趴，突然覺得自己連年底開績效面談前先問 AI 怎麼談薪水，都有點多此一舉。"
+       "text": "我也是那個還在練習複製貼上不要貼錯格，辦公室三件套卻已經自己牽起手來找 AI 聊天的人"
+      },
+      {
+       "label": "建議欄目:",
+       "text": "【頭上的龍蝦又重了】"
+      }
+     ],
+     "sources": [
+      "https://technews.tw/2026/12/23/continue-your-analysis-across-chatgpt-and-office/"
+     ]
+    },
+    {
+     "title": "普發一萬 1/20 預登記",
+     "body": [
+      {
+       "label": "為什麼熱:",
+       "text": "行政院 12 月 23 日正式接獲立法院同意函後，財政部公布普發一萬元五大領取管道與時程，預計 2027 年 1 月 20 日開放全民上網預登記，完成者最快 1 月 26 日農曆年前入帳；ATM 與郵局領現則排在年後的 2 月 15 日與 22 日，引發上班族關注年前領取節奏與防詐提醒。"
+      },
+      {
+       "label": "新跪的角度:",
+       "text": "我也是那個平常連待辦都懶得打開，一看到 1 月 20 號要上網預登記才趕快設三個鬧鐘怕錯過領錢的人"
       },
       {
        "label": "建議欄目:",
@@ -64,7 +62,9 @@
       }
      ],
      "sources": [
-      "https://www.ctee.com.tw/news/20261222700103-439901"
+      "https://www.cna.com.tw/news/afe/202612230074.aspx",
+      "https://money.udn.com/money/story/5648/9958511",
+      "https://www.bnext.com.tw/article/93327/2027-10000-cash-payment-guide"
      ]
     }
    ]
