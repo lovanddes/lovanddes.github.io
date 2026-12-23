@@ -1,88 +1,89 @@
 {
- "date": "2026-12-23",
- "one_line": "AI拼獲利與法規落地，中東戰火與美關稅牽動全球通膨與貿易。",
+ "date": "2026-12-24",
+ "one_line": "AI網攻與安全監管升溫，美中稀土晶片角力與中東俄烏戰火持續。",
  "sections": [
   {
    "name": "科技新知",
    "items": [
     {
-     "title": "美FTC聯手兩州提告Roblox",
+     "title": "AI駭客攻勢猛，資安防護求助飆30倍",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國聯邦貿易委員會（FTC，負責消費者保護的聯邦機構）於12月22日聯合賓州與猶他州，正式對線上遊戲平台Roblox及其執行長提告。訴狀指控該平台設計過度追求留存率與營收，未有效過濾語音及文字聊天，放任兒童與青少年暴露於網路性掠奪者風險，並涉嫌違反兒童線上隱私保護法（COPPA）。"
+       "text": "網路基礎設施大廠 Cloudflare 表示，12 月以來緊急資安應變團隊接獲的求助電話暴增 30 倍（約 3,000%）。主因是駭客開始大量使用「自主式 AI 攻擊工具」（能自動掃描漏洞並反覆嘗試入侵的 AI 程式），專挑企業防衛較弱的測試環境或遺忘的 API（應用程式介面）下手。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這是美國聯邦政府首度直接對Roblox採取法律行動，過去已有13個州提出類似訴訟。Roblox在台灣年輕族群與國小學童間同樣普及，此案將迫使大型兒少數位平台全面檢討家長監護與對話過濾機制。"
+       "text": "這顯示 AI 不再只是寫程式幫手，也已成為自動化網路攻擊武器。對台灣企業與一般上班族來說，過去只守住正式對外網站已不夠，內部測試系統與帳號密碼管理都得跟著升級。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
+      "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
      ]
     },
     {
-     "title": "Meta推AI分身互連網路Muse",
+     "title": "奧特曼倡設美國聯邦機構納管AI安全",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "Meta在12月21日至22日推出「Muse Network」，讓使用者的個人AI代理人（AI Agent，能替人自主執行任務的AI程式）可以透過加密通道，與親友或同事的AI代理人直接溝通協調。雙方AI能自動比對行事曆、安排聚餐或接送時間，並建立共享空間整理旅遊或採購清單，人類可隨時審查對話紀錄並設定分享權限。"
+       "text": "OpenAI 執行長奧特曼提出五項原則，呼籲美國政府成立專門的聯邦機構來監管最頂尖的 AI 實驗室，取代各州各自為政的規範。該機構將對高階模型設定能力上限、要求業者提交「安全證明」，並有權進入實驗室內部檢查，未來甚至可能限制 AI 比人類聰明太多的幅度。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這代表AI應用正從「人機一對一問答」走向「AI分身替人類彼此交涉」，並已整合進WhatsApp等日常通訊軟體。未來台灣上班族排程與跨團隊協調，可望大幅減少來回確認的瑣碎時間，但也考驗隱私授權控管。"
+       "text": "AI 龍頭主動要求政府設專責機構「管自己」，反映前沿模型能力已逼近安全臨界點。美國若建立統一的聯邦監管標準，將直接影響全球 AI 產品的開發節奏與合規門檻。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+      "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
      ]
     },
     {
-     "title": "白宮發AI備忘錄：用現行法嚴管",
+     "title": "特斯拉交付首輛無方向盤自駕車",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "白宮「超級智慧工作小組」（Super Intelligence Force）於12月22日發布19頁法律備忘錄，明確表示無須另立全新的聯邦AI專法，既有聯邦刑法、民法與監管法規已足夠處理AI帶來的傷害。備忘錄要求各部會積極執法，將兒童傷害、金融詐欺、網攻關鍵基礎設施與國安列為四大重點，並強調開發商與使用者都可能須負法律責任。"
+       "text": "特斯拉在美國德州奧斯汀正式將第一輛沒有方向盤與踏板的雙人座無人計程車「Cybercab」交給外部私人買家。新車售價 29,990 美元，但車主每月必須綁定支付 299 美元的自駕軟體訂閱費才能上路，且行駛範圍受限於特斯拉指定的核准區域。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這確立了川普政府「不設過度事前管制、但事後嚴格追責」的AI治理路線，以維持美國的軍事與金融領先優勢。對計畫赴美發展或導入AI服務的台灣企業而言，雖少了合規新法門檻，但產品出事後的求償與執法風險將明顯升高。"
+       "text": "這是純無人駕駛車首度以私家車形式交到一般消費者手上，不過美國國家公路交通安全管理局（NHTSA）仍在調查無傳統煞車與後照鏡的合規性，自駕車真正普及還得先過法規關。"
       }
      ],
      "sources": [
-      "https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans"
+      "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
      ]
     },
     {
-     "title": "Uber攜文遠知行赴倫敦測自駕車",
+     "title": "輝達在陸受阻，英特爾傳奪百億美元單",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "叫車平台Uber與中國自動駕駛公司文遠知行（WeRide）於12月22日宣布擴大合作，將於未來幾週把GXR自駕車隊帶進英國倫敦，展開道路測繪與公開測試。這是雙方繼阿布達比、杜拜、利雅德等地部署自駕計程車（Robotaxi，無人駕駛載客服務）後，進一步搶進歐洲主要首都市場。"
+       "text": "據路透獨家報導，趁著輝達（Nvidia）因出口管制與合規審查在中國市場受阻，英特爾（Intel）已取得字節跳動、阿里巴巴與騰訊等中國科技巨頭的採購承諾，將供應超過 200 萬顆即將推出的「Crescent Island」AI 晶片，總金額估達 160 億至 220 億美元。不過這筆大單仍可能受美國出口許可審查影響。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "英國政府正積極推動自駕車商業化法規，顯示無人計程車正加速從中東、中美試驗場走向歐洲核心都會區。隨著全球自駕車隊規模擴大，也將持續帶動車用感測器、高階車用晶片與車聯網供應鏈需求。"
+       "text": "若交易順利成行，不僅為苦於轉型的英特爾注入強心針，也顯示中國科技業正急著分散對輝達的依賴；台灣半導體與伺服器供應鏈後續也須觀察訂單消長。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
+      "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/22/intel-wins-major-china-ai-chip-commitments-as-nvidia-falters-reuters-exclusive/"
      ]
     },
     {
-     "title": "AI新創曾賣一元賠三元，自研翻正",
+     "title": "標普降輝達信評至AA-，點名治理風險",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "據彭博（Bloomberg）12月22日報導，AI搜尋新創Perplexity在2025年第四季的毛利率（扣除直接運算成本後的獲利比例）曾跌至負219%，相當於每賺1美元就要花3.19美元支付向OpenAI、Anthropic等大廠租用頂尖模型的費用與免費版算力。直到2026年第三季，該公司將多數流量轉向自研與較便宜的開源模型（程式碼公開、可自行部署調整的AI），毛利率才回升至正17%（若排除免費用戶則約50%）。"
+       "text": "國際信評機構標準普爾（S&P）將輝達的長期信用評等由 AA 下調一級至 AA-，並維持負向展望。標普強調輝達財務體質與現金流依然強健，但點名其財務內控有重大缺失、高層經歷動盪，加上美國聯邦與州政府正調查其出口合規及部分輸往台灣的管制產品流向，構成治理與風險管理隱憂。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這份罕見曝光的財務數字，揭示AI新創過去「燒錢買算力換成長」的商業模式已難以持續。對台灣企業與軟體開發商來說，導入AI時不再只追逐最貴的頂尖模型，改採自研或開源模型混搭將成為控制成本的關鍵。"
+       "text": "信評調降通常會提高企業舉債成本，對現金充裕的輝達短期衝擊有限，但報告直接點名輸台產品與出口合規調查，提醒台灣科技供應鏈必須高度留意美方合規紅線。"
       }
      ],
      "sources": [
-      "https://qz.com/ai-startups-negative-gross-margins-openai-anthropic-costs-122226"
+      "https://www.businesstimes.com.sg/international/global/nvidia-risk-rating-cut-sp-over-governance-concerns",
+      "https://gizmodo.com/sp-downgrades-nvidia-to-aa-warns-it-may-go-lower-if-investigators-find-more-dirt-2000855791"
      ]
     }
    ]
@@ -91,51 +92,51 @@
    "name": "國際趨勢",
    "items": [
     {
-     "title": "美課無煙煤重稅，台灣獲15%上限",
+     "title": "反制美晶片法，中國傳擬禁稀土出口",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國總統川普簽署公告，援引《貿易擴張法》232條款（美國總統以國家安全為由加徵關稅的法源），宣布自2027年1月11日起對進口無煙煤（鋼鐵冶煉與國防工業關鍵原料）課徵100%從價關稅。不過，台灣、日本、南韓、歐盟與瑞士等貿易夥伴則適用總稅率15%的優惠上限，英國稅率為10%。"
+       "text": "據路透獨家報導，為反制美國國會通過新版晶片出口管制法案並施壓日本、荷蘭配合封鎖，中國正考慮大幅擴大稀土（製造晶片、電動車馬達與軍武不可或缺的關鍵礦物）出口限制，甚至不排除全面禁止出口。報導指出，北京也研擬將管制延伸到使用中國稀土的外國半導體製造設備，但目前還沒證實最終拍板內容。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "雖然一般供應國如中國、秘魯將面臨高額關稅壁壘，但台灣因先前談判框架而保住15%稅率上限，暫時避開100%重稅衝擊。這也再次反映川普政府持續把國安關稅延伸至基礎工業原料，並透過差別稅率區隔盟友與競爭對手。"
+       "text": "美中科技戰正從晶片一路燒向關鍵原料，一旦中國祭出稀土禁令或長臂管轄，全球半導體設備與電子製造業的成本和交期都可能受波及，對以科技製造為主的台灣影響尤深。"
       }
      ],
      "sources": [
-      "https://www.straitstimes.com/world/united-states/trump-announces-100-tariff-on-us-anthracite-coal-imports-on-national-security-grounds"
+      "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
      ]
     },
     {
-     "title": "中東襲擊頻傳，布蘭特油價破93美元",
+     "title": "俄軍空襲基輔，紅十字會辦事處起火",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "中東局勢於12月22日再度升溫，荷姆茲海峽傳出油輪爆炸、沙烏地阿拉伯能源設施遭青年運動（Houthi）襲擊，伊朗革命衛隊更宣稱發射飛彈攻擊駐科威特美軍基地的愛國者防空系統（目前尚未獲獨立證實）。受供應中斷風險推升，布蘭特原油單日大漲約3%突破每桶93美元，連帶推高歐元區公債殖利率。"
+       "text": "就在美國斡旋的耶誕節停火協議生效前數小時，俄羅斯對烏克蘭基輔等地發動大規模飛彈與無人機空襲，擊中位於基輔市中心的紅十字國際委員會（ICRC）辦事處並引發火勢，造成至少一人受傷及部分建築無法運作。紅十字會與烏克蘭外長均強烈譴責俄軍攻擊標示明確的人道機構。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "國際油價一改先前走低態勢急速反彈，若波斯灣與紅海航運風險延續至明年初，恐讓全球原本趨緩的通膨再度抬頭。對高度仰賴進口能源的台灣而言，未來幾個月的發電燃料成本、航空與海運運價都將面臨上行壓力。"
+       "text": "停火前夕仍鎖定首都與人道組織設施轟炸，顯示俄烏戰場互信極低，短期內想靠節慶停火走向實質和平協議恐怕相當困難，歐洲安全與能源市場的不確定性將持續延燒。"
       }
      ],
      "sources": [
-      "https://www.fidelity.com/news/article/international/202612221030RTRSNEWSCOMBINED_L1N47X0EX_1"
+      "https://www.kyivpost.com/post/93792"
      ]
     },
     {
-     "title": "路透：加國分散出口難補美國缺口",
+     "title": "美無人機在伊拉克擊斃伊朗官員引報復",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "路透社12月22日分析指出，加拿大總理卡尼積極推動貿易多元化以降低對美依賴，雖成功替原油、黃金與油菜籽等免關稅大宗商品找到新買家，但遭到美國232條款重稅打擊的汽車、鋼鐵與鋁材等高附加價值製造業卻難以轉向。統計顯示，加拿大製造業在非美市場每搶回1美元訂單，仍遠補不回美國市場流失的金額，整體僅挽回約兩成損失。"
+       "text": "伊拉克南部濟加爾省一輛行駛於公路的車輛日前遭無人機空襲，伊朗駐巴斯拉總領事證實車上四名死者全為伊朗公民，報導指其中包含伊朗革命衛隊聖城軍的中階指揮官；美國官員私下向媒體透露空襲由美軍執行，但五角大廈尚未正式證實。伊拉克政府痛批美方侵犯主權，伊朗則揚言將予以「痛擊報復」。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這項數據潑了「完全與美國市場脫鉤」一盆冷水，證明大宗物資容易轉賣，但精密製造業供應鏈極難在短期內找到等量替代市場。對同樣以製造業出口為主、且高度依賴美國需求的台灣企業而言，是極具警訊的真實案例。"
+       "text": "這起跨境定點清除行動讓美伊與伊拉克的緊張局勢再度急遽升高，接下來幾個月中東美軍基地、紅海與波斯灣航運及國際油價都面臨更高的衝突風險。"
       }
      ],
      "sources": [
-      "https://www.investing.com/news/economic-indicators/analysiscanada-diversifies-trade-in-tarifffree-sectors-while-manufacturers-struggle-5099957"
+      "https://www.timesofisrael.com/liveblog_entry/iranian-consul-says-iraq-drone-attack-victims-targeted-for-their-nationality/"
      ]
     }
    ]
