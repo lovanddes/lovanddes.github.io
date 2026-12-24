@@ -1,89 +1,91 @@
 {
- "date": "2026-12-24",
- "one_line": "AI網攻與安全監管升溫，美中稀土晶片角力與中東俄烏戰火持續。",
+ "date": "2026-12-25",
+ "one_line": "美中貿易暫休兵半年，AI 資安與半導體材料競賽仍升溫。",
  "sections": [
   {
    "name": "科技新知",
    "items": [
     {
-     "title": "AI駭客攻勢猛，資安防護求助飆30倍",
+     "title": "三星玻璃基板通過博通與台積電測試",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "網路基礎設施大廠 Cloudflare 表示，12 月以來緊急資安應變團隊接獲的求助電話暴增 30 倍（約 3,000%）。主因是駭客開始大量使用「自主式 AI 攻擊工具」（能自動掃描漏洞並反覆嘗試入侵的 AI 程式），專挑企業防衛較弱的測試環境或遺忘的 API（應用程式介面）下手。"
+       "text": "韓國三星電機在半導體「玻璃基板」（用超薄玻璃取代傳統塑膠，讓高階晶片更平整、不易受熱變形的底座材料）研發取得突破，成為業界首家通過美國晶片大廠博通成品封裝測試的廠商。這次測試特別將實際的 AI 晶片與被動元件直接裝在玻璃基板上進行驗證，並交由台積電負責先進封裝與測試。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這顯示 AI 不再只是寫程式幫手，也已成為自動化網路攻擊武器。對台灣企業與一般上班族來說，過去只守住正式對外網站已不夠，內部測試系統與帳號密碼管理都得跟著升級。"
+       "text": "玻璃基板被視為下一代大型 AI 處理器的關鍵材料，這次通過實測代表技術距離量產又近一步，台灣半導體封裝供應鏈也在其中扮演關鍵角色。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+      "https://www.thelec.net/news/articleView.html?idxno=16764"
      ]
     },
     {
-     "title": "奧特曼倡設美國聯邦機構納管AI安全",
+     "title": "SK海力士砸百億美元設AI投資基金",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "OpenAI 執行長奧特曼提出五項原則，呼籲美國政府成立專門的聯邦機構來監管最頂尖的 AI 實驗室，取代各州各自為政的規範。該機構將對高階模型設定能力上限、要求業者提交「安全證明」，並有權進入實驗室內部檢查，未來甚至可能限制 AI 比人類聰明太多的幅度。"
+       "text": "韓國記憶體大廠 SK 海力士董事會於 12 月 23 日拍板，將在 2027 年全年分季出資約 13.4 兆韓元（約 100 億美元），成立外部 AI 與半導體投資基金。這筆資金將交由外部獨立資產管理機構操作，鎖定 AI 基礎設施、機器人與自駕車等長線技術佈局，且公司強調不會影響現有的股利與買回庫藏股政策。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "AI 龍頭主動要求政府設專責機構「管自己」，反映前沿模型能力已逼近安全臨界點。美國若建立統一的聯邦監管標準，將直接影響全球 AI 產品的開發節奏與合規門檻。"
+       "text": "在高頻寬記憶體需求帶動營收大增後，SK 海力士把龐大現金轉往投資上下游生態系，顯示半導體大廠正透過資本結盟搶占下一波 AI 硬體話語權。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+      "https://www.chosun.com/english/industry-en/2026/12/24/4PTQMN6CVZBJJDSQ4PMI446E3U/",
+      "https://www.aa.com.tr/en/economy/sk-hynix-to-invest-10b-in-ai-semiconductor-sectors-in-2027/4169415"
      ]
     },
     {
-     "title": "特斯拉交付首輛無方向盤自駕車",
+     "title": "資安大廠砸五億美元買AI新創",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "特斯拉在美國德州奧斯汀正式將第一輛沒有方向盤與踏板的雙人座無人計程車「Cybercab」交給外部私人買家。新車售價 29,990 美元，但車主每月必須綁定支付 299 美元的自駕軟體訂閱費才能上路，且行駛範圍受限於特斯拉指定的核准區域。"
+       "text": "資安大廠 Palo Alto Networks 宣布將收購成立僅兩年的以色列資安新創 Terra Security，據多家外媒報導交易金額估計約 5 億至 5.5 億美元。Terra Security 主打「代理式攻防資安」（派出大量 AI 程式代理搭配人類監督，自動模擬駭客攻擊企業網站與雲端系統來提前抓漏），預計併入買方的自主資安平台。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這是純無人駕駛車首度以私家車形式交到一般消費者手上，不過美國國家公路交通安全管理局（NHTSA）仍在調查無傳統煞車與後照鏡的合規性，自駕車真正普及還得先過法規關。"
+       "text": "當駭客也開始用 AI 自動發動攻擊，傳統人工定期檢測已經來不及，企業資安正加速轉向「用 AI 對抗 AI」的自動化防禦。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+      "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders",
+      "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
      ]
     },
     {
-     "title": "輝達在陸受阻，英特爾傳奪百億美元單",
+     "title": "待辦軟體Things開放接AI",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "據路透獨家報導，趁著輝達（Nvidia）因出口管制與合規審查在中國市場受阻，英特爾（Intel）已取得字節跳動、阿里巴巴與騰訊等中國科技巨頭的採購承諾，將供應超過 200 萬顆即將推出的「Crescent Island」AI 晶片，總金額估達 160 億至 220 億美元。不過這筆大單仍可能受美國出口許可審查影響。"
+       "text": "蘋果生態系知名的待辦清單軟體 Things 在新版測試版中正式加入「模型上下文協定」（MCP，一種讓 AI 聊天機器人安全讀取並操作外部軟體的共通標準），讓用戶能直接請 ChatGPT 或 Claude 幫忙整理行程與清單。為了兼顧隱私，開發商把功能拆成兩套：只有 Mac 電腦本地端能讀取既有筆記，手機雲端版則設計為「只能寫入新任務、無法偷看舊資料」。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "若交易順利成行，不僅為苦於轉型的英特爾注入強心針，也顯示中國科技業正急著分散對輝達的依賴；台灣半導體與伺服器供應鏈後續也須觀察訂單消長。"
+       "text": "上班族不用再複製貼上把行事曆丟給 AI，未來在對話框說一聲就能直接改待辦清單，同時展示了軟體商如何把 AI 權限鎖在安全範圍內。"
       }
      ],
      "sources": [
-      "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/22/intel-wins-major-china-ai-chip-commitments-as-nvidia-falters-reuters-exclusive/"
+      "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
      ]
     },
     {
-     "title": "標普降輝達信評至AA-，點名治理風險",
+     "title": "太空站冷卻故障，太空人平安夜搶修",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "國際信評機構標準普爾（S&P）將輝達的長期信用評等由 AA 下調一級至 AA-，並維持負向展望。標普強調輝達財務體質與現金流依然強健，但點名其財務內控有重大缺失、高層經歷動盪，加上美國聯邦與州政府正調查其出口合規及部分輸往台灣的管制產品流向，構成治理與風險管理隱憂。"
+       "text": "國際太空站外部的「冷卻迴路 B」在 12 月 21 日因幫浦模組故障意外停機，NASA 緊急在 12 月 24 日平安夜安排兩名太空人出艙進行美國第 102 次太空漫步搶修。太空人順利鬆開電路與螺栓，但因一條冷卻液軟管接頭卡住而延後進度，NASA 已排定 12 月 26 日再度出艙完成更換。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "信評調降通常會提高企業舉債成本，對現金充裕的輝達短期衝擊有限，但報告直接點名輸台產品與出口合規調查，提醒台灣科技供應鏈必須高度留意美方合規紅線。"
+       "text": "雖然太空站還有另一套備援冷卻系統維持運作，但失去雙重備援讓高空實驗與人員安全風險升高，也考驗太空站高齡設備的緊急維修能力。"
       }
      ],
      "sources": [
-      "https://www.businesstimes.com.sg/international/global/nvidia-risk-rating-cut-sp-over-governance-concerns",
-      "https://gizmodo.com/sp-downgrades-nvidia-to-aa-warns-it-may-go-lower-if-investigators-find-more-dirt-2000855791"
+      "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+      "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line"
      ]
     }
    ]
@@ -92,51 +94,53 @@
    "name": "國際趨勢",
    "items": [
     {
-     "title": "反制美晶片法，中國傳擬禁稀土出口",
+     "title": "美中延長貿易休戰協議半年至七月",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "據路透獨家報導，為反制美國國會通過新版晶片出口管制法案並施壓日本、荷蘭配合封鎖，中國正考慮大幅擴大稀土（製造晶片、電動車馬達與軍武不可或缺的關鍵礦物）出口限制，甚至不排除全面禁止出口。報導指出，北京也研擬將管制延伸到使用中國稀土的外國半導體製造設備，但目前還沒證實最終拍板內容。"
+       "text": "美國財政部長貝森特與貿易代表葛里爾宣布，美中已同意將「釜山貿易休戰協議」延長六個月，讓原本明年 1 月 10 日到期的協議延後至 2027 年 7 月 10 日，中國商務部隨後也證實。這份協議暫時凍結雙方部分高額關稅與新的科技出口限制，並維持中國對美國農產品採購及關鍵礦物與稀土的供應流通。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "美中科技戰正從晶片一路燒向關鍵原料，一旦中國祭出稀土禁令或長臂管轄，全球半導體設備與電子製造業的成本和交期都可能受波及，對以科技製造為主的台灣影響尤深。"
+       "text": "這讓全球供應鏈與股市在年底獲得半年喘息空間，但美國國會近期剛通過更嚴格的 AI 晶片出口法案，代表美中科技角力仍暗潮洶湧，台灣外銷製造業仍須留意明年中期的變數。"
       }
      ],
      "sources": [
-      "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
+      "https://www.cnn.com/2026/12/23/business/us-china-extend-trade-truce"
      ]
     },
     {
-     "title": "俄軍空襲基輔，紅十字會辦事處起火",
+     "title": "美制裁波及，刑事法院急建歐元金流",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "就在美國斡旋的耶誕節停火協議生效前數小時，俄羅斯對烏克蘭基輔等地發動大規模飛彈與無人機空襲，擊中位於基輔市中心的紅十字國際委員會（ICRC）辦事處並引發火勢，造成至少一人受傷及部分建築無法運作。紅十字會與烏克蘭外長均強烈譴責俄軍攻擊標示明確的人道機構。"
+       "text": "路透社獨家披露，受美國川普政府制裁波及，荷蘭荷商銀行（ABN Amro）計畫自明年 2 月起逐步停止對國際刑事法院（ICC，負責審理戰爭罪與種族滅絕罪的國際法庭）提供銀行服務，以避開 4 月豁免期滿後的美國重罰。法院主計官向路透社坦言營運不能只看商業銀行臉色，已敦促歐洲成員國緊急建立完全脫離美元體系的「歐元中央結算系統」。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "停火前夕仍鎖定首都與人道組織設施轟炸，顯示俄烏戰場互信極低，短期內想靠節慶停火走向實質和平協議恐怕相當困難，歐洲安全與能源市場的不確定性將持續延燒。"
+       "text": "美國制裁的影響力正透過商業銀行的美元業務外溢到國際機構，迫使歐洲認真思考建立獨立於美元之外的主權金融管道，長遠將影響全球金融清算版圖。"
       }
      ],
      "sources": [
-      "https://www.kyivpost.com/post/93792"
+      "https://www.dutchnews.nl/2026/12/abn-amro-plans-to-cut-ties-with-icc-over-us-sanctions-reuters/",
+      "https://nltimes.nl/2026/12/24/international-criminal-court-seeks-move-accounts-central-bank-amid-us-sanctions"
      ]
     },
     {
-     "title": "美無人機在伊拉克擊斃伊朗官員引報復",
+     "title": "商船遇襲創新高，IEA示警能源轉向",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "伊拉克南部濟加爾省一輛行駛於公路的車輛日前遭無人機空襲，伊朗駐巴斯拉總領事證實車上四名死者全為伊朗公民，報導指其中包含伊朗革命衛隊聖城軍的中階指揮官；美國官員私下向媒體透露空襲由美軍執行，但五角大廈尚未正式證實。伊拉克政府痛批美方侵犯主權，伊朗則揚言將予以「痛擊報復」。"
+       "text": "英國《金融時報》引述海事安全機構 Ambrey 數據指出，2026 年全球有超過 504 艘商船因武裝衝突遇襲或受波及，創下近四十年來最危險紀錄，數量是去年的近六倍。國際能源總署（IEA，協調全球能源政策的國際機構）署長比羅爾受訪警告，美伊衝突與荷姆茲海峽受阻正開啟「能源新世界」，各國未來將把供應安全擺在低價之前。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這起跨境定點清除行動讓美伊與伊拉克的緊張局勢再度急遽升高，接下來幾個月中東美軍基地、紅海與波斯灣航運及國際油價都面臨更高的衝突風險。"
+       "text": "航運繞道與保費飆升會直接推高全球貨運與能源成本，台灣高度仰賴進口石油與天然氣，未來電價與物價恐怕更難回到過去的低成本時代。"
       }
      ],
      "sources": [
-      "https://www.timesofisrael.com/liveblog_entry/iranian-consul-says-iraq-drone-attack-victims-targeted-for-their-nationality/"
+      "https://energynow.com/2026/12/us-iran-war-triggers-profound-shift-in-energy-markets-iea-chief-tells-ft/",
+      "https://cargocompass.eu/news/ambrey-2026-most-dangerous-year-shipping-504-vessels-hit/"
      ]
     }
    ]
