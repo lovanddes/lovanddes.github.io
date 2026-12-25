@@ -2,11 +2,11 @@
   "format": "shinken-qr-update",
   "version": 1,
   "android": {
-    "versionCode": 6,
-    "versionName": "0.1.5",
-    "url": "https://lovanddes.github.io/shinken-qr/update/shinken-qr-0.1.5.apk",
-    "sha256": "810dbaed23f7a87742aec6fc179fe53f010d27c84a59e92b8a5fd2dc33097b53",
-    "notes": "換上真劍家族新外觀:統一配色、左上小水母\n新增更新頁、深色模式、超大字更好讀",
-    "date": "2026-12-21"
+    "versionCode": 7,
+    "versionName": "0.1.6",
+    "url": "https://lovanddes.github.io/shinken-qr/update/shinken-qr-0.1.6.apk",
+    "sha256": "cb48c1396b12f2c483a673dadcc25ce7c492bbb011bc72843f82d746f4273741",
+    "notes": "左上角換成正確的小水母",
+    "date": "2026-12-25"
   }
 }
