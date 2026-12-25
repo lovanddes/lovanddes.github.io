@@ -2,11 +2,11 @@
   "format": "shinken-speed-update",
   "version": 1,
   "android": {
-    "versionCode": 5,
-    "versionName": "0.2.3",
-    "url": "https://lovanddes.github.io/shinken-speed/update/shinken-speed-0.2.3.apk",
-    "sha256": "d2e6673d7b5e2e22b438bdcca6e07860d90eb8916b7da27d7cf2c3c5b049056e",
-    "notes": "首次發布(正式簽章)",
-    "date": "2026-12-22"
+    "versionCode": 6,
+    "versionName": "0.2.4",
+    "url": "https://lovanddes.github.io/shinken-speed/update/shinken-speed-0.2.4.apk",
+    "sha256": "b1f93593d78938f5d9919891d4e23047b90d0ee4083576636eb8b0fbc11eda63",
+    "notes": "換新圖示,每個分頁都有小水母",
+    "date": "2026-12-25"
   }
 }
