@@ -1,91 +1,88 @@
 {
- "date": "2026-12-25",
- "one_line": "美中貿易暫休兵半年，AI 資安與半導體材料競賽仍升溫。",
+ "date": "2026-12-26",
+ "one_line": "軟銀緩推AI基建上市，日韓爆政府個資外洩，日本擴張防衛預算",
  "sections": [
   {
    "name": "科技新知",
    "items": [
     {
-     "title": "三星玻璃基板通過博通與台積電測試",
+     "title": "軟銀暫緩AI資料中心部門上市",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "韓國三星電機在半導體「玻璃基板」（用超薄玻璃取代傳統塑膠，讓高階晶片更平整、不易受熱變形的底座材料）研發取得突破，成為業界首家通過美國晶片大廠博通成品封裝測試的廠商。這次測試特別將實際的 AI 晶片與被動元件直接裝在玻璃基板上進行驗證，並交由台積電負責先進封裝與測試。"
+       "text": "據彭博報導，軟銀集團（SoftBank）已暫緩旗下能源與資料中心建設部門 SB Energy 的那斯達克上市計畫，該上市案原訂募資 50 億至 70 億美元，用於支應為 OpenAI 在美國俄亥俄州興建的 5,000 億美元大型資料中心園區。消息傳出後，軟銀週五在東京股價下跌 3.7%，外媒並指軟銀正評估將馬來西亞作為備案地點。此外，輝達為該園區提供的 1,050 億美元履約擔保，前提是機房必須實際完工。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "玻璃基板被視為下一代大型 AI 處理器的關鍵材料，這次通過實測代表技術距離量產又近一步，台灣半導體封裝供應鏈也在其中扮演關鍵角色。"
+       "text": "這顯示 AI 算力基建的燒錢速度已讓資本市場與債權人轉趨謹慎，若大型園區融資卡關或延後，連帶影響輝達高階晶片與台廠伺服器供應鏈的實際出貨節奏。"
       }
      ],
      "sources": [
-      "https://www.thelec.net/news/articleView.html?idxno=16764"
+      "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre"
      ]
     },
     {
-     "title": "SK海力士砸百億美元設AI投資基金",
+     "title": "日本核定160兆日圓半導體AI計畫",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "韓國記憶體大廠 SK 海力士董事會於 12 月 23 日拍板，將在 2027 年全年分季出資約 13.4 兆韓元（約 100 億美元），成立外部 AI 與半導體投資基金。這筆資金將交由外部獨立資產管理機構操作，鎖定 AI 基礎設施、機器人與自駕車等長線技術佈局，且公司強調不會影響現有的股利與買回庫藏股政策。"
+       "text": "日本內閣週五正式通過為期五年的產業成長戰略，預計自 2027 年 4 月起，結合政府與民間資金在半導體、AI、機器人與量子電腦等 17 個領域投入約 160 兆日圓（約 9,900 億美元）。其中半導體單一項目就佔了 39.4 兆日圓，日本政府預計至少出資 3.9 兆日圓，並維持 2027 年實現 2 奈米（電晶體線寬僅奈米級的先進製程）晶片量產的目標。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "在高頻寬記憶體需求帶動營收大增後，SK 海力士把龐大現金轉往投資上下游生態系，顯示半導體大廠正透過資本結盟搶占下一波 AI 硬體話語權。"
+       "text": "日本持續砸重金拉抬本土晶片與 AI 機器人產業，除了牽動台積電在日佈局與全球先進製程競爭，也反映各國把算力與硬體製造視為戰略核心。"
       }
      ],
      "sources": [
-      "https://www.chosun.com/english/industry-en/2026/12/24/4PTQMN6CVZBJJDSQ4PMI446E3U/",
-      "https://www.aa.com.tr/en/economy/sk-hynix-to-invest-10b-in-ai-semiconductor-sectors-in-2027/4169415"
+      "https://thenextweb.com/news/japan-chip-plan-160-trillion-yen-ai-robots-rapidus"
      ]
     },
     {
-     "title": "資安大廠砸五億美元買AI新創",
+     "title": "螞蟻開源百萬字模型Ling3.3",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "資安大廠 Palo Alto Networks 宣布將收購成立僅兩年的以色列資安新創 Terra Security，據多家外媒報導交易金額估計約 5 億至 5.5 億美元。Terra Security 主打「代理式攻防資安」（派出大量 AI 程式代理搭配人類監督，自動模擬駭客攻擊企業網站與雲端系統來提前抓漏），預計併入買方的自主資安平台。"
+       "text": "螞蟻集團旗下團隊在開源平台 Hugging Face 釋出新模型「Ling-3.3-flash」，採用「混合專家架構（MoE，每次運算只啟動部分神經網路以節省算力）」，總參數量達 5,600 億，但每次推論僅啟動 250 億參數。該模型支援文字、圖片與影片輸入，單次可處理高達 100 萬個詞元（token，AI 處理文字的基本單位）的超長內容，並以寬鬆的 MIT 條款開放權重供外界商用與微調。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "當駭客也開始用 AI 自動發動攻擊，傳統人工定期檢測已經來不及，企業資安正加速轉向「用 AI 對抗 AI」的自動化防禦。"
+       "text": "具備超長記憶與影音理解能力的開源模型門檻持續下降，讓企業與開發者不必完全綁定美國付費閉源模型，就能以較低成本打造內部 AI 工具。"
       }
      ],
      "sources": [
-      "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders",
-      "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+      "https://huggingface.co/inclusionAI/Ling-3.3-flash"
      ]
     },
     {
-     "title": "待辦軟體Things開放接AI",
+     "title": "南韓海關疑遭AI網攻，86萬旅客外洩",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "蘋果生態系知名的待辦清單軟體 Things 在新版測試版中正式加入「模型上下文協定」（MCP，一種讓 AI 聊天機器人安全讀取並操作外部軟體的共通標準），讓用戶能直接請 ChatGPT 或 Claude 幫忙整理行程與清單。為了兼顧隱私，開發商把功能拆成兩套：只有 Mac 電腦本地端能讀取既有筆記，手機雲端版則設計為「只能寫入新任務、無法偷看舊資料」。"
+       "text": "南韓關稅廳週五宣布，其旅客線上申報系統疑遭結合 AI 技術的駭客攻擊，估計約 86 萬名入境旅客的個人資料可能外洩。當局早在週二偵測到異常存取並緊急封鎖系統，目前確認外洩風險涵蓋姓名、出生年月日、護照號碼前三碼及海關申報紀錄等資訊，詳細入侵途徑仍在調查中。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "上班族不用再複製貼上把行事曆丟給 AI，未來在對話框說一聲就能直接改待辦清單，同時展示了軟體商如何把 AI 權限鎖在安全範圍內。"
+       "text": "南韓是台灣民眾熱門旅遊地，近年各國政府出入境與通關全面數位化，一旦遭 AI 自動化網攻突破，旅客個資極易被用於後續精準詐騙。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+      "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea"
      ]
     },
     {
-     "title": "太空站冷卻故障，太空人平安夜搶修",
+     "title": "日本政府入口網遭駭，30萬人資料外洩",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "國際太空站外部的「冷卻迴路 B」在 12 月 21 日因幫浦模組故障意外停機，NASA 緊急在 12 月 24 日平安夜安排兩名太空人出艙進行美國第 102 次太空漫步搶修。太空人順利鬆開電路與螺栓，但因一條冷卻液軟管接頭卡住而延後進度，NASA 已排定 12 月 26 日再度出艙完成更換。"
+       "text": "日本數位廳週五通報，與國民個人編號卡入口網站「Mynaportal」相連的兩套電子申請系統遭未經授權存取，約 30 萬人的姓名與住址恐已外洩，當中包含約 9,000 筆日本個人編號（My Number，相當於日本的數位身分證號）及約 1.1 萬筆銀行帳號。官方已緊急關閉受影響的線上遷戶籍、護照與公司設立申辦服務，預計 2027 年 1 月才能恢復。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "雖然太空站還有另一套備援冷卻系統維持運作，但失去雙重備援讓高空實驗與人員安全風險升高，也考驗太空站高齡設備的緊急維修能力。"
+       "text": "政府把身分證號與銀行帳戶集中線上化雖提升便利性，但也成為高價值攻擊目標，這起事件對同樣推動數位政務的台灣具高度警示意義。"
       }
      ],
      "sources": [
-      "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-      "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line"
+      "https://www.japantimes.co.jp/news/2026/12/25/japan/society/mynumber-cyberattack-personal-info/"
      ]
     }
    ]
@@ -94,53 +91,51 @@
    "name": "國際趨勢",
    "items": [
     {
-     "title": "美中延長貿易休戰協議半年至七月",
+     "title": "伊朗警告開戰將報復美國AI基建",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國財政部長貝森特與貿易代表葛里爾宣布，美中已同意將「釜山貿易休戰協議」延長六個月，讓原本明年 1 月 10 日到期的協議延後至 2027 年 7 月 10 日，中國商務部隨後也證實。這份協議暫時凍結雙方部分高額關稅與新的科技出口限制，並維持中國對美國農產品採購及關鍵礦物與稀土的供應流通。"
+       "text": "伊朗伊斯蘭革命衛隊（IRGC）發言人莫赫比週五對美國發出警告，若美方在新年重啟軍事打擊，伊朗將對美國在波斯灣地區的 AI 投資與相關基礎設施展開報復。雖然發言人並未點名具體設施目標，但這是中東軍事衝突首次明確將科技業在海灣國家的資料中心與算力基建納入威脅範圍。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這讓全球供應鏈與股市在年底獲得半年喘息空間，但美國國會近期剛通過更嚴格的 AI 晶片出口法案，代表美中科技角力仍暗潮洶湧，台灣外銷製造業仍須留意明年中期的變數。"
+       "text": "近年美國科技巨頭大舉在中東興建 AI 資料中心以取得便宜能源，若地緣衝突直接威脅科技基建安全，將推高全球算力與能源供應的不確定性。"
       }
      ],
      "sources": [
-      "https://www.cnn.com/2026/12/23/business/us-china-extend-trade-truce"
+      "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake"
      ]
     },
     {
-     "title": "美制裁波及，刑事法院急建歐元金流",
+     "title": "日本通過史上最大預算，國防增近五成",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "路透社獨家披露，受美國川普政府制裁波及，荷蘭荷商銀行（ABN Amro）計畫自明年 2 月起逐步停止對國際刑事法院（ICC，負責審理戰爭罪與種族滅絕罪的國際法庭）提供銀行服務，以避開 4 月豁免期滿後的美國重罰。法院主計官向路透社坦言營運不能只看商業銀行臉色，已敦促歐洲成員國緊急建立完全脫離美元體系的「歐元中央結算系統」。"
+       "text": "日本內閣週五拍板 2027 會計年度（明年 4 月起）總額達 151.66 兆日圓（約 9,360 億美元）的破紀錄初始預算，較本年度大增近 30 兆日圓。其中國防預算暴增近五成至 13.39 兆日圓，主要用於因應結合 AI 與無人機的新型態戰爭及擴充彈藥庫存；同時受高齡化與利率攀升影響，社福支出與國債償債成本分別上升 6.2% 與 10.8%。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "美國制裁的影響力正透過商業銀行的美元業務外溢到國際機構，迫使歐洲認真思考建立獨立於美元之外的主權金融管道，長遠將影響全球金融清算版圖。"
+       "text": "日本大幅擴張防衛支出反映東亞安全壓力升溫，但創高預算加上攀升的償債負擔，也讓外界緊盯日本政府未來的財政紀律與債市穩定度。"
       }
      ],
      "sources": [
-      "https://www.dutchnews.nl/2026/12/abn-amro-plans-to-cut-ties-with-icc-over-us-sanctions-reuters/",
-      "https://nltimes.nl/2026/12/24/international-criminal-court-seeks-move-accounts-central-bank-amid-us-sanctions"
+      "https://www.aa.com.tr/en/asia-pacific/japan-approves-record-936b-budget-boosts-defense-spending-by-nearly-50-/4170538"
      ]
     },
     {
-     "title": "商船遇襲創新高，IEA示警能源轉向",
+     "title": "東京核心通膨衝3.1%，升息壓力增",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "英國《金融時報》引述海事安全機構 Ambrey 數據指出，2026 年全球有超過 504 艘商船因武裝衝突遇襲或受波及，創下近四十年來最危險紀錄，數量是去年的近六倍。國際能源總署（IEA，協調全球能源政策的國際機構）署長比羅爾受訪警告，美伊衝突與荷姆茲海峽受阻正開啟「能源新世界」，各國未來將把供應安全擺在低價之前。"
+       "text": "日本政府週五公布 12 月東京核心消費者物價指數（CPI，剔除生鮮食品價格）年增率達 3.1%，高於 11 月的 2.8%，創下一年半來最快增速，且連續四個月高於日本央行 2% 的目標。主要推手來自中東戰事與政府補貼退場帶動能源價格跳漲 12.9%，外食與交通費也分別上漲 4.5% 與 4.9%。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "航運繞道與保費飆升會直接推高全球貨運與能源成本，台灣高度仰賴進口石油與天然氣，未來電價與物價恐怕更難回到過去的低成本時代。"
+       "text": "東京物價向來是全日本通膨的領先指標，這份數據讓市場更預期日本央行明年 1 月可能再度升息，將直接牽動日圓匯率與台灣人赴日旅遊成本。"
       }
      ],
      "sources": [
-      "https://energynow.com/2026/12/us-iran-war-triggers-profound-shift-in-energy-markets-iea-chief-tells-ft/",
-      "https://cargocompass.eu/news/ambrey-2026-most-dangerous-year-shipping-504-vessels-hit/"
+      "https://theedgemalaysia.com/node/831028"
      ]
     }
    ]
