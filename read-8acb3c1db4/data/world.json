@@ -1,88 +1,88 @@
 {
- "date": "2026-12-29",
- "one_line": "美空襲古巴與川普晶片言論震撼市場，AI資安風險同步升溫。",
+ "date": "2026-12-30",
+ "one_line": "AI資安與監管升溫，美債息破5.1%考驗明年全球市場。",
  "sections": [
   {
    "name": "科技新知",
    "items": [
     {
-     "title": "輝達AI晶片吃掉全球近一成EUV產能",
+     "title": "Google遭駭，雙子星4程式外洩",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "研究機構 Epoch AI 公布分析指出，製造輝達 AI 晶片所需的高階設備，在 2026 年已消耗全球約 6% 到 9% 的極紫外光（EUV，用來在晶圓上印出超微細電路的關鍵設備）產能。更值得注意的是，這波產能需求有近六成不是用在處理器本身，而是用來生產高頻寬記憶體（HBM，專供 AI 晶片高速存取資料的記憶體）。"
+       "text": "Google於12月29日證實，駭客在平安夜與聖誕節期間，利用一名員工的帳號憑證漏洞，入侵存放AI模型（人工智慧運算模型）的獨立測試環境，竊走最新Gemini 4 Hydrogen與Gemini 4 Carbon的部分程式碼副本。Google尚未確認這起攻擊是否由AI工具發動，也未說明實際外洩規模。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這代表台灣晶圓代工與韓系記憶體廠的高階產線正被 AI 訂單高度擠壓，2027 年其他電子產品晶片與記憶體的供貨和價格恐怕繼續吃緊。"
+       "text": "連頂級科技巨頭的內部測試環境都因單一員工憑證失守而遭滲透，提醒台灣企業與上班族面對自動化網攻時，必須更嚴格落實帳號權限與雙重驗證防護。"
       }
      ],
      "sources": [
-      "https://www.tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell"
+      "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
      ]
     },
     {
-     "title": "中國逾50家支付機構聖誕遭AI網攻",
+     "title": "Claude撤防詐測試，掃桌面惹議",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "據財新等媒體與資安業者追蹤報導，聖誕節期間中國有超過 50 家第三方支付機構及企業財務系統遭到 AI 輔助網路攻擊，至少一家企業損失數百萬元人民幣。駭客並非直接攻破大型銀行，而是利用企業資源規劃（ERP，公司用來管理帳務與內部流程的系統）漏洞滲透，再透過銀企直連發送看似正常的轉帳指令。"
+       "text": "AI公司Anthropic本週關閉Claude桌面版軟體一項名為「Umber Finch」的防詐測試工具，並刪除相關蒐集資料。獨立研究人員先前發現該工具會暗中掃描部分用戶電腦本機資訊，引發社群隱私爭議；Anthropic強調並未套用至企業或團隊帳號，受影響的免費與個人付費帳號低於一成。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "過去駭客需要花數週找漏洞，現在靠 AI 輔助不到 12 小時就能鎖定金流路徑；台灣企業若使用外部連網的 ERP 與自動付款系統，資安風險也同樣升高。"
+       "text": "越來越多台灣上班族在電腦安裝AI桌面助手處理日常工作，這起事件提醒大家留意軟體本機權限與隱私條款，避免敏感檔案在不知情下被掃描。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+      "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
      ]
     },
     {
-     "title": "英國電信商Vodafone遭駭",
+     "title": "義國棄標歐盟AI廠，憂難回本",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "英國電信巨頭 Vodafone 證實日前遭到網路攻擊，並自 12 月 27 日起陸續以電子郵件通知受影響用戶。公司表示核心行動與寬頻網路運作正常，但有不到 25,000 名客戶的電子郵件、聯絡資訊、銀行帳號與部分刷卡或近期消費紀錄可能外洩。"
+       "text": "據彭博報導，由義大利政府、義大利電信（TIM）與國防集團李奧納多組成的團隊，在12月30日歐盟截止日前夕退出「AI超級工廠」（訓練大型AI模型所需的超大型資料中心）競標。該案要求至少採購10萬顆AI晶片、最高可獲10億歐元補助，但團隊擔心缺乏保證客源且晶片很快過時，難以回收龐大成本。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "年底網購與假期旺季向來是駭客鎖定電信與零售業的高峰期，電信業者掌握大量個資與帳務資料，民眾近期若收到帳單或重設密碼通知應提高警覺。"
+       "text": "這顯示歐洲推動主權AI算力正面臨商業現實考驗，也反映全球雲端與電信業者在砸重金建置資料中心前，已更審慎評估實際市場需求。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
+      "https://thenextweb.com/news/tim-italy-ai-gigafactory-bid-dropped"
      ]
     },
     {
-     "title": "Z世代厭倦AI，Hinge減用AI",
+     "title": "美眾院傳喚五大科技頭談AI監管",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "交友軟體 Hinge 執行長 Jackie Jantos 接受專訪時指出，許多年輕世代（Z 世代）面對就業與生活壓力，對 AI 的態度已從一年前的樂觀轉為疲乏甚至反感。因此有別於主打 AI 幫你聊天的競爭對手，Hinge 只把 AI 用在後台配對推薦與防騷擾提醒等輔助功能，避免取代真人互動。"
+       "text": "美國眾議院能源與商業委員會即將上任的主席帕隆（Frank Pallone）於12月29日宣布，將於明年2月9日召開AI聽證會，傳喚OpenAI的奧特曼、Meta的祖克柏、Google的皮查伊、Anthropic的阿莫戴伊，以及SpaceX與xAI負責人馬斯克作證。民主黨表示已準備推動具強制力的AI安全護欄法規。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "科技業過去兩年一窩蜂在所有軟體塞入 AI 對話功能，但消費者開始出現「AI 疲勞」，未來主打真人互動與低干擾的網路服務反而可能更有市場。"
+       "text": "這場聽證會將定調美國新國會對AI的監管方向，未來若立下更嚴格的合規與審查門檻，將直接影響台灣科技業與導入美國AI服務的企業。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/"
+      "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei"
      ]
     },
     {
-     "title": "全球儲能裝機衝500GWh創新高",
+     "title": "NASA登月火箭就位，測氫氣管線",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "據 TechCrunch 報導，2026 年全球大型儲能系統（像巨型電池一樣把電力存起來備用的設施）裝機量正逼近 500 十億瓦時（GWh，衡量大型電站電量的單位），並朝 640 GWh 邁進，創下歷來最大增幅。除了主流鋰電池外，鐵空氣電池與鈉離子電池等長效儲能技術也開始加速商轉。"
+       "text": "美國太空總署（NASA）於12月28日將阿提米絲三號（Artemis III，美國重返月球的載人登月計畫）太空發射系統（SLS）核心段與固態助推器運抵甘迺迪太空中心39B發射台。工程團隊接下來將進行燃料加注測試，驗證重新設計的液態氫管線接頭能否解決先前任務頻傳的洩漏問題。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "AI 資料中心耗電量暴增加上綠能發電不穩定，讓儲能成為全球電網擴建的關鍵；台灣推動能源轉型與穩定供電，相關儲能供應鏈也將持續受惠。"
+       "text": "液態氫外洩一直是阻礙重型火箭準時升空的瓶頸，這次測試若能順利過關，將有助美國載人登月時程推進，也牽動全球航太供應鏈訂單節奏。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/"
+      "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/"
      ]
     }
    ]
@@ -91,53 +91,51 @@
    "name": "國際趨勢",
    "items": [
     {
-     "title": "美軍空襲古巴哈瓦那港，古巴宣布斷交",
+     "title": "法官指川普賣社群搶先看恐違憲",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美軍於 12 月 28 日清晨出動 F-35 戰機空襲古巴哈瓦那港造船廠與軍事設施，美國總統川普宣稱此舉是為了摧毀威脅美國本土的無人機與飛彈計畫，但美方尚未公開具體證據。古巴政府隨即痛批這是違反國際法的侵略行動，並宣布與美國斷交、驅逐美國外交官。"
+       "text": "美國聯邦法官奧特肯（J. Paul Oetken）於12月29日裁定，總統川普讓華爾街機構每月支付10萬美元，以換取比一般大眾早幾毫秒收到Truth Social影響市場貼文的「Truth API」（應用程式介面）服務，可能違反美國憲法。法官指出政府不應對公開資訊的傳播形成獨占，並駁回「只快幾毫秒不算實質損害」的辯詞。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這是 1961 年豬玀灣事件以來美國對古巴最直接的軍事打擊，消息一出隨即引發國際油價與美股震盪，接下來幾個月拉丁美洲局勢與能源市場恐持續不安。"
+       "text": "這起判決攸關政治領袖發言與金融市場公平性，若後續發出禁制令，將改變華爾街利用極短時間差套利的模式，也影響全球投資人接收美國政策訊號的公平度。"
       }
      ],
      "sources": [
-      "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk",
-      "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike"
+      "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street"
      ]
     },
     {
-     "title": "川普拒簽晶片禁令，稱恐引台海衝突",
+     "title": "美十年債息破5.1%，美元壓歐元",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國國會日前一致通過加強管制高階 AI 晶片銷往中國的法案，但川普 12 月 27 日改口表示不會簽署該法案，據報他私下警告共和黨議員這項禁令可能讓中國攻打台灣「變得無可避免」，甚至引爆第三次世界大戰。不過由於國會兩院皆無異議通過，該法案仍預計於 2027 年 1 月 1 日在未經總統簽署的情況下自動生效。"
+       "text": "美國10年期公債殖利率（代表全球企業借貸與無風險利率的關鍵指標）於12月29日升至約5.10%，歐元兌美元則在1.0672附近的21個月低點徘徊。美國11月個人消費支出物價指數年增3.8%、核心通膨升至3.4%，使市場擔憂聯準會（Fed）2027年恐維持偏鷹派的升息步調。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "法案照樣生效代表美中科技戰與晶片出口管制將進一步收緊，但川普的態度轉折與涉台言論已引起北京強烈反彈與台北關注，將直接牽動台灣半導體出口與地緣風險。"
+       "text": "美債殖利率站上5%與美元走強，將推升全球企業融資與房貸成本，也可能持續對新台幣匯率及台灣科技股評價帶來壓力。"
       }
      ],
      "sources": [
-      "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
-      "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+      "https://financefeeds.com/eur-usd-hovers-near-1-067-ahead-of-fed-minutes-as-us-treasury-yields-rise-above-5/"
      ]
     },
     {
-     "title": "斯洛伐克總理訪俄，反對歐盟能源禁令",
+     "title": "巴基斯坦大砍工業電價近半救出口",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "斯洛伐克總理菲佐（Robert Fico）12 月 28 日在未事先公開的情況下飛抵莫斯科，與俄羅斯總統普丁會談俄烏戰事與能源合作。菲佐在會中公開反對歐盟於 2027 年全面淘汰俄羅斯能源進口的計畫，並指出斯洛伐克已對此提出法律挑戰。"
+       "text": "巴基斯坦總理夏立夫於12月29日宣布，自2027年1月起將全國統一工業電價大幅調降至每度25.20盧比（約9美分），較2024年水準砍半。巴基斯坦本財年前五個月出口額年增14%至188.5億美元，政府希望透過壓低能源成本提振鋼鐵與製造業競爭力。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "歐洲內部對俄國制裁與能源脫鉤的歧見再度浮上檯面，若歐盟各國無法維持一致立場，不僅影響俄烏停火談判籌碼，也可能牽動明年歐洲天然氣價格波動。"
+       "text": "全球製造業正競相壓低生產成本搶單，南亞國家藉電價補貼強化紡織與基礎工業出口，長期可能牽動區域供應鏈與台灣相關傳產接單競爭。"
       }
      ],
      "sources": [
-      "https://www.pravda.com.ua/eng/news/2026/12/28/8069711/"
+      "https://www.arabnews.pk/pakistan/pakistan-announces-major-cut-in-industrial-power-tariff-to-boost-exports-3011384"
      ]
     }
    ]
