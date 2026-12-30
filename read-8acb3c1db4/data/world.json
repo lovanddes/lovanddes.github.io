@@ -1,88 +1,91 @@
 {
- "date": "2026-12-30",
- "one_line": "AI資安與監管升溫，美債息破5.1%考驗明年全球市場。",
+ "date": "2026-12-31",
+ "one_line": "AI推升算力需求與資安風險，升息與能源禁令牽動2027",
  "sections": [
   {
    "name": "科技新知",
    "items": [
     {
-     "title": "Google遭駭，雙子星4程式外洩",
+     "title": "SK海力士砸70億美元買ASML機台",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "Google於12月29日證實，駭客在平安夜與聖誕節期間，利用一名員工的帳號憑證漏洞，入侵存放AI模型（人工智慧運算模型）的獨立測試環境，竊走最新Gemini 4 Hydrogen與Gemini 4 Carbon的部分程式碼副本。Google尚未確認這起攻擊是否由AI工具發動，也未說明實際外洩規模。"
+       "text": "南韓記憶體大廠 SK 海力士 12 月 30 日公告，未來兩年將向荷蘭半導體設備龍頭艾司摩爾（ASML）採購約 70 億美元的深紫外光（DUV，用來把電路印在晶圓上的關鍵微影設備）機台，並隨單台交機付款。這批設備將用來擴充 2027 年 AI 晶片與高頻寬記憶體產能，正面迎戰三星與美光。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "連頂級科技巨頭的內部測試環境都因單一員工憑證失守而遭滲透，提醒台灣企業與上班族面對自動化網攻時，必須更嚴格落實帳號權限與雙重驗證防護。"
+       "text": "全球 AI 記憶體持續缺貨、零組件價格走高，SK 海力士大手筆搶機台代表明年高階晶片產能競賽仍白熱化，也攸關台灣半導體供應鏈與電子產品成本。"
       }
      ],
      "sources": [
-      "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+      "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/sk-hynix-plans-spend-us7-billion-asml-chipmaking-gear",
+      "https://theedgemalaysia.com/node/831487"
      ]
     },
     {
-     "title": "Claude撤防詐測試，掃桌面惹議",
+     "title": "SpaceX申請建605顆月球衛星",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "AI公司Anthropic本週關閉Claude桌面版軟體一項名為「Umber Finch」的防詐測試工具，並刪除相關蒐集資料。獨立研究人員先前發現該工具會暗中掃描部分用戶電腦本機資訊，引發社群隱私爭議；Anthropic強調並未套用至企業或團隊帳號，受影響的免費與個人付費帳號低於一成。"
+       "text": "SpaceX 向美國聯邦通訊委員會（FCC）遞件申請部署「Lunarlink」月球網路系統，計畫發射 605 顆衛星，包含 288 顆繞月衛星與 317 顆地月空間中繼節點。該系統將透過雷射光鏈路把數據傳回地球低軌的星鏈（Starlink），為登月太空人、探測車與未來月球基地提供穩定通訊與導航。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "越來越多台灣上班族在電腦安裝AI桌面助手處理日常工作，這起事件提醒大家留意軟體本機權限與隱私條款，避免敏感檔案在不知情下被掃描。"
+       "text": "過去地球直接連上月球常受地形與死角限制，一旦月球版星鏈成真，將大幅加速各國探月任務與太空商業化，未來衛星通訊供應鏈商機也值得關注。"
       }
      ],
      "sources": [
-      "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
+      "https://newatlas.com/space-systems/spacex-lunarlink-605-satellite-system-fcc-application/",
+      "https://interestingengineering.com/space/spacex-lunarlink-satellite-network-moon-fcc-approval"
      ]
     },
     {
-     "title": "義國棄標歐盟AI廠，憂難回本",
+     "title": "防AI駭客年終突襲，歐亞銀行急鎖防線",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "據彭博報導，由義大利政府、義大利電信（TIM）與國防集團李奧納多組成的團隊，在12月30日歐盟截止日前夕退出「AI超級工廠」（訓練大型AI模型所需的超大型資料中心）競標。該案要求至少採購10萬顆AI晶片、最高可獲10億歐元補助，但團隊擔心缺乏保證客源且晶片很快過時，難以回收龐大成本。"
+       "text": "年底假期期間，比利時、荷蘭、馬爾他與德國等多家歐洲銀行接連強化資安防線，部分機構暫時限制線上服務，以應對駭客利用 AI 自動化工具挖掘系統漏洞的攻勢。巴基斯坦央行 12 月 30 日也示警系統修補恐短暫影響數位支付，中國大型銀行亦恢復企業匯款人工覆核。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這顯示歐洲推動主權AI算力正面臨商業現實考驗，也反映全球雲端與電信業者在砸重金建置資料中心前，已更審慎評估實際市場需求。"
+       "text": "當駭客開始用 AI 自動找漏洞，金融機構寧可犧牲便利性也要先保住帳戶安全；一般人跨年期間使用網銀或海外轉帳時，對臨時驗證或服務中斷要有心理準備。"
       }
      ],
      "sources": [
-      "https://thenextweb.com/news/tim-italy-ai-gigafactory-bid-dropped"
+      "https://live.euronext.com/en/financial-news/banks-tighten-cyber-defences-amid-wave-year-end-attacks"
      ]
     },
     {
-     "title": "美眾院傳喚五大科技頭談AI監管",
+     "title": "微軟AI掌門人預警明年恐爆失控危機",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國眾議院能源與商業委員會即將上任的主席帕隆（Frank Pallone）於12月29日宣布，將於明年2月9日召開AI聽證會，傳喚OpenAI的奧特曼、Meta的祖克柏、Google的皮查伊、Anthropic的阿莫戴伊，以及SpaceX與xAI負責人馬斯克作證。民主黨表示已準備推動具強制力的AI安全護欄法規。"
+       "text": "微軟 AI 執行長蘇萊曼（Mustafa Suleyman）12 月 30 日發表 2027 年預測，直言 AI 正朝遠超人類的「異類智慧」發展，並警告明年可能發生嚴重的 AI 失控或重大基礎設施網攻事件，迫使各國聯手祭出開發限制。同時他也看好 AI 在生醫領域大爆發，設計新藥與診斷能力將超越人類專家。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這場聽證會將定調美國新國會對AI的監管方向，未來若立下更嚴格的合規與審查門檻，將直接影響台灣科技業與導入美國AI服務的企業。"
+       "text": "科技巨頭高層罕見把「AI 失控危機」與「跨國強制暫停」列為明年預測，反映產業內部對風險的焦慮正在升高，各國明年的 AI 監管力道恐怕只會更嚴。"
       }
      ],
      "sources": [
-      "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei"
+      "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-2027"
      ]
     },
     {
-     "title": "NASA登月火箭就位，測氫氣管線",
+     "title": "英國金管局警告：別把網銀帳密交給AI",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國太空總署（NASA）於12月28日將阿提米絲三號（Artemis III，美國重返月球的載人登月計畫）太空發射系統（SLS）核心段與固態助推器運抵甘迺迪太空中心39B發射台。工程團隊接下來將進行燃料加注測試，驗證重新設計的液態氫管線接頭能否解決先前任務頻傳的洩漏問題。"
+       "text": "英國金融行為監管局（FCA）發布警告，呼籲民眾切勿把網路銀行帳號密碼、PIN 碼或驗證碼交給「AI 代理人」（AI agents，能自動幫人下單或理財的 AI 軟體），因為一旦出事可能喪失法定詐騙賠償保障。調查顯示英國已有 12% 成年人願讓 AI 未經逐筆確認就代為投資，匯豐等銀行已禁止這類軟體存取帳戶。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "液態氫外洩一直是阻礙重型火箭準時升空的瓶頸，這次測試若能順利過關，將有助美國載人登月時程推進，也牽動全球航太供應鏈訂單節奏。"
+       "text": "越來越多年輕人習慣把帳密交給 AI 工具代辦瑣事，但台灣與各國金融法規目前大多不保護「主動交出密碼」造成的損失，使用 AI 幫手前務必守住金融帳密底線。"
       }
      ],
      "sources": [
-      "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/"
+      "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents",
+      "https://www.fca.org.uk/consumers/using-personal-ai-agents"
      ]
     }
    ]
@@ -91,51 +94,52 @@
    "name": "國際趨勢",
    "items": [
     {
-     "title": "法官指川普賣社群搶先看恐違憲",
+     "title": "聯準會紀要釋鷹訊：明年恐還得升息",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國聯邦法官奧特肯（J. Paul Oetken）於12月29日裁定，總統川普讓華爾街機構每月支付10萬美元，以換取比一般大眾早幾毫秒收到Truth Social影響市場貼文的「Truth API」（應用程式介面）服務，可能違反美國憲法。法官指出政府不應對公開資訊的傳播形成獨占，並駁回「只快幾毫秒不算實質損害」的辯詞。"
+       "text": "美國聯準會（Fed）12 月 30 日公布最新會議紀要，顯示幾乎所有官員都認為通膨黏性仍在，2027 年可能需要繼續升息；甚至有少數官員在 12 月將基準利率升至 4.00% 至 4.25% 時，一度考慮過一次升息兩碼（0.5 個百分點）。紀要公布後，美股走弱、美元維持強勢。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "這起判決攸關政治領袖發言與金融市場公平性，若後續發出禁制令，將改變華爾街利用極短時間差套利的模式，也影響全球投資人接收美國政策訊號的公平度。"
+       "text": "聯準會「升息還沒結束」的訊號比市場預期更強硬，未來幾個月全球借貸成本與美元強勢格局恐將延續，台灣人的房貸、美元定存與台股外資動向都會受牽動。"
       }
      ],
      "sources": [
-      "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street"
+      "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
+      "https://ceoeconomy.com/article/fed-minutes-show-nearly-all-officials-back-more-rate-hikes-some-weighe"
      ]
     },
     {
-     "title": "美十年債息破5.1%，美元壓歐元",
+     "title": "歐盟禁俄LNG元旦上路，俄船空泊待命",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國10年期公債殖利率（代表全球企業借貸與無風險利率的關鍵指標）於12月29日升至約5.10%，歐元兌美元則在1.0672附近的21個月低點徘徊。美國11月個人消費支出物價指數年增3.8%、核心通膨升至3.4%，使市場擔憂聯準會（Fed）2027年恐維持偏鷹派的升息步調。"
+       "text": "歐盟全面禁止進口俄羅斯液化天然氣（LNG）的禁令將於 2027 年 1 月 1 日正式生效，連過去豁免的長期合約也一併喊卡。歐盟原本是俄國 LNG 最大單一買家、每年貢獻逾百億歐元；在禁令上路前夕，俄國北極多艘專用運輸船已被迫空船停泊，莫斯科正急著轉向亞洲與土耳其尋求買家。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "美債殖利率站上5%與美元走強，將推升全球企業融資與房貸成本，也可能持續對新台幣匯率及台灣科技股評價帶來壓力。"
+       "text": "歐洲徹底切斷俄國海運天然氣後，俄國氣源勢必更積極降價湧向亞洲市場，將牽動 2027 年全球天然氣價格與航運路線，也影響台灣進口能源的議價與供應結構。"
       }
      ],
      "sources": [
-      "https://financefeeds.com/eur-usd-hovers-near-1-067-ahead-of-fed-minutes-as-us-treasury-yields-rise-above-5/"
+      "https://kyivindependent.com/russias-arctic-lng-fleet-is-empty-with-nowhere-to-go-days-before-eu-ban/"
      ]
     },
     {
-     "title": "巴基斯坦大砍工業電價近半救出口",
+     "title": "AI搶貨潮推升美國貿易逆差創新高",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "巴基斯坦總理夏立夫於12月29日宣布，自2027年1月起將全國統一工業電價大幅調降至每度25.20盧比（約9美分），較2024年水準砍半。巴基斯坦本財年前五個月出口額年增14%至188.5億美元，政府希望透過壓低能源成本提振鋼鐵與製造業競爭力。"
+       "text": "據路透社報導，美國 11 月商品貿易逆差擴大至創紀錄的 1,627 億美元，商品進口額攀升至 3,736 億美元新高。與過去企業為避開川普關稅而提前搶貨不同，這波逆差主要由狂熱的 AI 資料中心建設推動，資本財進口大增 5.2%，並持續拖累美國經濟成長。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "全球製造業正競相壓低生產成本搶單，南亞國家藉電價補貼強化紡織與基礎工業出口，長期可能牽動區域供應鏈與台灣相關傳產接單競爭。"
+       "text": "即使美國高築關稅壁壘，AI 基礎建設對晶片與高階硬體的龐大需求仍讓貿易逆差居高不下，這股剛性需求既支撐台灣等亞洲科技出口國，也可能引來美國明年新一波貿易施壓。"
       }
      ],
      "sources": [
-      "https://www.arabnews.pk/pakistan/pakistan-announces-major-cut-in-industrial-power-tariff-to-boost-exports-3011384"
+      "https://www.investing.com/news/economic-indicators/us-goods-trade-deficit-hits-a-record-on-ailed-imports-surge-5104794"
      ]
     }
    ]
