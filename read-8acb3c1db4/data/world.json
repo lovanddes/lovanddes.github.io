@@ -1,91 +1,90 @@
 {
- "date": "2026-12-31",
- "one_line": "AI推升算力需求與資安風險，升息與能源禁令牽動2027",
+ "date": "2027-01-01",
+ "one_line": "太空算力與AI加密戰開打，銅稅、油價與電費元旦齊飆。",
  "sections": [
   {
    "name": "科技新知",
    "items": [
     {
-     "title": "SK海力士砸70億美元買ASML機台",
+     "title": "美國核准8.8萬顆太空資料中心衛星",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "南韓記憶體大廠 SK 海力士 12 月 30 日公告，未來兩年將向荷蘭半導體設備龍頭艾司摩爾（ASML）採購約 70 億美元的深紫外光（DUV，用來把電路印在晶圓上的關鍵微影設備）機台，並隨單台交機付款。這批設備將用來擴充 2027 年 AI 晶片與高頻寬記憶體產能，正面迎戰三星與美光。"
+       "text": "美國聯邦通訊委員會（FCC）在 2026 年最後一天核准新創公司 Starcloud 的申請，允許其在低軌道（離地表較近的太空軌道）部署最多 8.8 萬顆太陽能衛星，打造軌道資料中心。這項獲得輝達支持的計畫將以雷射光束在衛星間傳輸資料，預計 2033 年底前開始運作。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "全球 AI 記憶體持續缺貨、零組件價格走高，SK 海力士大手筆搶機台代表明年高階晶片產能競賽仍白熱化，也攸關台灣半導體供應鏈與電子產品成本。"
+       "text": "AI 算力中心在地球上極度耗電又耗水，科技業正把腦筋動到太空；但軌道塞進上萬顆衛星，也代表未來太空交通與台灣網通衛星零組件商機將同步升溫。"
       }
      ],
      "sources": [
-      "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/sk-hynix-plans-spend-us7-billion-asml-chipmaking-gear",
-      "https://theedgemalaysia.com/node/831487"
+      "https://docs.fcc.gov/public/attachments/DOC-428724A1.txt",
+      "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space"
      ]
     },
     {
-     "title": "SpaceX申請建605顆月球衛星",
+     "title": "美國安局警AI恐加速破解舊加密",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "SpaceX 向美國聯邦通訊委員會（FCC）遞件申請部署「Lunarlink」月球網路系統，計畫發射 605 顆衛星，包含 288 顆繞月衛星與 317 顆地月空間中繼節點。該系統將透過雷射光鏈路把數據傳回地球低軌的星鏈（Starlink），為登月太空人、探測車與未來月球基地提供穩定通訊與導航。"
+       "text": "美國國家安全局（NSA）與網路安全及基礎設施安全局（CISA）等機構在 12 月底發布聯合聲明，點名數位簽章演算法（DSA）等三類傳統加密技術必須加速淘汰。主因是前沿 AI 實驗室近期發現這類舊加密存在數學弱點，政府因此要求改採能抵禦未來運算威脅的「後量子加密」（新一代抗破解加密標準）。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "過去地球直接連上月球常受地形與死角限制，一旦月球版星鏈成真，將大幅加速各國探月任務與太空商業化，未來衛星通訊供應鏈商機也值得關注。"
+       "text": "網路銀行、企業系統與政府網站都靠加密技術保護，台灣金融與資安團隊接下來幾年升級加密標準的時程勢必得提前。"
       }
      ],
      "sources": [
-      "https://newatlas.com/space-systems/spacex-lunarlink-605-satellite-system-fcc-application/",
-      "https://interestingengineering.com/space/spacex-lunarlink-satellite-network-moon-fcc-approval"
+      "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
      ]
     },
     {
-     "title": "防AI駭客年終突襲，歐亞銀行急鎖防線",
+     "title": "維吉尼亞州因AI網攻宣布緊急狀態",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "年底假期期間，比利時、荷蘭、馬爾他與德國等多家歐洲銀行接連強化資安防線，部分機構暫時限制線上服務，以應對駭客利用 AI 自動化工具挖掘系統漏洞的攻勢。巴基斯坦央行 12 月 30 日也示警系統修補恐短暫影響數位支付，中國大型銀行亦恢復企業匯款人工覆核。"
+       "text": "美國維吉尼亞州州長在 12 月 31 日簽署行政命令，宣布進入為期 45 天的網路安全緊急狀態，並動用 1,200 萬美元緊急經費與國民兵網軍支援防禦。該州社福補助系統與多個機構在聖誕假期接連遭 AI 加速的自動化駭客攻擊，成為 12 月全美第五個發布類似緊急狀態的州。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "當駭客開始用 AI 自動找漏洞，金融機構寧可犧牲便利性也要先保住帳戶安全；一般人跨年期間使用網銀或海外轉帳時，對臨時驗證或服務中斷要有心理準備。"
+       "text": "駭客用 AI 自動找漏洞、發動攻擊已讓美國地方政府疲於奔命，這也提醒台灣公部門與企業不能再把資安當成例行公事。"
       }
      ],
      "sources": [
-      "https://live.euronext.com/en/financial-news/banks-tighten-cyber-defences-amid-wave-year-end-attacks"
+      "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
      ]
     },
     {
-     "title": "微軟AI掌門人預警明年恐爆失控危機",
+     "title": "Google自研AI晶片明年拚齊輝達",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "微軟 AI 執行長蘇萊曼（Mustafa Suleyman）12 月 30 日發表 2027 年預測，直言 AI 正朝遠超人類的「異類智慧」發展，並警告明年可能發生嚴重的 AI 失控或重大基礎設施網攻事件，迫使各國聯手祭出開發限制。同時他也看好 AI 在生醫領域大爆發，設計新藥與診斷能力將超越人類專家。"
+       "text": "AI 研究機構 Epoch AI 在 12 月 30 日公布的數據顯示，2026 年第二季輝達仍拿下全球 63% 的 AI 算力出貨市占，但 Google 靠著自研的 TPU（專為 AI 運算設計的客製化晶片）已搶下 25%。據外媒報導，Google 預估 2027 年在台積電等晶圓廠的 TPU 產量將追平輝達，且越來越多科技業者開始租用或採用這類替代晶片。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "科技巨頭高層罕見把「AI 失控危機」與「跨國強制暫停」列為明年預測，反映產業內部對風險的焦慮正在升高，各國明年的 AI 監管力道恐怕只會更嚴。"
+       "text": "大型雲端業者想擺脫對單一晶片商的依賴，無論誰勝出，先進製程訂單幾乎都流向台灣半導體供應鏈。"
       }
      ],
      "sources": [
-      "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-2027"
+      "https://mlq.ai/news/epoch-ai-nvidia-holds-63-of-ai-chip-compute-share-as-google-hits-25/"
      ]
     },
     {
-     "title": "英國金管局警告：別把網銀帳密交給AI",
+     "title": "AI新創倒閉潮湧現，應用端洗牌",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "英國金融行為監管局（FCA）發布警告，呼籲民眾切勿把網路銀行帳號密碼、PIN 碼或驗證碼交給「AI 代理人」（AI agents，能自動幫人下單或理財的 AI 軟體），因為一旦出事可能喪失法定詐騙賠償保障。調查顯示英國已有 12% 成年人願讓 AI 未經逐筆確認就代為投資，匯豐等銀行已禁止這類軟體存取帳戶。"
+       "text": "科技媒體 TechCrunch 在 12 月 31 日更新年度「AI 墳場」清單，盤點年底前相繼退場或重整的消費級 AI 新創。其中包括聊天機器人平台 Character.ai 聲請破產、獲 OpenAI 投資的筆記軟體 Mem 宣布 1 月關閉，以及程式碼生成新創 Rocket 在 2026 年最後一天熄燈。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "越來越多年輕人習慣把帳密交給 AI 工具代辦瑣事，但台灣與各國金融法規目前大多不保護「主動交出密碼」造成的損失，使用 AI 幫手前務必守住金融帳密底線。"
+       "text": "會寫詩聊天的單一功能 AI 產品很難讓用戶長期掏錢，明年市場資金與注意力將更集中到真正能幫企業省錢、賺錢的基礎工具。"
       }
      ],
      "sources": [
-      "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents",
-      "https://www.fca.org.uk/consumers/using-personal-ai-agents"
+      "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
      ]
     }
    ]
@@ -94,52 +93,53 @@
    "name": "國際趨勢",
    "items": [
     {
-     "title": "聯準會紀要釋鷹訊：明年恐還得升息",
+     "title": "美國精煉銅進口15%關稅元旦上路",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國聯準會（Fed）12 月 30 日公布最新會議紀要，顯示幾乎所有官員都認為通膨黏性仍在，2027 年可能需要繼續升息；甚至有少數官員在 12 月將基準利率升至 4.00% 至 4.25% 時，一度考慮過一次升息兩碼（0.5 個百分點）。紀要公布後，美股走弱、美元維持強勢。"
+       "text": "美國總統川普於 12 月 30 日簽署公告，針對進口精煉銅（經過提純加工的銅材，如銅陰極與銅棒）與銅合金課徵 15% 關稅，並自 2027 年 1 月 1 日起正式生效，明年起還將翻倍至 30%。這項援引國家安全條款的措施暫時排除銅礦砂與廢銅，消息一出已推升國際銅價走揚。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "聯準會「升息還沒結束」的訊號比市場預期更強硬，未來幾個月全球借貸成本與美元強勢格局恐將延續，台灣人的房貸、美元定存與台股外資動向都會受牽動。"
+       "text": "銅是電線、電動車馬達與資料中心散熱不可或缺的原料，美國筑起關稅高牆將墊高全球製造業與電子業的基礎成本。"
       }
      ],
      "sources": [
-      "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
-      "https://ceoeconomy.com/article/fed-minutes-show-nearly-all-officials-back-more-rate-hikes-some-weighe"
+      "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+      "https://www.cbc.ca/news/business/trump-us-copper-tariff-9.7477981"
      ]
     },
     {
-     "title": "歐盟禁俄LNG元旦上路，俄船空泊待命",
+     "title": "美擬對伊朗動武傳聞推升油價飆6%",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "歐盟全面禁止進口俄羅斯液化天然氣（LNG）的禁令將於 2027 年 1 月 1 日正式生效，連過去豁免的長期合約也一併喊卡。歐盟原本是俄國 LNG 最大單一買家、每年貢獻逾百億歐元；在禁令上路前夕，俄國北極多艘專用運輸船已被迫空船停泊，莫斯科正急著轉向亞洲與土耳其尋求買家。"
+       "text": "2026 年最後一個交易日，國際油價單日大漲逾 6%，歐洲基準的布蘭特原油漲破每桶 90 美元、美國西德州原油也站上 80 美元大關。據美媒報導，川普近期在佛州海湖莊園與國安幕僚討論對伊朗發動大規模軍事打擊的選項，但相關行動尚未獲得白宮證實。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "歐洲徹底切斷俄國海運天然氣後，俄國氣源勢必更積極降價湧向亞洲市場，將牽動 2027 年全球天然氣價格與航運路線，也影響台灣進口能源的議價與供應結構。"
+       "text": "市場擔心美伊衝突一旦升級恐波及荷姆茲海峽航運，台灣高度依賴進口能源，油價若持續居高不下，國內物價與電價壓力恐跟著放大。"
       }
      ],
      "sources": [
-      "https://kyivindependent.com/russias-arctic-lng-fleet-is-empty-with-nowhere-to-go-days-before-eu-ban/"
+      "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
      ]
     },
     {
-     "title": "AI搶貨潮推升美國貿易逆差創新高",
+     "title": "中東衝突推升氣價，英國電費漲26%",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "據路透社報導，美國 11 月商品貿易逆差擴大至創紀錄的 1,627 億美元，商品進口額攀升至 3,736 億美元新高。與過去企業為避開川普關稅而提前搶貨不同，這波逆差主要由狂熱的 AI 資料中心建設推動，資本財進口大增 5.2%，並持續拖累美國經濟成長。"
+       "text": "英國能源監管機構 Ofgem 的最新「能源價格上限」（政府規定業者向一般家庭收費的最高標準）在 2027 年 1 月 1 日調漲 26%。由於中東衝突推高全球批發天然氣價格，英國一般家庭每年平均電與瓦斯帳單一口氣增加 443 英鎊，衝上 2,166 英鎊（約新台幣 9 萬元），迫使上百萬民眾在跨年前搶抄電表省錢。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "即使美國高築關稅壁壘，AI 基礎建設對晶片與高階硬體的龐大需求仍讓貿易逆差居高不下，這股剛性需求既支撐台灣等亞洲科技出口國，也可能引來美國明年新一波貿易施壓。"
+       "text": "地緣政治衝突正直接變成歐洲民眾的生活帳單壓力，也可能讓各國政府在能源補貼與抗通膨政策上更進退兩難。"
       }
      ],
      "sources": [
-      "https://www.investing.com/news/economic-indicators/us-goods-trade-deficit-hits-a-record-on-ailed-imports-surge-5104794"
+      "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
+      "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027"
      ]
     }
    ]
