@@ -1,90 +1,90 @@
 {
- "date": "2027-01-01",
- "one_line": "太空算力與AI加密戰開打，銅稅、油價與電費元旦齊飆。",
+ "date": "2027-01-02",
+ "one_line": "2027元旦新制齊發：AI監管與美中貿易防線全面收緊。",
  "sections": [
   {
    "name": "科技新知",
    "items": [
     {
-     "title": "美國核准8.8萬顆太空資料中心衛星",
+     "title": "美航管局入股飛航AI新創最高10%",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國聯邦通訊委員會（FCC）在 2026 年最後一天核准新創公司 Starcloud 的申請，允許其在低軌道（離地表較近的太空軌道）部署最多 8.8 萬顆太陽能衛星，打造軌道資料中心。這項獲得輝達支持的計畫將以雷射光束在衛星間傳輸資料，預計 2033 年底前開始運作。"
+       "text": "美國聯邦航空總署（FAA）於12月31日宣布與航太人工智慧新創Air Space Intelligence達成協議，取得「無現金認股權證」（不用先出錢、未來可依約定條件換取股票的權利），未來最高可持有該公司10%股權。雙方先前已簽下最高8.75億美元的12年合約，導入名為SMART的智慧空域與航路管理系統。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "AI 算力中心在地球上極度耗電又耗水，科技業正把腦筋動到太空；但軌道塞進上萬顆衛星，也代表未來太空交通與台灣網通衛星零組件商機將同步升溫。"
+       "text": "這是美國政府罕見直接以入股方式綁定關鍵AI基礎設施供應商的案例，未來有望提升北美航班調度效率，也為台灣往返美國的航線減少誤點帶來助益。"
       }
      ],
      "sources": [
-      "https://docs.fcc.gov/public/attachments/DOC-428724A1.txt",
-      "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space"
+      "https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart",
+      "https://www.channelnewsasia.com/business/faa-finalizes-deal-potential-stake-in-ai-startup-air-space-intelligence-6745221"
      ]
     },
     {
-     "title": "美國安局警AI恐加速破解舊加密",
+     "title": "美報告警中國製連網模組藏遠端風險",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國國家安全局（NSA）與網路安全及基礎設施安全局（CISA）等機構在 12 月底發布聯合聲明，點名數位簽章演算法（DSA）等三類傳統加密技術必須加速淘汰。主因是前沿 AI 實驗室近期發現這類舊加密存在數學弱點，政府因此要求改採能抵禦未來運算威脅的「後量子加密」（新一代抗破解加密標準）。"
+       "text": "美國眾議院中共問題特設委員會於12月31日發布報告指出，每年有數千萬台內建中國製「蜂巢式物聯網模組」（讓設備透過行動網路連上網的小型通訊零件）的產品進入美國，涵蓋智慧家電、電網與水務設施。報告警告這類模組除了可能有資安漏洞，製造商或第三方更可能在產品售出後遠端修改設定甚至中斷連線。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "網路銀行、企業系統與政府網站都靠加密技術保護，台灣金融與資安團隊接下來幾年升級加密標準的時程勢必得提前。"
+       "text": "台灣同樣高度依賴連網家電與工業感測器，美方接下來若要求全面清查或禁用相關通訊零件，將直接牽動全球網通與物聯網供應鏈洗牌。"
       }
      ],
      "sources": [
-      "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-      "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+      "https://chinaselectcommittee.house.gov/media/press-releases/select-committee-releases-report-on-chinese-cellular-modules-in-critical-us-infrastructure"
      ]
     },
     {
-     "title": "維吉尼亞州因AI網攻宣布緊急狀態",
+     "title": "加州封殺未滿16歲社群成癮演算法",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國維吉尼亞州州長在 12 月 31 日簽署行政命令，宣布進入為期 45 天的網路安全緊急狀態，並動用 1,200 萬美元緊急經費與國民兵網軍支援防禦。該州社福補助系統與多個機構在聖誕假期接連遭 AI 加速的自動化駭客攻擊，成為 12 月全美第五個發布類似緊急狀態的州。"
+       "text": "Google、Meta與TikTok聲請緊急暫緩加州《AB 1709法案》遭聯邦法官駁回，該法於1月1日正式生效。法規禁止社群平台向16歲以下青少年推送會引發強迫性使用的個人化推薦動態與影片自動播放功能，違者每名受影響兒童最高可罰5萬美元。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "駭客用 AI 自動找漏洞、發動攻擊已讓美國地方政府疲於奔命，這也提醒台灣公部門與企業不能再把資安當成例行公事。"
+       "text": "法官認定個人化推薦演算法不屬於憲法保障的言論自由，這為全球管制青少年手機成癮立下指標判例，台灣家長與社群平台未來也可能面臨類似規範。"
       }
      ],
      "sources": [
-      "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
+      "https://gizmodo.com/google-meta-and-tiktok-fail-to-block-california-law-banning-addictive-social-media-features-for-kids-under-16-2000859195"
      ]
     },
     {
-     "title": "Google自研AI晶片明年拚齊輝達",
+     "title": "微軟推低成本資安AI模型搶攻防禦",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "AI 研究機構 Epoch AI 在 12 月 30 日公布的數據顯示，2026 年第二季輝達仍拿下全球 63% 的 AI 算力出貨市占，但 Google 靠著自研的 TPU（專為 AI 運算設計的客製化晶片）已搶下 25%。據外媒報導，Google 預估 2027 年在台積電等晶圓廠的 TPU 產量將追平輝達，且越來越多科技業者開始租用或採用這類替代晶片。"
+       "text": "微軟於12月31日正式在雲端漏洞偵測平台MDASH上線資安專用模型「MAI Cyber 2 Flash」，並擁有「百萬詞元上下文視窗」（一次能讀完並分析超大型企業程式碼的能力）。微軟內部測試顯示，該模型找漏洞的成功率達85.14%，推理運算成本卻只有頂級通用模型的約11%。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "大型雲端業者想擺脫對單一晶片商的依賴，無論誰勝出，先進製程訂單幾乎都流向台灣半導體供應鏈。"
+       "text": "隨著駭客用AI自動找漏洞的成本大幅降低，企業過去只顧得上檢查核心系統，如今平價防禦模型普及後，一般公司與金融網站也能負擔全面資安健檢。"
       }
      ],
      "sources": [
-      "https://mlq.ai/news/epoch-ai-nvidia-holds-63-of-ai-chip-compute-share-as-google-hits-25/"
+      "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/"
      ]
     },
     {
-     "title": "AI新創倒閉潮湧現，應用端洗牌",
+     "title": "加州與科州AI重大決策法元旦上路",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "科技媒體 TechCrunch 在 12 月 31 日更新年度「AI 墳場」清單，盤點年底前相繼退場或重整的消費級 AI 新創。其中包括聊天機器人平台 Character.ai 聲請破產、獲 OpenAI 投資的筆記軟體 Mem 宣布 1 月關閉，以及程式碼生成新創 Rocket 在 2026 年最後一天熄燈。"
+       "text": "加州與科羅拉多州針對「自動化決策技術」（由AI或演算法自動評估並決定個人權益的系統）的新規於1月1日生效。凡是企業在徵才、核貸、保險、醫療或租屋使用高風險AI工具，都必須事前告知民眾，且民眾有權拒絕或要求真人複審。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "會寫詩聊天的單一功能 AI 產品很難讓用戶長期掏錢，明年市場資金與注意力將更集中到真正能幫企業省錢、賺錢的基礎工具。"
+       "text": "這意味著科技業不能再把決策交給黑箱演算法了事，跨國企業與人資軟體商都得配合改版，台灣上班族未來使用外商服務或求職系統時也將間接受惠。"
       }
      ],
      "sources": [
-      "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+      "https://www.forbes.com/sites/terdawn-deboe/2027/01/01/what-small-businesses-need-to-know-about-the-new-ai-laws-of-2027/",
+      "https://leg.colorado.gov/bills/sb26-189"
      ]
     }
    ]
@@ -93,53 +93,53 @@
    "name": "國際趨勢",
    "items": [
     {
-     "title": "美國精煉銅進口15%關稅元旦上路",
+     "title": "英國世代禁菸法元旦起正式生效",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "美國總統川普於 12 月 30 日簽署公告，針對進口精煉銅（經過提純加工的銅材，如銅陰極與銅棒）與銅合金課徵 15% 關稅，並自 2027 年 1 月 1 日起正式生效，明年起還將翻倍至 30%。這項援引國家安全條款的措施暫時排除銅礦砂與廢銅，消息一出已推升國際銅價走揚。"
+       "text": "英國《菸草與電子菸法案》於1月1日正式上路，永久禁止商家販售香菸與菸草製品給2009年1月1日及以後出生的人，等於法定購菸年齡每年都會自動提高一歲。新法同時收緊電子菸的口味、包裝與針對青少年的行銷限制。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "銅是電線、電動車馬達與資料中心散熱不可或缺的原料，美國筑起關稅高牆將墊高全球製造業與電子業的基礎成本。"
+       "text": "這是全球首見以出生年份劃線的「世代禁菸」制度，英國政府估計可大幅減少每年約7.5萬至8萬起吸菸相關死亡，各國公衛政策未來幾個月勢必密切觀察成效。"
       }
      ],
      "sources": [
-      "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
-      "https://www.cbc.ca/news/business/trump-us-copper-tariff-9.7477981"
+      "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
+      "https://www.gov.uk/government/news/tobacco-and-vapes-bill-becomes-law"
      ]
     },
     {
-     "title": "美擬對伊朗動武傳聞推升油價飆6%",
+     "title": "美調高加國車稅至35%並禁中國車",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "2026 年最後一個交易日，國際油價單日大漲逾 6%，歐洲基準的布蘭特原油漲破每桶 90 美元、美國西德州原油也站上 80 美元大關。據美媒報導，川普近期在佛州海湖莊園與國安幕僚討論對伊朗發動大規模軍事打擊的選項，但相關行動尚未獲得白宮證實。"
+       "text": "美國總統川普簽署命令，於跨年前後將加拿大進口乘用車與核心零組件關稅從25%調升至35%（符合《美墨加協定》USMCA規範的車輛僅針對非美國成分課稅），引發加拿大總理卡尼痛批並警告將採取報復措施。同時美國《連網車輛安全法》也正式生效，禁止與中、俄、伊朗、北韓有關聯的車輛及車用軟硬體在美製造、進口或銷售長達15年。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "市場擔心美伊衝突一旦升級恐波及荷姆茲海峽航運，台灣高度依賴進口能源，油價若持續居高不下，國內物價與電價壓力恐跟著放大。"
+       "text": "北美汽車供應鏈高度分工，關稅與連網禁令雙管齊下將迫使車廠重組產線與軟體採購，台灣車用電子與零組件廠在北美布局的訂單也將受到連鎖影響。"
       }
      ],
      "sources": [
-      "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
+      "https://www.cnn.com/2026/12/31/economy/trump-tariffs-catchup-lookahead",
+      "https://globalnews.ca/news/12211552/us-china-vehicle-ban/"
      ]
     },
     {
-     "title": "中東衝突推升氣價，英國電費漲26%",
+     "title": "中國取消電池出口退稅推升儲能成本",
      "body": [
       {
        "label": "發生什麼:",
-       "text": "英國能源監管機構 Ofgem 的最新「能源價格上限」（政府規定業者向一般家庭收費的最高標準）在 2027 年 1 月 1 日調漲 26%。由於中東衝突推高全球批發天然氣價格，英國一般家庭每年平均電與瓦斯帳單一口氣增加 443 英鎊，衝上 2,166 英鎊（約新台幣 9 萬元），迫使上百萬民眾在跨年前搶抄電表省錢。"
+       "text": "中國於1月1日起全面取消鋰電池等22項電池產品的「出口增值稅退稅」（政府原本退還給出口商的稅款補貼，從6%正式歸零）。同日中國也對936項先進製造原料、關鍵礦產與醫療用品實施低於最惠國稅率的進口暫定關稅。"
       },
       {
        "label": "為什麼值得知道:",
-       "text": "地緣政治衝突正直接變成歐洲民眾的生活帳單壓力，也可能讓各國政府在能源補貼與抗通膨政策上更進退兩難。"
+       "text": "中國掌握全球多數電池產能，取消退稅後出口成本將轉嫁給買家，業界預估會推高海外電動車與儲能電池採購成本約4.5%至7%以上，可能讓今年電動車降價空間縮小。"
       }
      ],
      "sources": [
-      "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
-      "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027"
+      "https://www.livemint.com/market/stock-market-news/chinas-new-trade-rules-from-january-1-2027-which-sectors-and-stocks-could-be-affected-check-winners-losers-l-11798772566055.html"
      ]
     }
    ]
